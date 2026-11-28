@@ -182,5 +182,77 @@
     "source": "ai_unverified",
     "created_at": "2026-11-28T15:43:15.022Z",
     "review_state": "awaiting_candidate"
+  },
+  {
+    "id": "bd23214502d31e46e261974edb2bfa2f370ba81904911472216c3adcb8047c1b",
+    "question": "臺灣建造離岸風電的海事工程與歐洲相比有哪些困難？",
+    "options": [
+      "天候複雜",
+      "地質鬆軟",
+      "風力不足",
+      "地震"
+    ],
+    "type": "多選",
+    "course": "臺灣海洋科技產業現況與未來",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": null,
+    "source": "ai_unverified",
+    "created_at": "2026-11-28T15:44:00.675Z",
+    "review_state": "awaiting_multiselect_support"
+  },
+  {
+    "id": "de2ebaac91176b56b04b7debc79a65a84e3d28be6742c743036fc43cffb06388",
+    "question": "2020年離岸風電世代技術的發電量已達15MW。",
+    "options": [
+      "正確",
+      "錯誤"
+    ],
+    "type": "是非",
+    "course": "臺灣海洋科技產業現況與未來",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "錯誤",
+    "source": "ai_unverified",
+    "created_at": "2026-11-28T15:44:00.678Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "c72d5a1192459091b09e0abab815aeb901be4964ed08c3c99d0fa85d11092eb7",
+    "question": "離岸風力發電之基座設置藻網可提供海藻附著生長，形成的海藻森林會產生「聚魚」效果，提供漁民收入。",
+    "options": [
+      "正確",
+      "錯誤"
+    ],
+    "type": "是非",
+    "course": "臺灣海洋科技產業現況與未來",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "正確",
+    "source": "ai_unverified",
+    "created_at": "2026-11-28T15:44:00.680Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "30e723bfa0fda635edef4a3752695f4a121ac7a607c17959bce038b05473f49b",
+    "question": "哪一些是海洋牧場的核心工作項目？",
+    "options": [
+      "提供即時海況情報",
+      "風車基座人工魚碉利用",
+      "魚介貝藻養殖共構",
+      "休閒設施併用"
+    ],
+    "type": "多選",
+    "course": "臺灣海洋科技產業現況與未來",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": null,
+    "source": "ai_unverified",
+    "created_at": "2026-11-28T15:44:00.681Z",
+    "review_state": "awaiting_multiselect_support"
   }
 ]
