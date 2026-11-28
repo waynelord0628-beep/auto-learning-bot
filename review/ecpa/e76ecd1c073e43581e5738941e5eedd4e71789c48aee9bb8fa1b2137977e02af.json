@@ -254,5 +254,60 @@
     "source": "ai_unverified",
     "created_at": "2026-11-28T15:44:00.681Z",
     "review_state": "awaiting_multiselect_support"
+  },
+  {
+    "id": "a583b9e2dfc8feed4bf277af4f6cd336fb57344f69cd5122c33a75d95a4480db",
+    "question": "臺灣海洋產業結構年平均GDP的比例，其中佔比第一是哪一項目？",
+    "options": [
+      "漁業",
+      "海洋旅遊",
+      "海洋運輸",
+      "海洋建築"
+    ],
+    "type": "單選",
+    "course": "臺灣海洋科技產業現況與未來",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "海洋運輸",
+    "source": "ai_unverified",
+    "created_at": "2026-11-28T15:44:35.304Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "0bcf0b983a2a449426b054c7c411b1af2eb3da114d87884f3c3d16460db796ee",
+    "question": "日本近畿大學擁有哪一種非常成功的養殖技術，值得臺灣學習？",
+    "options": [
+      "海洋魚介類繁養殖技術",
+      "牡蠣繁養殖技術",
+      "鮪類海上箱網繁養殖技術",
+      "斑石鯛海上箱網繁養殖技術"
+    ],
+    "type": "單選",
+    "course": "臺灣海洋科技產業現況與未來",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "鮪類海上箱網繁養殖技術",
+    "source": "ai_unverified",
+    "created_at": "2026-11-28T15:44:35.305Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "a84e9297b4f5f328017333156cc2e312409704c4bba38b67d8180aea1e75ff2c",
+    "question": "臺灣能源供給是以進口能源為主，比例高達95%已上。",
+    "options": [
+      "正確",
+      "錯誤"
+    ],
+    "type": "是非",
+    "course": "臺灣海洋科技產業現況與未來",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "正確",
+    "source": "ai_unverified",
+    "created_at": "2026-11-28T15:44:35.306Z",
+    "review_state": "candidate_ready"
   }
 ]
