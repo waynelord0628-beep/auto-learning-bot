@@ -178,5 +178,75 @@
     "source": "ai_unverified",
     "created_at": "2026-11-28T16:50:18.773Z",
     "review_state": "awaiting_multiselect_support"
+  },
+  {
+    "id": "22bedc013ecbc32460461e9f662e1e0be7c04f5198ea01d3886c60abb5a0f9eb",
+    "question": "船舶運輸、漁捕行為是人類傳統用海的方式。",
+    "options": [
+      "正確",
+      "錯誤"
+    ],
+    "type": "是非",
+    "course": "海洋事務之內涵與範疇",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "正確",
+    "source": "ai_unverified",
+    "created_at": "2026-11-28T16:51:03.192Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "9945b18037f68b9ceaefa9bc799585e90e83cb76bed83e754bf641b616a798d7",
+    "question": "在海運及航行內涵中包含了哪些項目？",
+    "options": [
+      "人安",
+      "船安",
+      "航安",
+      "物安"
+    ],
+    "type": "多選",
+    "course": "海洋事務之內涵與範疇",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": null,
+    "source": "ai_unverified",
+    "created_at": "2026-11-28T16:51:03.194Z",
+    "review_state": "awaiting_multiselect_support"
+  },
+  {
+    "id": "99d93e04ce15464dba9fb42bb7ad1cd2079fc0c249fd039cf0db94aede0e7f98",
+    "question": "聯合國秘書長報告書將「海洋事務」視為「海洋政策」學術領域中的一項課程，或甚至一個研究所的名稱。",
+    "options": [
+      "正確",
+      "錯誤"
+    ],
+    "type": "是非",
+    "course": "海洋事務之內涵與範疇",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "正確",
+    "source": "ai_unverified",
+    "created_at": "2026-11-28T16:51:03.195Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "a085ace7186d8499a88842d986b3577f87be911bb4a7d7debe8e1f69e0da4aaf",
+    "question": "在聯合國大會決議（A/RES/38/59）要求下，自一九八四年起聯合國秘書長每年必須向聯合國大會提出海洋法相關發展之年度報告。",
+    "options": [
+      "正確",
+      "錯誤"
+    ],
+    "type": "是非",
+    "course": "海洋事務之內涵與範疇",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "正確",
+    "source": "ai_unverified",
+    "created_at": "2026-11-28T16:51:03.197Z",
+    "review_state": "candidate_ready"
   }
 ]
