@@ -309,5 +309,44 @@
     "source": "ai_unverified",
     "created_at": "2026-11-28T15:44:35.306Z",
     "review_state": "candidate_ready"
+  },
+  {
+    "id": "99a0422278167d3f27eaad29d3b4f7e2a97ae6770bed4f932c03cfae1ba1a652",
+    "question": "發展風電，臺灣需要哪些關鍵人才？",
+    "options": [
+      "環境調查人才",
+      "焊接人才",
+      "公共關係談判人才",
+      "海事工程人才",
+      "以上皆是"
+    ],
+    "type": "單選",
+    "course": "臺灣海洋科技產業現況與未來",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "以上皆是",
+    "source": "ai_unverified",
+    "created_at": "2026-11-29T06:00:52.767Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "ca28e289c468c97ffa7eec5d151fb7e1d0e9edd920507b483c3b14ae3953cb62",
+    "question": "美國海洋產業結構年平均GDP的比例，其中佔比第一是哪一項目？",
+    "options": [
+      "運輸",
+      "旅遊娛樂",
+      "礦產",
+      "船舶建造與維修"
+    ],
+    "type": "單選",
+    "course": "臺灣海洋科技產業現況與未來",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "運輸",
+    "source": "ai_unverified",
+    "created_at": "2026-11-29T06:00:52.770Z",
+    "review_state": "candidate_ready"
   }
 ]
