@@ -431,5 +431,43 @@
     "source": "reported_question",
     "created_at": "2026-11-01T22:39:42.281Z",
     "review_state": "awaiting_evidence"
+  },
+  {
+    "id": "25ce30f23482374830711c1bcb21599b7049b07c3274c2eaf319a334db0b6ecd",
+    "question": "請問以下關於「2010年中國大連新港石油管線爆炸」事件的描述，何者錯誤？",
+    "options": [
+      "起因於油輪卸油作業時發生閃爆",
+      "於洩油作業時法蘭鬆脫",
+      "卸油時閃爆造成管線內原油泄漏發生火災",
+      "海域周圍海水養殖場與海鷗棲息地遭受污染"
+    ],
+    "type": "單選",
+    "course": "國內外漏油汚染案例大剖析",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": null,
+    "source": "ai_unverified",
+    "created_at": "2026-11-29T21:40:20.985Z",
+    "review_state": "awaiting_candidate"
+  },
+  {
+    "id": "dd2e3df004ab9928530660fb67bbc25688be228f51fa7d67bb51a9f084ebe289",
+    "question": "請問以下關於「吉尼號貨輪漏油事件」的敘述，何者錯誤？",
+    "options": [
+      "發生地點為宜蘭蘇澳海岸",
+      "起因為觸礁擱淺，導致船隻多處破裂漏油",
+      "使用油污分散劑進行除油工作",
+      "漏油污染影響區域包含內埤砂灘遊憩區，豆腐岬珊瑚保育區與烏石鼻海岸自然保育區等"
+    ],
+    "type": "單選",
+    "course": "國內外漏油汚染案例大剖析",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": null,
+    "source": "ai_unverified",
+    "created_at": "2026-11-29T21:40:20.986Z",
+    "review_state": "awaiting_candidate"
   }
 ]
