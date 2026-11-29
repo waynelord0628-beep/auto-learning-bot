@@ -10,13 +10,35 @@
     ],
     "type": "單選",
     "course": "海洋產業-藍色經濟與產業永續發展路徑",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "民國112年5月26日",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-25T16:09:18.848Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-06T14:20:07.606Z",
+    "verification_status": "source_supported",
+    "service_failures": 0,
+    "source_review": {
+      "answer": "民國113年1月1日",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2025/02/ee_97.html",
+          "title": "「海洋產業-藍色經濟與產業永續發展路徑」[解答]@e等公務園+e學中心 | PeiGoGo"
+        },
+        {
+          "url": "https://www.peigogo.com/2025/03/ee_37.html",
+          "title": "「海洋產業-藍色經濟與產業永續發展路徑」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-11-29T14:20:02.898Z"
+    },
+    "resolved_answer": "民國113年1月1日"
   },
   {
     "id": "6d09270a550372dca1798684b788a468355024b516657c7fc95b103b29555a2f",
@@ -29,13 +51,31 @@
     ],
     "type": "單選",
     "course": "海洋產業-藍色經濟與產業永續發展路徑",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "社會(Equity)",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-25T16:09:18.849Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "效率(Efficiency)",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2025/02/ee_97.html",
+          "title": "「海洋產業-藍色經濟與產業永續發展路徑」[解答]@e等公務園+e學中心 | PeiGoGo"
+        },
+        {
+          "url": "https://www.peigogo.com/2025/03/ee_37.html",
+          "title": "「海洋產業-藍色經濟與產業永續發展路徑」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-11-29T14:20:03.285Z"
+    },
+    "resolved_answer": "效率(Efficiency)",
+    "verification_status": "source_supported"
   },
   {
     "id": "eb22b2d51ed45e94b939dfc4df7f2a575d458db2401d22fd462530751b63839e",
@@ -48,13 +88,31 @@
     ],
     "type": "單選",
     "course": "海洋產業-藍色經濟與產業永續發展路徑",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "聯合國海洋法公約下國家管轄外區域海洋生物多樣性保育及永續利用協定。",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-25T16:09:18.850Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "聯合國海洋法公約下國家管轄外區域海洋生物多樣性保育及永續利用協定。",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2025/02/ee_97.html",
+          "title": "「海洋產業-藍色經濟與產業永續發展路徑」[解答]@e等公務園+e學中心 | PeiGoGo"
+        },
+        {
+          "url": "https://www.peigogo.com/2025/03/ee_37.html",
+          "title": "「海洋產業-藍色經濟與產業永續發展路徑」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-11-29T14:20:03.573Z"
+    },
+    "resolved_answer": "聯合國海洋法公約下國家管轄外區域海洋生物多樣性保育及永續利用協定。",
+    "verification_status": "source_supported"
   },
   {
     "id": "92471f98cf1538ef747c9d1ca3f9077ee2e771919ca45e4ad408d8c7b20d7f68",
@@ -67,13 +125,31 @@
     ],
     "type": "單選",
     "course": "海洋產業-藍色經濟與產業永續發展路徑",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "2021年",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-25T16:09:18.851Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "2022年",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2025/02/ee_97.html",
+          "title": "「海洋產業-藍色經濟與產業永續發展路徑」[解答]@e等公務園+e學中心 | PeiGoGo"
+        },
+        {
+          "url": "https://www.peigogo.com/2025/03/ee_37.html",
+          "title": "「海洋產業-藍色經濟與產業永續發展路徑」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-11-29T14:20:03.954Z"
+    },
+    "resolved_answer": "2022年",
+    "verification_status": "source_supported"
   },
   {
     "id": "f3c66c74aa56be1e8d040475e2b6bb0f182845d2ea8b9666da52b4d5322869ff",
@@ -86,13 +162,31 @@
     ],
     "type": "單選",
     "course": "海洋產業-藍色經濟與產業永續發展路徑",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "海洋空間規劃",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-25T16:09:46.948Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "海洋空間規劃",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2025/02/ee_97.html",
+          "title": "「海洋產業-藍色經濟與產業永續發展路徑」[解答]@e等公務園+e學中心 | PeiGoGo"
+        },
+        {
+          "url": "https://www.peigogo.com/2025/03/ee_37.html",
+          "title": "「海洋產業-藍色經濟與產業永續發展路徑」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-11-29T14:20:04.289Z"
+    },
+    "resolved_answer": "海洋空間規劃",
+    "verification_status": "source_supported"
   },
   {
     "id": "baf340bc229764e9e8950982205759700d1cabadbc31814ff6b0b50d092d1cf8",
@@ -105,13 +199,31 @@
     ],
     "type": "單選",
     "course": "海洋產業-藍色經濟與產業永續發展路徑",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "建立海洋資料庫",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-25T16:09:46.949Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "辦理海洋產業補助事宜",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2025/02/ee_97.html",
+          "title": "「海洋產業-藍色經濟與產業永續發展路徑」[解答]@e等公務園+e學中心 | PeiGoGo"
+        },
+        {
+          "url": "https://www.peigogo.com/2025/03/ee_37.html",
+          "title": "「海洋產業-藍色經濟與產業永續發展路徑」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-11-29T14:20:04.561Z"
+    },
+    "resolved_answer": "辦理海洋產業補助事宜",
+    "verification_status": "source_supported"
   },
   {
     "id": "bec3eadafa83e5bf8fa283be2113529bfa07440b90b60360511210c1d696796f",
@@ -124,13 +236,31 @@
     ],
     "type": "單選",
     "course": "海洋產業-藍色經濟與產業永續發展路徑",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "加強政策統合協調功能",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-25T16:09:46.950Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "加強政策統合協調功能",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2025/02/ee_97.html",
+          "title": "「海洋產業-藍色經濟與產業永續發展路徑」[解答]@e等公務園+e學中心 | PeiGoGo"
+        },
+        {
+          "url": "https://www.peigogo.com/2025/03/ee_37.html",
+          "title": "「海洋產業-藍色經濟與產業永續發展路徑」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-11-29T14:20:04.865Z"
+    },
+    "resolved_answer": "加強政策統合協調功能",
+    "verification_status": "source_supported"
   },
   {
     "id": "7ab1df99b42adcdabb786cf58a280731912bdd87198460bc973af1b784188130",
@@ -143,13 +273,27 @@
     ],
     "type": "單選",
     "course": "海洋產業-藍色經濟與產業永續發展路徑",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "海洋運輸及輔助",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-25T16:25:42.203Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "海洋運輸及輔助",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2025/03/ee_37.html",
+          "title": "「海洋產業-藍色經濟與產業永續發展路徑」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-11-29T14:20:05.314Z"
+    },
+    "resolved_answer": "海洋運輸及輔助",
+    "verification_status": "source_supported"
   },
   {
     "id": "715ba446a05a4422fac49a99982b5c5352a0afc4627b4c1e8ff662b7669b9855",
@@ -181,13 +325,31 @@
     ],
     "type": "單選",
     "course": "海洋產業-藍色經濟與產業永續發展路徑",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "建構海洋資料庫",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-25T16:25:42.220Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "建構海洋資料庫",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2025/02/ee_97.html",
+          "title": "「海洋產業-藍色經濟與產業永續發展路徑」[解答]@e等公務園+e學中心 | PeiGoGo"
+        },
+        {
+          "url": "https://www.peigogo.com/2025/03/ee_37.html",
+          "title": "「海洋產業-藍色經濟與產業永續發展路徑」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-11-29T14:20:05.618Z"
+    },
+    "resolved_answer": "建構海洋資料庫",
+    "verification_status": "source_supported"
   },
   {
     "id": "9b6bea5ec0a4290f8d2cc6e4bac32af340756b4a7bd614656d91a0b704a85bb4",
@@ -238,13 +400,31 @@
     ],
     "type": "單選",
     "course": "海洋產業-藍色經濟與產業永續發展路徑",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "2022年",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-25T16:26:00.689Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "2019年",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2025/02/ee_97.html",
+          "title": "「海洋產業-藍色經濟與產業永續發展路徑」[解答]@e等公務園+e學中心 | PeiGoGo"
+        },
+        {
+          "url": "https://www.peigogo.com/2025/03/ee_37.html",
+          "title": "「海洋產業-藍色經濟與產業永續發展路徑」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-11-29T14:20:05.928Z"
+    },
+    "resolved_answer": "2019年",
+    "verification_status": "source_supported"
   },
   {
     "id": "787f414080bf742d3ea7eadb8d4fb062ada3e3cec929cf53a70d10344ab7fdca",
@@ -295,13 +475,31 @@
     ],
     "type": "單選",
     "course": "海洋產業-藍色經濟與產業永續發展路徑",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "國家海洋政策綱領",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-25T16:26:00.692Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "海洋基本法",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2025/02/ee_97.html",
+          "title": "「海洋產業-藍色經濟與產業永續發展路徑」[解答]@e等公務園+e學中心 | PeiGoGo"
+        },
+        {
+          "url": "https://www.peigogo.com/2025/03/ee_37.html",
+          "title": "「海洋產業-藍色經濟與產業永續發展路徑」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-11-29T14:20:06.265Z"
+    },
+    "resolved_answer": "海洋基本法",
+    "verification_status": "source_supported"
   },
   {
     "id": "12b806f27abffc6069565d8b29ea07a45d5a65e792771c1977af81b6c2150b08",
@@ -314,14 +512,36 @@
     ],
     "type": "單選",
     "course": "海洋產業-藍色經濟與產業永續發展路徑",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
     "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-25T16:26:00.693Z",
-    "review_state": "awaiting_candidate",
+    "review_state": "source_reviewed",
     "retry_count": 1,
-    "retry_after": "2026-11-27T01:19:44.612Z"
+    "retry_after": "2026-11-27T01:19:44.612Z",
+    "source_review": {
+      "answer": "海洋資訊服務係指從事海洋產業與藍色金融分析處理等服務",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2025/02/ee_97.html",
+          "title": "「海洋產業-藍色經濟與產業永續發展路徑」[解答]@e等公務園+e學中心 | PeiGoGo"
+        },
+        {
+          "url": "https://www.peigogo.com/2025/02/ee_97.html",
+          "title": "「海洋產業-藍色經濟與產業永續發展路徑」[解答]@e等公務園+e學中心 | PeiGoGo"
+        },
+        {
+          "url": "https://www.peigogo.com/2025/03/ee_37.html",
+          "title": "「海洋產業-藍色經濟與產業永續發展路徑」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-11-29T14:20:06.604Z"
+    },
+    "resolved_answer": "海洋資訊服務係指從事海洋產業與藍色金融分析處理等服務",
+    "verification_status": "source_supported"
   }
 ]
