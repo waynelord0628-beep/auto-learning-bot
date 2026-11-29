@@ -198,7 +198,12 @@
     "candidate_answer": "請用不超過300字，條列整理這份文件的核心要點",
     "source": "ai_unverified",
     "created_at": "2026-11-15T04:10:57.431Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-06T10:20:23.691Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   },
   {
     "id": "82ca39ef8ace116781931c99c0e2cf1c8b3907dc756a0a1314bd9dd454b9d2da",
