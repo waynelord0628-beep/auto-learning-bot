@@ -348,5 +348,24 @@
     "source": "ai_unverified",
     "created_at": "2026-11-29T06:00:52.770Z",
     "review_state": "candidate_ready"
+  },
+  {
+    "id": "3980457b208d29a6c5f4b1e97140e9a72208692e57db5cbc4f016242942cd7ed",
+    "question": "2018年臺灣發電結構以哪一種能源為最大宗？",
+    "options": [
+      "核能",
+      "太陽能",
+      "燃氣",
+      "燃煤"
+    ],
+    "type": "單選",
+    "course": "臺灣海洋科技產業現況與未來",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "燃煤",
+    "source": "ai_unverified",
+    "created_at": "2026-11-29T06:01:20.165Z",
+    "review_state": "candidate_ready"
   }
 ]
