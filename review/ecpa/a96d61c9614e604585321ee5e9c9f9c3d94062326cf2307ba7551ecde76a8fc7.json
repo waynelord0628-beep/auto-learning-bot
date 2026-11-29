@@ -223,17 +223,31 @@
     ],
     "type": "單選",
     "course": "1150624性平種子教師培訓",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "未經同意拍攝同學的裙底風光",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-09-18T14:18:18.525Z",
-    "review_state": "candidate_ready",
-    "verify_attempts": 1,
+    "review_state": "source_reviewed",
+    "verify_attempts": 2,
     "verify_policy": "course_first_v2",
-    "verify_after": "2026-10-27T08:42:03.612Z",
-    "verification_status": "insufficient_sources"
+    "verify_after": "2026-12-06T04:20:05.954Z",
+    "verification_status": "source_supported",
+    "service_failures": 0,
+    "source_review": {
+      "answer": "嘲笑男同學講話聲音很細、像女生一樣",
+      "sources": [
+        {
+          "url": "https://secret.ndhu.edu.tw/p/412-1011-18921.php?Lang=zh-tw",
+          "quote": "對他人性別特質或性別認同的嘲笑：取笑同學娘娘腔或男人婆。"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-11-29T04:20:02.325Z"
+    },
+    "resolved_answer": "嘲笑男同學講話聲音很細、像女生一樣"
   },
   {
     "id": "7c83a793bcc589a2acd1c62248fe847ed42202f404562e84c256e9ed306f6eb1",

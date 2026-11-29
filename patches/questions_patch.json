@@ -143958,5 +143958,30 @@
       "model": "gpt-6-luna",
       "checked_at": "2026-11-29T01:19:55.554Z"
     }
+  },
+  {
+    "question": "下列何種行為最符合「性霸凌」的定義？",
+    "type": "單選",
+    "options": [
+      "在網路上放自己裸露上半身的照片",
+      "上課時一直盯著同學的大腿看",
+      "未經同意拍攝同學的裙底風光",
+      "嘲笑男同學講話聲音很細、像女生一樣"
+    ],
+    "course": "1150624性平種子教師培訓",
+    "answer": "嘲笑男同學講話聲音很細、像女生一樣",
+    "source": "official_source_reviewed",
+    "source_review": {
+      "answer": "嘲笑男同學講話聲音很細、像女生一樣",
+      "sources": [
+        {
+          "url": "https://secret.ndhu.edu.tw/p/412-1011-18921.php?Lang=zh-tw",
+          "quote": "對他人性別特質或性別認同的嘲笑：取笑同學娘娘腔或男人婆。"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-11-29T04:20:02.325Z"
+    }
   }
 ]
