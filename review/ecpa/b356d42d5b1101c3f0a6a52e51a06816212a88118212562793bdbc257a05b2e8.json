@@ -27,13 +27,31 @@
     ],
     "type": "是非",
     "course": "【海洋產業】藍色經濟與海洋產業",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-27T00:04:01.610Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-06T14:20:24.986Z",
+    "verification_status": "source_supported",
+    "service_failures": 0,
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/03/ee_181.html",
+          "title": "「【海洋產業】藍色經濟與海洋產業」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-11-29T14:20:20.085Z"
+    },
+    "resolved_answer": "正確"
   },
   {
     "id": "7446f49ef9e58a85bf630e50abe4a8718cf338708febe85b977c5bb6c8dbd3bc",
@@ -46,13 +64,27 @@
     ],
     "type": "單選",
     "course": "【海洋產業】藍色經濟與海洋產業",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "教育上(Education)",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-27T00:04:01.611Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "教育上(Education)",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/03/ee_181.html",
+          "title": "「【海洋產業】藍色經濟與海洋產業」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-11-29T14:20:20.421Z"
+    },
+    "resolved_answer": "教育上(Education)",
+    "verification_status": "source_supported"
   },
   {
     "id": "2e7ad1cd0e6ba47b8c76ebf6fe3f48efe3284884f1588ca70eaac5b645b46dbf",
@@ -65,13 +97,27 @@
     ],
     "type": "單選",
     "course": "【海洋產業】藍色經濟與海洋產業",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "70多億千瓦",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-27T00:04:01.611Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "70多億千瓦",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/03/ee_181.html",
+          "title": "「【海洋產業】藍色經濟與海洋產業」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-11-29T14:20:20.717Z"
+    },
+    "resolved_answer": "70多億千瓦",
+    "verification_status": "source_supported"
   },
   {
     "id": "92b8ea22740c319ecd818dcabaa22405e6f84c710bc231d3fdfbafcc76c4d575",
@@ -103,13 +149,27 @@
     ],
     "type": "單選",
     "course": "【海洋產業】藍色經濟與海洋產業",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "交通部觀光局",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-27T00:04:01.612Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "交通部觀光局",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/03/ee_181.html",
+          "title": "「【海洋產業】藍色經濟與海洋產業」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-11-29T14:20:21.352Z"
+    },
+    "resolved_answer": "交通部觀光局",
+    "verification_status": "source_supported"
   },
   {
     "id": "869321399ec41475b368ff7b1116acad0553fef676725811b8ce6a80ecc628cb",
@@ -120,13 +180,27 @@
     ],
     "type": "是非",
     "course": "【海洋產業】藍色經濟與海洋產業",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-27T00:04:01.613Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/03/ee_181.html",
+          "title": "「【海洋產業】藍色經濟與海洋產業」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-11-29T14:20:21.656Z"
+    },
+    "resolved_answer": "正確",
+    "verification_status": "source_supported"
   },
   {
     "id": "7249f2b44f573d54e916636303a41de8d962cba2b13bbe466274dc7c573aeec8",
@@ -139,13 +213,27 @@
     ],
     "type": "單選",
     "course": "【海洋產業】藍色經濟與海洋產業",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "SDG14保育及永續利用海洋與海洋資源",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-27T00:04:01.613Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "SDG14保育及永續利用海洋與海洋資源",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/03/ee_181.html",
+          "title": "「【海洋產業】藍色經濟與海洋產業」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-11-29T14:20:21.947Z"
+    },
+    "resolved_answer": "SDG14保育及永續利用海洋與海洋資源",
+    "verification_status": "source_supported"
   },
   {
     "id": "bc50211b27868c70c9dfdc87c012a020e2002c0177af6bbc6ff163ce42e5240c",
@@ -156,13 +244,27 @@
     ],
     "type": "是非",
     "course": "【海洋產業】藍色經濟與海洋產業",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "錯誤",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-27T00:04:01.614Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "錯誤",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/03/ee_181.html",
+          "title": "「【海洋產業】藍色經濟與海洋產業」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-11-29T14:20:22.237Z"
+    },
+    "resolved_answer": "錯誤",
+    "verification_status": "source_supported"
   },
   {
     "id": "58ca0b83b7f64db49f68794d489292fd431a192f83ed9cfa819fd9877461696b",
@@ -211,13 +313,27 @@
     ],
     "type": "是非",
     "course": "【海洋產業】藍色經濟與海洋產業",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-27T00:04:42.684Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "錯誤",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/03/ee_181.html",
+          "title": "「【海洋產業】藍色經濟與海洋產業」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-11-29T14:20:22.497Z"
+    },
+    "resolved_answer": "錯誤",
+    "verification_status": "source_supported"
   },
   {
     "id": "1fda481ead9afa5d64360f12411a8cd092381dde9fe24cdb54c805f6679df6e4",
@@ -230,13 +346,27 @@
     ],
     "type": "單選",
     "course": "【海洋產業】藍色經濟與海洋產業",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "藍色海洋願景",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-27T00:04:42.685Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "藍色海洋願景",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/03/ee_181.html",
+          "title": "「【海洋產業】藍色經濟與海洋產業」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-11-29T14:20:22.803Z"
+    },
+    "resolved_answer": "藍色海洋願景",
+    "verification_status": "source_supported"
   },
   {
     "id": "318d0f2e06523201cc68507b4fb65afea9e086c9d48506565eed375b094ff2d6",
@@ -247,13 +377,27 @@
     ],
     "type": "是非",
     "course": "【海洋產業】藍色經濟與海洋產業",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "錯誤",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-27T00:04:42.686Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "錯誤",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/03/ee_181.html",
+          "title": "「【海洋產業】藍色經濟與海洋產業」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-11-29T14:20:23.129Z"
+    },
+    "resolved_answer": "錯誤",
+    "verification_status": "source_supported"
   },
   {
     "id": "0d8d79113b6a316c9dc462e3ccd3774006f9ff0a2a329ba45f3e5d2fba852577",
@@ -266,13 +410,27 @@
     ],
     "type": "單選",
     "course": "【海洋產業】藍色經濟與海洋產業",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "海洋基本法",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-27T00:04:42.686Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "教育基本法",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/03/ee_181.html",
+          "title": "「【海洋產業】藍色經濟與海洋產業」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-11-29T14:20:23.416Z"
+    },
+    "resolved_answer": "教育基本法",
+    "verification_status": "source_supported"
   },
   {
     "id": "e0ded2ae16436d86b7e0ff9c5504ad84823d95ed0248fbff517a364fd1c3a93e",
@@ -291,7 +449,8 @@
     "candidate_answer": "95%",
     "source": "ai_unverified",
     "created_at": "2026-11-27T00:05:17.415Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verification_status": "existing_answer_requires_evidence"
   },
   {
     "id": "e74961e2af5ad4a67d7b9d6fa49873076ae637bf8526d825e741a0fce34fe74b",
@@ -302,13 +461,27 @@
     ],
     "type": "是非",
     "course": "【海洋產業】藍色經濟與海洋產業",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-27T00:05:17.421Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/03/ee_181.html",
+          "title": "「【海洋產業】藍色經濟與海洋產業」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-11-29T14:20:23.719Z"
+    },
+    "resolved_answer": "正確",
+    "verification_status": "source_supported"
   },
   {
     "id": "fb2d59d386a23c624a9ead9e1a7612de806d5c30f62f1bc97229c3ba86234e98",
@@ -321,13 +494,27 @@
     ],
     "type": "單選",
     "course": "【海洋產業】藍色經濟與海洋產業",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "1,000倍",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-27T00:05:17.423Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "1,000倍",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/03/ee_181.html",
+          "title": "「【海洋產業】藍色經濟與海洋產業」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-11-29T14:20:24.032Z"
+    },
+    "resolved_answer": "1,000倍",
+    "verification_status": "source_supported"
   },
   {
     "id": "c6122ce889b6914a4a0d230b7dd53f0f9411fb674d8f0d065e19c06f3c031037",
@@ -357,12 +544,26 @@
     ],
     "type": "是非",
     "course": "【海洋產業】藍色經濟與海洋產業",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-27T04:54:36.768Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/03/ee_181.html",
+          "title": "「【海洋產業】藍色經濟與海洋產業」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-11-29T14:20:24.069Z"
+    },
+    "resolved_answer": "正確",
+    "verification_status": "source_supported"
   }
 ]
