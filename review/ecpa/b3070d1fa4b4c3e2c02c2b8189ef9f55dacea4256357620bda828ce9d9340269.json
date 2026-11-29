@@ -142,7 +142,12 @@
     "candidate_answer": "閱讀能力",
     "source": "ai_unverified",
     "created_at": "2026-10-30T15:18:24.063Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-06T13:20:06.698Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   },
   {
     "id": "6672c1f6a2569cb409b29d9dfceee0afbde7c9023984ea3527f20f516bc1f821",
