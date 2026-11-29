@@ -144359,5 +144359,30 @@
       "model": null,
       "checked_at": "2026-11-29T05:21:08.035Z"
     }
+  },
+  {
+    "question": "我們可以透過以下哪個量表進行失智症「快速」篩檢？",
+    "type": "單選",
+    "options": [
+      "臨床失智症量表（CDR）",
+      "AD-8極早期失智症篩檢量表",
+      "憂鬱症量表",
+      "日常生活活動量表（ADL）"
+    ],
+    "course": "失智友善職場教育訓練",
+    "answer": "AD-8極早期失智症篩檢量表",
+    "source": "official_source_reviewed",
+    "source_review": {
+      "answer": "AD-8極早期失智症篩檢量表",
+      "sources": [
+        {
+          "url": "https://www.mohw.gov.tw/cp-3163-28170-1.html",
+          "quote": "AD8係由聖路易華盛頓大學阿茲海默症研究中心發展，由於該量表只有8題且只需數分鐘實施"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-11-29T06:21:07.149Z"
+    }
   }
 ]
