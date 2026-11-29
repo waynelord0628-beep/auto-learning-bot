@@ -143933,5 +143933,30 @@
       "model": null,
       "checked_at": "2026-11-28T12:19:49.873Z"
     }
+  },
+  {
+    "question": "請選出最接近中文意思的英文：低頭忽視/低頭族",
+    "type": "單選",
+    "options": [
+      "Cream of the Crop/ Cream Rises to the Top",
+      "Protein Shakes and Smoothies",
+      "As Good As Gold",
+      "Phubbing/ Phubber"
+    ],
+    "course": "英語維基＃4",
+    "answer": "Phubbing/ Phubber",
+    "source": "official_source_reviewed",
+    "source_review": {
+      "answer": "Phubbing/ Phubber",
+      "sources": [
+        {
+          "url": "https://www.kinmen.gov.tw/News_Content2.aspx?n=98E3CA7358C89100&s=7CEC6A4EDD897C70&sms=BF7D6D478B935644",
+          "quote": "這種因為滑手機而冷落其他人的舉動，我們會用\"phub\"來形容。"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-11-29T01:19:55.554Z"
+    }
   }
 ]
