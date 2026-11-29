@@ -214,6 +214,11 @@
     "candidate_answer": "聊天",
     "source": "ai_unverified",
     "created_at": "2026-10-30T15:18:24.068Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-06T14:19:52.800Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   }
 ]
