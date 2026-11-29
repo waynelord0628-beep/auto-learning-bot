@@ -190,7 +190,12 @@
     "candidate_answer": "智育",
     "source": "ai_unverified",
     "created_at": "2026-10-30T15:18:24.066Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-06T13:20:47.693Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   },
   {
     "id": "3ee992804c972474a70a98e6f2fab7eb6b99443921c9c4331803ab3a971e72e0",
