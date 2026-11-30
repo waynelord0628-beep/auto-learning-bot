@@ -216,6 +216,11 @@
     "candidate_answer": "1小時30分",
     "source": "ai_unverified",
     "created_at": "2026-11-01T10:18:33.746Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-07T03:20:06.596Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   }
 ]
