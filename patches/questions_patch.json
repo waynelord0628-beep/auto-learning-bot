@@ -145139,5 +145139,30 @@
       "model": "gpt-6-luna",
       "checked_at": "2026-11-30T06:20:32.489Z"
     }
+  },
+  {
+    "question": "下列何者屬於課程中強調的，與獼猴相處的「三不原則」？",
+    "type": "單選",
+    "options": [
+      "不干擾",
+      "不餵食",
+      "不接觸",
+      "以上皆是"
+    ],
+    "course": "獼猴三不與獼猴科普教育",
+    "answer": "以上皆是",
+    "source": "official_source_reviewed",
+    "source_review": {
+      "answer": "以上皆是",
+      "sources": [
+        {
+          "url": "https://elearn.hrd.gov.tw/info/10047332",
+          "quote": "並透過推廣『不接觸、不餵食、不干擾』的三不政策，引導民眾建立與野生動物和平共處的正確觀念。"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-11-30T07:20:12.161Z"
+    }
   }
 ]
