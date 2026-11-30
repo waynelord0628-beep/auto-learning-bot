@@ -145068,5 +145068,30 @@
       "model": null,
       "checked_at": "2026-11-29T14:20:24.069Z"
     }
+  },
+  {
+    "question": "為了避免吸引獼猴，下列哪個行為較正確？",
+    "type": "單選",
+    "options": [
+      "手上拿著塑膠袋爬山",
+      "邊走邊餵食獼猴",
+      "將食物收好不外露",
+      "故意搖動塑膠袋"
+    ],
+    "course": "獼猴三不與獼猴科普教育",
+    "answer": "將食物收好不外露",
+    "source": "official_source_reviewed",
+    "source_review": {
+      "answer": "將食物收好不外露",
+      "sources": [
+        {
+          "url": "https://www.taiwan.nps.gov.tw/home/zh-tw/news/29569.html",
+          "quote": "太管處推動與猴共好新四不「食物不外露、不餵食、不接觸、不挑釁」"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-11-30T03:21:07.856Z"
+    }
   }
 ]
