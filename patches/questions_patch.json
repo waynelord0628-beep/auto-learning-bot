@@ -145164,5 +145164,28 @@
       "model": "gpt-6-luna",
       "checked_at": "2026-11-30T07:20:12.161Z"
     }
+  },
+  {
+    "question": "餵食臺灣獼猴能幫助牠們更容易在野外生存。",
+    "type": "是非",
+    "options": [
+      "正確",
+      "錯誤"
+    ],
+    "course": "獼猴三不與獼猴科普教育",
+    "answer": "錯誤",
+    "source": "official_source_reviewed",
+    "source_review": {
+      "answer": "錯誤",
+      "sources": [
+        {
+          "url": "https://www.taiwan.nps.gov.tw/home/zh-tw/topic/18686.html",
+          "quote": "在野外遇到臺灣獼猴時，應遵循「不餵食、不干擾、不接觸」的三不原則，讓它們繼續在森林中自由地覓食，這樣才能維護它們的健康和生態平衡。"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-11-30T07:21:15.602Z"
+    }
   }
 ]
