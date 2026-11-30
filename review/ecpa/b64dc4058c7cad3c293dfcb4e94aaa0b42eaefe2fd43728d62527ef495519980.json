@@ -502,7 +502,12 @@
     "candidate_answer": "紅屁股",
     "source": "ai_unverified",
     "created_at": "2026-11-13T15:32:53.568Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-07T09:21:42.415Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   },
   {
     "id": "73c896046d7643dbe72896af7121524fcafa40c6a03be6c08b911065a6984628",
