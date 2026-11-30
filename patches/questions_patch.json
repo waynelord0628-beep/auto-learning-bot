@@ -145116,5 +145116,28 @@
       "model": "gpt-6-luna",
       "checked_at": "2026-11-30T06:19:58.815Z"
     }
+  },
+  {
+    "question": "頰囊可以讓臺灣獼猴暫時存放食物、邊走邊吃。",
+    "type": "是非",
+    "options": [
+      "正確",
+      "錯誤"
+    ],
+    "course": "獼猴三不與獼猴科普教育",
+    "answer": "正確",
+    "source": "official_source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://www.nmns.edu.tw/ch/learn/museum-education/theme/Theme-000222/",
+          "quote": "來不及吃下去的東西，就儲存在顎骨下方的兩頰（稱為「頰囊」），所以，兩頰經常凸成球狀。"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-11-30T06:20:32.489Z"
+    }
   }
 ]
