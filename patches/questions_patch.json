@@ -145093,5 +145093,28 @@
       "model": "gpt-6-luna",
       "checked_at": "2026-11-30T03:21:07.856Z"
     }
+  },
+  {
+    "question": "相比於日本獼猴，臺灣獼猴的體型更大。",
+    "type": "是非",
+    "options": [
+      "正確",
+      "錯誤"
+    ],
+    "course": "獼猴三不與獼猴科普教育",
+    "answer": "正確",
+    "source": "official_source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://pedia.cloud.edu.tw/Entry/Detail/?search=%E7%81%A3&title=%E5%8F%B0%E7%81%A3%E7%8D%BC%E7%8C%B4",
+          "quote": "血緣上與日本獼猴及恆河猴極為接近,但體型均較後二者為大,尾亦較長。"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-11-30T06:19:58.815Z"
+    }
   }
 ]
