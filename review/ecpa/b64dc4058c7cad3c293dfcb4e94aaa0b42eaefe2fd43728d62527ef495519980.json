@@ -540,12 +540,30 @@
     ],
     "type": "是非",
     "course": "獼猴三不與獼猴科普教育",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "錯誤",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-18T10:37:10.953Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-07T10:20:26.058Z",
+    "verification_status": "source_supported",
+    "service_failures": 0,
+    "source_review": {
+      "answer": "錯誤",
+      "sources": [
+        {
+          "url": "https://www.taiwan.nps.gov.tw/home/zh-tw/eco-gallery/21526",
+          "quote": "母猴的懷孕期為 5 個半月，一年生一胎，每年的 4 到 6 月間是主要的嬰猴出生季節。"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-11-30T10:20:24.700Z"
+    },
+    "resolved_answer": "錯誤"
   }
 ]
