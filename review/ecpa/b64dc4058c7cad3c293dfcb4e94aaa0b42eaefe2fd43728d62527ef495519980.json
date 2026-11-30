@@ -437,13 +437,31 @@
     ],
     "type": "單選",
     "course": "獼猴三不與獼猴科普教育",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "表示友好",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-12T12:10:51.319Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-07T08:20:22.964Z",
+    "verification_status": "source_supported",
+    "service_failures": 0,
+    "source_review": {
+      "answer": "緊張害怕",
+      "sources": [
+        {
+          "url": "https://www.taiwan.nps.gov.tw/home/zh-tw/quarterly/7983/7697.html",
+          "quote": "出現露齒的「臣服行為」則是猴子感到緊張、害怕"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-11-30T08:20:21.899Z"
+    },
+    "resolved_answer": "緊張害怕"
   },
   {
     "id": "2f0b33fa2a14f707c0afb1d03afb4531a8291f87cc2273b33933f0f114ea3fcd",

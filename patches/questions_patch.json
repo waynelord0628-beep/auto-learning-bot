@@ -145187,5 +145187,30 @@
       "model": "gpt-6-luna",
       "checked_at": "2026-11-30T07:21:15.602Z"
     }
+  },
+  {
+    "question": "獼猴露牙看起來像在微笑的表情，可能代表什麼意思？",
+    "type": "單選",
+    "options": [
+      "表示友好",
+      "喜歡你",
+      "討食物",
+      "緊張害怕"
+    ],
+    "course": "獼猴三不與獼猴科普教育",
+    "answer": "緊張害怕",
+    "source": "official_source_reviewed",
+    "source_review": {
+      "answer": "緊張害怕",
+      "sources": [
+        {
+          "url": "https://www.taiwan.nps.gov.tw/home/zh-tw/quarterly/7983/7697.html",
+          "quote": "出現露齒的「臣服行為」則是猴子感到緊張、害怕"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-11-30T08:20:21.899Z"
+    }
   }
 ]
