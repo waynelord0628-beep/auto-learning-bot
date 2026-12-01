@@ -145306,5 +145306,28 @@
       "model": "gpt-6-luna",
       "checked_at": "2026-12-01T02:20:51.201Z"
     }
+  },
+  {
+    "question": "平時參加防災、減災相關知識與技能培訓，有助於提升災害發生時的應變能力。",
+    "type": "是非",
+    "options": [
+      "正確",
+      "錯誤"
+    ],
+    "course": "全民國防-社區防災工作推動與運用",
+    "answer": "正確",
+    "source": "official_source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://www.nfa.gov.tw/cht/?code=list&ids=58",
+          "quote": "透過民眾的動員、防救災的學習與訓練、災害環境的檢視、減災對策的研擬、社區組織的建立、防救災設施與設備的整備等活動的過程，來改善居住環境的安全，並強化社區整體的防救災能力。"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-01T03:19:57.507Z"
+    }
   }
 ]

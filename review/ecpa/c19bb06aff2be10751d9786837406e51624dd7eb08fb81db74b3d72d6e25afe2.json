@@ -209,13 +209,31 @@
     ],
     "type": "是非",
     "course": "全民國防-社區防災工作推動與運用",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-30T08:01:07.923Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-08T03:20:04.257Z",
+    "verification_status": "source_supported",
+    "service_failures": 0,
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://www.nfa.gov.tw/cht/?code=list&ids=58",
+          "quote": "透過民眾的動員、防救災的學習與訓練、災害環境的檢視、減災對策的研擬、社區組織的建立、防救災設施與設備的整備等活動的過程，來改善居住環境的安全，並強化社區整體的防救災能力。"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-01T03:19:57.507Z"
+    },
+    "resolved_answer": "正確"
   },
   {
     "id": "7bf994c7da82f674ec7807ee6c92590fb6a240af2960f2d0e53226f5b9051394",
