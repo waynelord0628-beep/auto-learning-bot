@@ -735,7 +735,12 @@
     "candidate_answer": "四大超商",
     "source": "ai_unverified",
     "created_at": "2026-11-13T19:55:49.875Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-08T15:20:14.729Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   },
   {
     "id": "0e9b7d00ca269f2544d5d3859e7cd93ec3c4d343502cf2c931ecf1f562b99e70",
