@@ -150,13 +150,31 @@
     ],
     "type": "是非",
     "course": "全民國防-社區防災工作推動與運用",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-30T08:01:07.919Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-08T02:20:54.196Z",
+    "verification_status": "source_supported",
+    "service_failures": 0,
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://www.nfa.gov.tw/cht/index.php?article_id=14897&code=list&flag=detail&ids=21",
+          "quote": "發生災害當下，無論如何均以「保護自己」為最高原則，唯有照顧好自己，才有餘力幫助他人"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-01T02:20:51.201Z"
+    },
+    "resolved_answer": "正確"
   },
   {
     "id": "8efde7275494c3ed2944e2e549339ee01ddd5bf550e446ceb83cc211f0375a5b",

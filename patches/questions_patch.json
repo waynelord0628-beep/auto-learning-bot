@@ -145283,5 +145283,28 @@
       "model": "gpt-6-luna",
       "checked_at": "2026-12-01T01:19:53.485Z"
     }
+  },
+  {
+    "question": "發生災害時，應先確保自身安全，才有餘力進一步幫助他人。",
+    "type": "是非",
+    "options": [
+      "正確",
+      "錯誤"
+    ],
+    "course": "全民國防-社區防災工作推動與運用",
+    "answer": "正確",
+    "source": "official_source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://www.nfa.gov.tw/cht/index.php?article_id=14897&code=list&flag=detail&ids=21",
+          "quote": "發生災害當下，無論如何均以「保護自己」為最高原則，唯有照顧好自己，才有餘力幫助他人"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-01T02:20:51.201Z"
+    }
   }
 ]
