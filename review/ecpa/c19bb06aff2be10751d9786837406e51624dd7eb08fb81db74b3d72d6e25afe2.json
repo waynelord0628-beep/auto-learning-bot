@@ -10,13 +10,31 @@
     ],
     "type": "單選",
     "course": "全民國防-社區防災工作推動與運用",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "紅色警戒",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-30T08:01:07.911Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-08T00:21:02.391Z",
+    "verification_status": "source_supported",
+    "service_failures": 0,
+    "source_review": {
+      "answer": "黃色警戒",
+      "sources": [
+        {
+          "url": "https://246.ardswc.gov.tw/Bulletin/FAQ",
+          "quote": "土石流「黃色警戒」的意義為當某地區的「預測雨量」大於當地的「土石流警戒基準值」，農村發展及水土保持署即針對該地區發布黃色警戒。"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-01T00:20:56.673Z"
+    },
+    "resolved_answer": "黃色警戒"
   },
   {
     "id": "a347356462b6635f5f5d85c29285262dd45799fd796b8959d63d840fe515e5f5",

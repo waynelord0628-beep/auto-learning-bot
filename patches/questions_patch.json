@@ -145235,5 +145235,30 @@
       "model": "gpt-6-luna",
       "checked_at": "2026-11-30T10:20:24.700Z"
     }
+  },
+  {
+    "question": "某地區的「預測雨量」已大於土石流警戒基準值，此時應發布哪一種警戒？",
+    "type": "單選",
+    "options": [
+      "綠色警戒",
+      "白色警戒",
+      "黃色警戒",
+      "紅色警戒"
+    ],
+    "course": "全民國防-社區防災工作推動與運用",
+    "answer": "黃色警戒",
+    "source": "official_source_reviewed",
+    "source_review": {
+      "answer": "黃色警戒",
+      "sources": [
+        {
+          "url": "https://246.ardswc.gov.tw/Bulletin/FAQ",
+          "quote": "土石流「黃色警戒」的意義為當某地區的「預測雨量」大於當地的「土石流警戒基準值」，農村發展及水土保持署即針對該地區發布黃色警戒。"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-01T00:20:56.673Z"
+    }
   }
 ]
