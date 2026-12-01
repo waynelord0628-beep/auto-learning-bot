@@ -428,13 +428,31 @@
     ],
     "type": "單選",
     "course": "民眾版CPR+AED教學影片",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "ABCD",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-13T19:55:22.942Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-08T14:21:08.593Z",
+    "verification_status": "source_supported",
+    "service_failures": 0,
+    "source_review": {
+      "answer": "ABCD",
+      "sources": [
+        {
+          "url": "https://www.mohw.gov.tw/cp-3199-22276-1.html",
+          "quote": "規定交通要衝、長距離交通工具、觀光旅遊地區、學校、大型集會場所、大型休閒場所、大型購物場所、旅宿場所及大型公眾浴場或溫泉區等八大類場所"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-01T14:21:05.550Z"
+    },
+    "resolved_answer": "ABCD"
   },
   {
     "id": "b8e24b7eefe150bdf0434f794438747b900d9b13289e2c600755482260d14c21",

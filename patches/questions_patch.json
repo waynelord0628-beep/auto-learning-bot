@@ -145668,5 +145668,30 @@
       "model": "gpt-6-luna",
       "checked_at": "2026-12-01T13:21:11.326Z"
     }
+  },
+  {
+    "question": "回想一下台灣的現況，根據專家建議，哪些地方應該放置AED?\na.交通要衝 b.學校機構 c.大型休閒場所 d.大型購物場所",
+    "type": "單選",
+    "options": [
+      "ABCD",
+      "ABC",
+      "ABD",
+      "ACD"
+    ],
+    "course": "民眾版CPR+AED教學影片",
+    "answer": "ABCD",
+    "source": "official_source_reviewed",
+    "source_review": {
+      "answer": "ABCD",
+      "sources": [
+        {
+          "url": "https://www.mohw.gov.tw/cp-3199-22276-1.html",
+          "quote": "規定交通要衝、長距離交通工具、觀光旅遊地區、學校、大型集會場所、大型休閒場所、大型購物場所、旅宿場所及大型公眾浴場或溫泉區等八大類場所"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-01T14:21:05.550Z"
+    }
   }
 ]
