@@ -72,17 +72,31 @@
     ],
     "type": "單選",
     "course": "疫情報導115年5月份教材",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "Salmonella enterica serovar Paratyphi A, B, C",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-04T19:07:17.444Z",
-    "review_state": "candidate_ready",
-    "verify_attempts": 2,
+    "review_state": "source_reviewed",
+    "verify_attempts": 3,
     "verify_policy": "course_first_v2",
-    "verify_after": "2026-11-26T08:20:47.982Z",
-    "verification_status": "insufficient_sources"
+    "verify_after": "2026-12-08T09:20:36.742Z",
+    "verification_status": "source_supported",
+    "service_failures": 0,
+    "source_review": {
+      "answer": "Salmonella enterica serovar Paratyphi A, B, C",
+      "sources": [
+        {
+          "url": "https://www.cdc.gov.tw/EpidemicTheme/Detail/wRe2wQO2JCW83hbs2HNztA?archiveId=ANPSmcVdm-gBYs8rqa4wSA",
+          "quote": "副傷寒是由副傷寒沙門氏桿菌(Salmonella enterica subsp. enterica serovar Paratyphi A, Paratyphi B, Paratyphi C)感染所致。"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-01T09:20:35.614Z"
+    },
+    "resolved_answer": "Salmonella enterica serovar Paratyphi A, B, C"
   },
   {
     "id": "0a25e031bdda40b88ab678246a27684ab3b5d4a3baedac3fb6cf9b9d25da0117",

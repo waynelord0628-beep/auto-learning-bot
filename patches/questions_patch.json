@@ -145452,5 +145452,30 @@
       "model": "gpt-6-luna",
       "checked_at": "2026-12-01T08:19:53.693Z"
     }
+  },
+  {
+    "question": "關於副傷寒的致病原，下列何者正確？",
+    "type": "單選",
+    "options": [
+      "Salmonella Typhi",
+      "Salmonella enterica serovar Paratyphi A, B, C",
+      "Escherichia coli O157:H7",
+      "Shigella dysenteriae"
+    ],
+    "course": "疫情報導115年5月份教材",
+    "answer": "Salmonella enterica serovar Paratyphi A, B, C",
+    "source": "official_source_reviewed",
+    "source_review": {
+      "answer": "Salmonella enterica serovar Paratyphi A, B, C",
+      "sources": [
+        {
+          "url": "https://www.cdc.gov.tw/EpidemicTheme/Detail/wRe2wQO2JCW83hbs2HNztA?archiveId=ANPSmcVdm-gBYs8rqa4wSA",
+          "quote": "副傷寒是由副傷寒沙門氏桿菌(Salmonella enterica subsp. enterica serovar Paratyphi A, Paratyphi B, Paratyphi C)感染所致。"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-01T09:20:35.614Z"
+    }
   }
 ]
