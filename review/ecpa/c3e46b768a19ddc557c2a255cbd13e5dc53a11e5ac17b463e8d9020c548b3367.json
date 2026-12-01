@@ -19,10 +19,11 @@
     "review_state": "awaiting_evidence",
     "retry_count": 3,
     "retry_after": "2026-11-12T06:19:42.859Z",
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "verify_policy": "course_first_v2",
-    "verify_after": "2026-11-26T08:20:30.648Z",
-    "verification_status": "insufficient_sources"
+    "verify_after": "2026-12-08T09:20:21.442Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   },
   {
     "id": "49da9c5c0a836b7b11b6d894a440fad58c0203b87e42861f86317c0d68961b71",
