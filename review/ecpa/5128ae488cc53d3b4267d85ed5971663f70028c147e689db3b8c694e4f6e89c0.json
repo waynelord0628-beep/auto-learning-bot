@@ -174,5 +174,97 @@
     "source": "ai_unverified",
     "created_at": "2026-12-01T02:45:48.466Z",
     "review_state": "candidate_ready"
+  },
+  {
+    "id": "45c0c5e81d15fba1357c7f59ccd604a520f40c598111c6a2fac050ac03135ddf",
+    "question": "支持障礙者的面向，可以從以下哪項切入協助？",
+    "options": [
+      "協助發展生活感知",
+      "協助表達對事件的想法",
+      "鼓勵做決定及負責任",
+      "以上皆是"
+    ],
+    "type": "單選",
+    "course": "認識CRPD~CRPD落實於機構服務對象的I.S.P",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "以上皆是",
+    "source": "ai_unverified",
+    "created_at": "2026-12-01T02:46:26.396Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "4f0030775472b35aedc33749d270e7a12bc1ccf0e4b0d1637bd4a7541e2f07a2",
+    "question": "訂定個別化支持計畫目標時，要考量結果是否可觀察、可測量。",
+    "options": [
+      "正確",
+      "錯誤"
+    ],
+    "type": "是非",
+    "course": "認識CRPD~CRPD落實於機構服務對象的I.S.P",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "正確",
+    "source": "ai_unverified",
+    "created_at": "2026-12-01T02:46:26.398Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "ba9dbbea70bd7ca5011965dfaee1c47440bbe85839911328c9e861a89063759f",
+    "question": "關於自主決定的支持協助方式，何者正確？",
+    "options": [
+      "給予更多時間作決定",
+      "以易讀方式提供資訊",
+      "運用多元方式提供資訊，如透過視覺或聽覺",
+      "提供溝通支持，如溝通輔具"
+    ],
+    "type": "多選",
+    "course": "認識CRPD~CRPD落實於機構服務對象的I.S.P",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": null,
+    "source": "ai_unverified",
+    "created_at": "2026-12-01T02:46:26.399Z",
+    "review_state": "awaiting_multiselect_support"
+  },
+  {
+    "id": "80281222c1ffc4986260f259ab3c815002c8d539e311debd30648924dd8785dd",
+    "question": "個別化支持計畫的需涵蓋的內容重點，下列哪些正確？",
+    "options": [
+      "目標",
+      "支持型態",
+      "支持時間頻率",
+      "支持策略",
+      "替代方式"
+    ],
+    "type": "多選",
+    "course": "認識CRPD~CRPD落實於機構服務對象的I.S.P",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": null,
+    "source": "ai_unverified",
+    "created_at": "2026-12-01T02:46:26.399Z",
+    "review_state": "awaiting_multiselect_support"
+  },
+  {
+    "id": "3ba1eb74b4f9c3eabf249b9a23fe2991c29e72adffe5190377aa8f1478dc3e42",
+    "question": "訂定個別化支持計畫要和障礙者一起參與完成。",
+    "options": [
+      "正確",
+      "錯誤"
+    ],
+    "type": "是非",
+    "course": "認識CRPD~CRPD落實於機構服務對象的I.S.P",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "正確",
+    "source": "ai_unverified",
+    "created_at": "2026-12-01T02:46:26.400Z",
+    "review_state": "candidate_ready"
   }
 ]
