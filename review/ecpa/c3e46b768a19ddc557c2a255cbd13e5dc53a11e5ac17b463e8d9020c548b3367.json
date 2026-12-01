@@ -109,14 +109,32 @@
     ],
     "type": "單選",
     "course": "疫情報導115年5月份教材",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "嬰幼兒在出生滿2、4、6、8 個月及5 歲時接種一劑疫苗。",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-04T19:07:17.444Z",
-    "review_state": "candidate_ready",
+    "review_state": "source_reviewed",
     "retry_count": 1,
-    "retry_after": "2026-11-07T12:19:43.521Z"
+    "retry_after": "2026-11-07T12:19:43.521Z",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-08T10:20:04.594Z",
+    "verification_status": "source_supported",
+    "service_failures": 0,
+    "source_review": {
+      "answer": "嬰幼兒在出生滿2、4、6、18 個月及5 歲時接種一劑疫苗。",
+      "sources": [
+        {
+          "url": "https://www.cdc.gov.tw/Category/Page/nE7gtdlnvDmBx00FwsJd2Q",
+          "quote": "我國現行之接種時程為出生滿2個月、出生滿4個月、出生滿6個月及出生滿1年6個月個接種一劑DTaP-Hib-IPV疫苗，滿5歲至入國小前接種一劑白喉破傷風非細胞性百日咳及不活化小兒麻痺混合疫苗(DTaP-IPV/Tdap-IPV)。"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-01T10:20:02.559Z"
+    },
+    "resolved_answer": "嬰幼兒在出生滿2、4、6、18 個月及5 歲時接種一劑疫苗。"
   }
 ]

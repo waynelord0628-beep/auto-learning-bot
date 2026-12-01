@@ -145477,5 +145477,30 @@
       "model": "gpt-6-luna",
       "checked_at": "2026-12-01T09:20:35.614Z"
     }
+  },
+  {
+    "question": "我國現行百日咳相關疫苗之預防接種時程，以下何者為是?",
+    "type": "單選",
+    "options": [
+      "嬰幼兒在出生滿2、4、6、8 個月時接種一劑疫苗。",
+      "嬰幼兒在出生滿2、4、6、18 個月時接種一劑疫苗。",
+      "嬰幼兒在出生滿2、4、6、8 個月及5 歲時接種一劑疫苗。",
+      "嬰幼兒在出生滿2、4、6、18 個月及5 歲時接種一劑疫苗。"
+    ],
+    "course": "疫情報導115年5月份教材",
+    "answer": "嬰幼兒在出生滿2、4、6、18 個月及5 歲時接種一劑疫苗。",
+    "source": "official_source_reviewed",
+    "source_review": {
+      "answer": "嬰幼兒在出生滿2、4、6、18 個月及5 歲時接種一劑疫苗。",
+      "sources": [
+        {
+          "url": "https://www.cdc.gov.tw/Category/Page/nE7gtdlnvDmBx00FwsJd2Q",
+          "quote": "我國現行之接種時程為出生滿2個月、出生滿4個月、出生滿6個月及出生滿1年6個月個接種一劑DTaP-Hib-IPV疫苗，滿5歲至入國小前接種一劑白喉破傷風非細胞性百日咳及不活化小兒麻痺混合疫苗(DTaP-IPV/Tdap-IPV)。"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-01T10:20:02.559Z"
+    }
   }
 ]
