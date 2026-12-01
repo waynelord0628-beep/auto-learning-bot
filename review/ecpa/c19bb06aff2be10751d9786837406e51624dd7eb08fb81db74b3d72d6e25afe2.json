@@ -410,13 +410,35 @@
     ],
     "type": "單選",
     "course": "全民國防-社區防災工作推動與運用",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "優先保護自己並提升自身防災能力",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-30T08:01:45.769Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-08T05:20:25.406Z",
+    "verification_status": "source_supported",
+    "service_failures": 0,
+    "source_review": {
+      "answer": "優先保護自己並提升自身防災能力",
+      "sources": [
+        {
+          "url": "https://www.nfa.gov.tw/cht/?code=list&ids=58",
+          "quote": "透過民眾的動員、防救災的學習與訓練、災害環境的檢視、減災對策的研擬、社區組織的建立、防救災設施與設備的整備等活動的過程，來改善居住環境的安全，並強化社區整體的防救災能力。"
+        },
+        {
+          "url": "https://www.ly.gov.tw/Pages/Detail.aspx?nodeid=6590&pid=236670",
+          "quote": "在災害來臨時，民眾必先能夠自救，之後才能救人"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-01T05:20:24.265Z"
+    },
+    "resolved_answer": "優先保護自己並提升自身防災能力"
   },
   {
     "id": "15b9705578e8f6f2a5046f335d042156a6c551e03dd4816ba2970a12712b4a45",

@@ -145375,5 +145375,34 @@
       "model": "gpt-6-luna",
       "checked_at": "2026-12-01T05:19:55.379Z"
     }
+  },
+  {
+    "question": "下列哪一項最符合災害防救「自助」的核心理念？",
+    "type": "單選",
+    "options": [
+      "等待救難人員抵達再採取行動",
+      "優先保護自己並提升自身防災能力",
+      "災害發生後立即前往協助其他社區",
+      "將所有防災工作交由政府處理"
+    ],
+    "course": "全民國防-社區防災工作推動與運用",
+    "answer": "優先保護自己並提升自身防災能力",
+    "source": "official_source_reviewed",
+    "source_review": {
+      "answer": "優先保護自己並提升自身防災能力",
+      "sources": [
+        {
+          "url": "https://www.nfa.gov.tw/cht/?code=list&ids=58",
+          "quote": "透過民眾的動員、防救災的學習與訓練、災害環境的檢視、減災對策的研擬、社區組織的建立、防救災設施與設備的整備等活動的過程，來改善居住環境的安全，並強化社區整體的防救災能力。"
+        },
+        {
+          "url": "https://www.ly.gov.tw/Pages/Detail.aspx?nodeid=6590&pid=236670",
+          "quote": "在災害來臨時，民眾必先能夠自救，之後才能救人"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-01T05:20:24.265Z"
+    }
   }
 ]
