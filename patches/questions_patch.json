@@ -145429,5 +145429,28 @@
       "model": "gpt-6-luna",
       "checked_at": "2026-12-01T05:20:46.341Z"
     }
+  },
+  {
+    "question": "為確保密碼一致性，各系統密碼包含電子郵件信箱密碼盡可能設定為一樣，減少密碼遺失造成系統無法登入狀況。",
+    "type": "是非",
+    "options": [
+      "正確",
+      "錯誤"
+    ],
+    "course": "桃園市政府地政局115年度「資通安全通識教育訓練課程」",
+    "answer": "錯誤",
+    "source": "official_source_reviewed",
+    "source_review": {
+      "answer": "錯誤",
+      "sources": [
+        {
+          "url": "https://moda.gov.tw/ACS/press/news/press/18660",
+          "quote": "避免在社群媒體、電子郵件與網路銀行使用相同密碼，一旦其中一個遭駭，將導致各平台、服務的帳密連鎖遭竊不得不慎。"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-01T08:19:53.693Z"
+    }
   }
 ]

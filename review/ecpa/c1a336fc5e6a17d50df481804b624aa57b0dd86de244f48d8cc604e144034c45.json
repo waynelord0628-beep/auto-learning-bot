@@ -74,13 +74,31 @@
     ],
     "type": "是非",
     "course": "桃園市政府地政局115年度「資通安全通識教育訓練課程」",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "錯誤",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-02T17:52:55.615Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-08T08:19:56.780Z",
+    "verification_status": "source_supported",
+    "service_failures": 0,
+    "source_review": {
+      "answer": "錯誤",
+      "sources": [
+        {
+          "url": "https://moda.gov.tw/ACS/press/news/press/18660",
+          "quote": "避免在社群媒體、電子郵件與網路銀行使用相同密碼，一旦其中一個遭駭，將導致各平台、服務的帳密連鎖遭竊不得不慎。"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-01T08:19:53.693Z"
+    },
+    "resolved_answer": "錯誤"
   },
   {
     "id": "6f93f6769cdaba1e40e54c20681143f09823d837b7b39d707bd379f26b1dbe99",
