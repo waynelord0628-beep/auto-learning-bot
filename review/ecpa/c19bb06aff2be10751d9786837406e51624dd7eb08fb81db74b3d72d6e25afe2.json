@@ -45,13 +45,31 @@
     ],
     "type": "是非",
     "course": "全民國防-社區防災工作推動與運用",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "錯誤",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-30T08:01:07.913Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-08T01:19:58.415Z",
+    "verification_status": "source_supported",
+    "service_failures": 0,
+    "source_review": {
+      "answer": "錯誤",
+      "sources": [
+        {
+          "url": "https://www.nfa.gov.tw/cht/index.php?article_id=18936&code=list&flag=detail&ids=1468",
+          "quote": "備妥之後，在背包外標註更新日期，以提醒記得每半年檢查一次緊急避難包，除確保物品無損壞、遺漏或已屆使用期限需替換之情形。"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-01T01:19:53.485Z"
+    },
+    "resolved_answer": "錯誤"
   },
   {
     "id": "d3fdcc983163c290a5740fcdaaf862f4e195cae131e9c446bfd03ce84b16c571",

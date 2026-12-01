@@ -145260,5 +145260,28 @@
       "model": "gpt-6-luna",
       "checked_at": "2026-12-01T00:20:56.673Z"
     }
+  },
+  {
+    "question": "緊急避難包只要準備一次即可，不需要定期檢查或更新內容物。",
+    "type": "是非",
+    "options": [
+      "正確",
+      "錯誤"
+    ],
+    "course": "全民國防-社區防災工作推動與運用",
+    "answer": "錯誤",
+    "source": "official_source_reviewed",
+    "source_review": {
+      "answer": "錯誤",
+      "sources": [
+        {
+          "url": "https://www.nfa.gov.tw/cht/index.php?article_id=18936&code=list&flag=detail&ids=1468",
+          "quote": "備妥之後，在背包外標註更新日期，以提醒記得每半年檢查一次緊急避難包，除確保物品無損壞、遺漏或已屆使用期限需替換之情形。"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-01T01:19:53.485Z"
+    }
   }
 ]
