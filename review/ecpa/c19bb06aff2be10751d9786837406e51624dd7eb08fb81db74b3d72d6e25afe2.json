@@ -276,7 +276,12 @@
     "candidate_answer": "協助傳達避難及疏散撤離通知",
     "source": "ai_unverified",
     "created_at": "2026-11-30T08:01:07.926Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-08T03:20:49.174Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   },
   {
     "id": "af9a4b5ad62defc33923ddc08ed2c7285389880bb89d9dbbf201773ed705c58e",
