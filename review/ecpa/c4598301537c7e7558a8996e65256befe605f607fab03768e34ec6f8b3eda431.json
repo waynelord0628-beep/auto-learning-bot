@@ -396,13 +396,35 @@
     ],
     "type": "單選",
     "course": "海洋生物多樣性及其保育",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
     "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-28T08:46:19.664Z",
-    "review_state": "awaiting_candidate"
+    "review_state": "source_reviewed",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-08T12:20:55.681Z",
+    "verification_status": "source_supported",
+    "service_failures": 0,
+    "source_review": {
+      "answer": "劃設海洋保護區",
+      "sources": [
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15329223975",
+          "title": "海洋生物多樣性及其保育《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        },
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15329223975",
+          "title": "海洋生物多樣性及其保育《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-01T12:20:50.444Z"
+    },
+    "resolved_answer": "劃設海洋保護區"
   },
   {
     "id": "ef45745e95f9e72d645eed03bbb28c50589d1a36ae9d986941a718ce7c2906d0",
@@ -432,13 +454,31 @@
     ],
     "type": "是非",
     "course": "海洋生物多樣性及其保育",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-28T08:46:19.665Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15329223975",
+          "title": "海洋生物多樣性及其保育《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        },
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15329223975",
+          "title": "海洋生物多樣性及其保育《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-01T12:20:52.173Z"
+    },
+    "resolved_answer": "正確",
+    "verification_status": "source_supported"
   },
   {
     "id": "cf69105d49f0532a0575dd37d203b899d7c3a393607561468712cbaca714692f",
@@ -451,13 +491,31 @@
     ],
     "type": "單選",
     "course": "海洋生物多樣性及其保育",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "棲地破壞",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-28T08:47:01.413Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "棲地破壞",
+      "sources": [
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15329223975",
+          "title": "海洋生物多樣性及其保育《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        },
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15329223975",
+          "title": "海洋生物多樣性及其保育《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-01T12:20:52.749Z"
+    },
+    "resolved_answer": "棲地破壞",
+    "verification_status": "source_supported"
   },
   {
     "id": "f901659a7ac80236994e83e30064132f4f0619d5d82dc75ef0813254ab96c1ad",
@@ -468,13 +526,31 @@
     ],
     "type": "是非",
     "course": "海洋生物多樣性及其保育",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-28T08:47:01.414Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15329223975",
+          "title": "海洋生物多樣性及其保育《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        },
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15329223975",
+          "title": "海洋生物多樣性及其保育《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-01T12:20:53.334Z"
+    },
+    "resolved_answer": "正確",
+    "verification_status": "source_supported"
   },
   {
     "id": "5af915ddb7127ce0b09d405d741c5927dc156ed2475bbb7cabe82537d72dff75",
@@ -487,12 +563,30 @@
     ],
     "type": "單選",
     "course": "海洋生物多樣性及其保育",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "大魚",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-28T08:47:01.416Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "大魚",
+      "sources": [
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15329223975",
+          "title": "海洋生物多樣性及其保育《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        },
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15329223975",
+          "title": "海洋生物多樣性及其保育《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-01T12:20:53.858Z"
+    },
+    "resolved_answer": "大魚",
+    "verification_status": "source_supported"
   }
 ]
