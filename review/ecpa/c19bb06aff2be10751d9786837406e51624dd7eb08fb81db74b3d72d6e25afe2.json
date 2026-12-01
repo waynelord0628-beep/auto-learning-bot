@@ -292,13 +292,31 @@
     ],
     "type": "是非",
     "course": "全民國防-社區防災工作推動與運用",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "錯誤",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-30T08:01:45.765Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-08T04:20:06.964Z",
+    "verification_status": "source_supported",
+    "service_failures": 0,
+    "source_review": {
+      "answer": "錯誤",
+      "sources": [
+        {
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0120014",
+          "quote": "於災害發生或有發生之虞時，直轄市、縣（市）政府及鄉（鎮、市）、山地原住民區公所首長應視災害規模成立災害應變中心，並擔任指揮官"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-01T04:20:01.766Z"
+    },
+    "resolved_answer": "錯誤"
   },
   {
     "id": "1f71e1213a24f03c976bc5979799d77a7950c657524fe346c26762d90156aeb6",
