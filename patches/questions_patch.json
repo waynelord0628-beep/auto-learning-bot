@@ -145404,5 +145404,30 @@
       "model": "gpt-6-luna",
       "checked_at": "2026-12-01T05:20:24.265Z"
     }
+  },
+  {
+    "question": "下列哪一個情境最符合災害防救中的「互助」？",
+    "type": "單選",
+    "options": [
+      "消防局派員執行搜救任務",
+      "政府設置災害應變中心",
+      "企業捐贈物資給地方政府",
+      "地震後確認鄰居是否安全並互相協助"
+    ],
+    "course": "全民國防-社區防災工作推動與運用",
+    "answer": "地震後確認鄰居是否安全並互相協助",
+    "source": "official_source_reviewed",
+    "source_review": {
+      "answer": "地震後確認鄰居是否安全並互相協助",
+      "sources": [
+        {
+          "url": "https://web.tainan.gov.tw/publicdisaster/News_Content.aspx?n=21196&s=8843539",
+          "quote": "「互助」則是鄰里之間彼此關懷、相互協助，尤其在災害發生時，主動留意獨居長者、行動不便者及弱勢家庭的需求"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-01T05:20:46.341Z"
+    }
   }
 ]
