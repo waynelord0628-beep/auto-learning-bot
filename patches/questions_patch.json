@@ -145643,5 +145643,30 @@
       "model": null,
       "checked_at": "2026-12-01T12:20:53.858Z"
     }
+  },
+  {
+    "question": "已經取得合格急救證照，但是在前往支援CPR 路上發現自己忘了該怎麼做時，\n下列何者做法較為適當?",
+    "type": "單選",
+    "options": [
+      "就算了，反正會有其他人上前幫忙",
+      "只要有胸部按壓就好，深淺快慢不重要",
+      "先過去看看，不要出手幫忙",
+      "將報案手機開啟擴音或視訊，配合119 派遣員的指導進行CPR"
+    ],
+    "course": "民眾版CPR+AED教學影片",
+    "answer": "將報案手機開啟擴音或視訊，配合119 派遣員的指導進行CPR",
+    "source": "official_source_reviewed",
+    "source_review": {
+      "answer": "將報案手機開啟擴音或視訊，配合119 派遣員的指導進行CPR",
+      "sources": [
+        {
+          "url": "https://www.nfa.gov.tw/pro/index.php?article_id=905&code=list&flag=detail&ids=113",
+          "quote": "別擔心，就算什麼都不會做，打完119後，不要掛斷電話並開擴音，派遣員會協助你完成救人的使命。"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-01T13:21:11.326Z"
+    }
   }
 ]

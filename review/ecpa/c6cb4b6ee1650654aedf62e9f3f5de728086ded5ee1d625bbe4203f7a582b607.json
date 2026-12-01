@@ -235,13 +235,31 @@
     ],
     "type": "單選",
     "course": "民眾版CPR+AED教學影片",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "將報案手機開啟擴音或視訊，配合119 派遣員的指導進行CPR",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-13T19:54:44.907Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-08T13:21:15.810Z",
+    "verification_status": "source_supported",
+    "service_failures": 0,
+    "source_review": {
+      "answer": "將報案手機開啟擴音或視訊，配合119 派遣員的指導進行CPR",
+      "sources": [
+        {
+          "url": "https://www.nfa.gov.tw/pro/index.php?article_id=905&code=list&flag=detail&ids=113",
+          "quote": "別擔心，就算什麼都不會做，打完119後，不要掛斷電話並開擴音，派遣員會協助你完成救人的使命。"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-01T13:21:11.326Z"
+    },
+    "resolved_answer": "將報案手機開啟擴音或視訊，配合119 派遣員的指導進行CPR"
   },
   {
     "id": "21e5368a3c69cdbcf4e31a7ea6b6b2a9e03e7f22fc60e1ebb26cf12fe867362b",
