@@ -449,6 +449,11 @@
     "candidate_answer": "勞工在職時，於一定期間也需要進行健康檢查。",
     "source": "ai_unverified",
     "created_at": "2026-10-29T12:09:37.630Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-09T15:21:27.733Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   }
 ]
