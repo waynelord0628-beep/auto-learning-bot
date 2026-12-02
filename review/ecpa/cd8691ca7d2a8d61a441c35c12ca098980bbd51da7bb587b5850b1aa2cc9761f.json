@@ -294,17 +294,31 @@
     ],
     "type": "是非",
     "course": "工作者的職業安全衛生保障(Html5)",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-09-14T07:51:37.297Z",
-    "review_state": "candidate_ready",
-    "verify_attempts": 1,
+    "review_state": "source_reviewed",
+    "verify_attempts": 2,
     "verify_policy": "course_first_v2",
-    "verify_after": "2026-10-27T08:41:55.692Z",
-    "verification_status": "insufficient_sources"
+    "verify_after": "2026-12-09T12:20:29.480Z",
+    "verification_status": "source_supported",
+    "service_failures": 0,
+    "source_review": {
+      "answer": "錯誤",
+      "sources": [
+        {
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?feature=default&id=549&kv=default&pcode=N0060001",
+          "quote": "事業單位勞工人數在五十人以上者，應置勞工健康服務人員或委託勞工健康服務專業機構"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-02T12:20:28.052Z"
+    },
+    "resolved_answer": "錯誤"
   },
   {
     "id": "b860128be1f62fbea4c10180576fc3b804611e303afe478bf3d304cf198b33cd",

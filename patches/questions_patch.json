@@ -146046,5 +146046,28 @@
       "model": "gpt-6-luna",
       "checked_at": "2026-12-02T12:19:59.868Z"
     }
+  },
+  {
+    "question": "事業單位勞工人數在十人以上者，應雇用或特約醫護人員，辦理健康管理、職業病預防及健康促進勞工健康保護事項。",
+    "type": "是非",
+    "options": [
+      "正確",
+      "錯誤"
+    ],
+    "course": "工作者的職業安全衛生保障(Html5)",
+    "answer": "錯誤",
+    "source": "official_source_reviewed",
+    "source_review": {
+      "answer": "錯誤",
+      "sources": [
+        {
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?feature=default&id=549&kv=default&pcode=N0060001",
+          "quote": "事業單位勞工人數在五十人以上者，應置勞工健康服務人員或委託勞工健康服務專業機構"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-02T12:20:28.052Z"
+    }
   }
 ]
