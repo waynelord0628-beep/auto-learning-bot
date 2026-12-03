@@ -670,5 +670,24 @@
     },
     "resolved_answer": "作為企業資料治理能力的認證標準，強化資料保護的責任與實力",
     "verification_status": "source_supported"
+  },
+  {
+    "id": "631cf905d2974704aa1ca35b254a1e8d956de0bc97011b93dc9e69299b799067",
+    "question": "在 AI 深入日常流程後，公務人員的角色將如何轉變？",
+    "options": [
+      "完全被 AI 取代",
+      "從執行者變成能設定目標、釐清判準、引導 AI 協作的專業引導者",
+      "維持傳統執行者的角色",
+      "完全不需學習新技能"
+    ],
+    "type": "單選",
+    "course": "AI 與未來治理：從全球案例到公務行動",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "從執行者變成能設定目標、釐清判準、引導 AI 協作的專業引導者",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T03:54:09.930Z",
+    "review_state": "candidate_ready"
   }
 ]
