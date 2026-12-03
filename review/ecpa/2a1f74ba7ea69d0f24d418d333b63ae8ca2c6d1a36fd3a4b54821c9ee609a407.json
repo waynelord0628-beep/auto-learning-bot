@@ -638,5 +638,41 @@
     },
     "resolved_answer": "正確",
     "verification_status": "source_supported"
+  },
+  {
+    "id": "93e774be2a67c0a7bba13a3bb788bcdc8dfe7884c983e4079860235a5aaf4b00",
+    "question": "CRPD主要保障身障者自主（例如社區融合）、參與（例如教育、工作及文化生活）、平等（例如不歧視）等基本權利。",
+    "options": [
+      "正確",
+      "錯誤"
+    ],
+    "type": "是非",
+    "course": "五大公約的臺灣實踐以及《CEDAW公約》歷次國家報告（上）",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "正確",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T04:29:26.742Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "180229dffc950bd3d8059cad577c75b6956990fee97161d4e02d02791ba2c100",
+    "question": "CRPD施行法於該法施行後2年提出初次國家報告，之後每幾年提出國家報告？",
+    "options": [
+      "5",
+      "3",
+      "10",
+      "4"
+    ],
+    "type": "單選",
+    "course": "五大公約的臺灣實踐以及《CEDAW公約》歷次國家報告（上）",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "4",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T04:29:26.743Z",
+    "review_state": "candidate_ready"
   }
 ]
