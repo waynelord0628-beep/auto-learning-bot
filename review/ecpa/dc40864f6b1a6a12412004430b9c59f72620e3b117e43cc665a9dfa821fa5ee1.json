@@ -173,7 +173,12 @@
     "candidate_answer": "上級機關或資安署對改善內容或時程規劃不同意",
     "source": "ai_unverified",
     "created_at": "2026-12-03T09:25:05.785Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-10T14:20:56.956Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   },
   {
     "id": "f1d7846e0028efb46174b80e3a9b59d7c05f27ddf62f97505c5e1449c9172a31",
