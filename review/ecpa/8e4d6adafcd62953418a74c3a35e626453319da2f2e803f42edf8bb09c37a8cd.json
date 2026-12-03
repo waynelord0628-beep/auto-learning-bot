@@ -568,5 +568,24 @@
     "source": "ai_unverified",
     "created_at": "2026-12-03T09:22:01.772Z",
     "review_state": "candidate_ready"
+  },
+  {
+    "id": "0a956dda4dce7343b81f4b9680deac8b395016d0965c8d7defc2d1aec577fd31",
+    "question": "在國家資安通報與聯防機制中，負責促進各領域 CERT 聯防作業，並掌握國家整體資安事件通報概況的中央單位為何？",
+    "options": [
+      "國家資安通報應變中心",
+      "國家發展委員會",
+      "警政署刑事警察局",
+      "中央選舉委員會"
+    ],
+    "type": "單選",
+    "course": "資安事件通報與應變概要",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "國家資安通報應變中心",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T09:23:37.849Z",
+    "review_state": "candidate_ready"
   }
 ]
