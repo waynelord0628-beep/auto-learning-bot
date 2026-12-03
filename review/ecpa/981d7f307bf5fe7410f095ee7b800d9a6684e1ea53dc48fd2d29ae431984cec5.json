@@ -1,0 +1,192 @@
+[
+  {
+    "id": "803991dcd3c8ec6233c340e3635e52ac890a9f8fe29f381e85aacf6e84a5f6d8",
+    "question": "某機關關鍵業務的營運衝擊分析(Business Impact Analysis，BIA)分析結果如下：最大可容忍中斷時間(Maximum Tolerable Period of Disruption，MTPD)為 12 小時、復原時間目標(Recovery Time Objective，RTO)為 6 小時、復原點目標(Recovery Point Objective，RPO)為 2 小時、最低業務持續運作目標(Minimum Business Continuity Objective，MBCO)為 40%。下列敘述何者正確？",
+    "options": [
+      "最多可接受損失自中斷發生起往前推 6 小時的資料",
+      "業務必須於中斷發生後 2 小時內完全恢復",
+      "應於中斷發生後 6 小時內完成復原，並至少恢復至 40% 的業務運作水準",
+      "40% 代表系統必須保留原有保存檔案 40% 的歷史資料"
+    ],
+    "type": "單選",
+    "course": "業務持續運作管理概要",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "應於中斷發生後 6 小時內完成復原，並至少恢復至 40% 的業務運作水準",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T09:06:42.155Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "6486cae511136b3440b26f835314bdad66a20df213a156f232ccc82c7d2e7c0f",
+    "question": "下列何者不是業務持續運作計畫(Business Continuity Plan，BCP)常見的演練類型？",
+    "options": [
+      "桌上演練",
+      "系統切換演練",
+      "異地備援演練",
+      "內部稽核情境模擬演練"
+    ],
+    "type": "單選",
+    "course": "業務持續運作管理概要",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "內部稽核情境模擬演練",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T09:06:42.156Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "b16467355407352e02d6446da4a772d5f3e7a449de66d4ef33f52b741453d07b",
+    "question": "當組織發現 BCMS 未符合既定要求、程序或目標時，下列何者可能是不符合事項的來源？",
+    "options": [
+      "內部稽核、演練結果、實際中斷事件或 KPI 未達成",
+      "第三方驗證機構未提出任何稽核缺失",
+      "業務持續運作計畫(Business Continuity Plan，BCP)僅以電子文件方式保存，未另外留存紙本",
+      "以上皆可能作為不符合事項的發現來源"
+    ],
+    "type": "單選",
+    "course": "業務持續運作管理概要",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "內部稽核、演練結果、實際中斷事件或 KPI 未達成",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T09:06:42.156Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "efc58ceb3aaf6b5c63d79fa52a352df5d55b568a61dd8e333763b4c046eb7dd7",
+    "question": "下列何者適合作為衡量 BCMS 有效性的績效指標？",
+    "options": [
+      "業務持續運作計畫(Business Continuity Plan，BCP)定期更新完成率",
+      "公文平均處理時效",
+      "年度預算執行率",
+      "民眾服務滿意度"
+    ],
+    "type": "單選",
+    "course": "業務持續運作管理概要",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "業務持續運作計畫(Business Continuity Plan，BCP)定期更新完成率",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T09:06:42.157Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "8ded103108886e36c2543b55b1b2720ec93d89a170a8ee82a9394f2e19cf4cfa",
+    "question": "下列有關業務持續運作計畫(Business Continuity Plan，BCP)之敘述，何者不正確？",
+    "options": [
+      "應明確定義計畫啟動條件及相關人員權責",
+      "為避免計畫頻繁變動，經副首長核定後就不應該再修正",
+      "應定期透過演練確認計畫之可行性與有效性",
+      "應納入中斷期間之替代作業及溝通機制"
+    ],
+    "type": "單選",
+    "course": "業務持續運作管理概要",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "為避免計畫頻繁變動，經副首長核定後就不應該再修正",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T09:06:42.157Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "7fb0db246abb660159cea11e3049128010f149fc49d6f5064fe03503e4c62236",
+    "question": "組織應將 BCMS 整合至日常治理與業務運作中，並與相關管理流程進行整合。請問應與 BCMS 適度整合的管理流程，不包含以下何者？",
+    "options": [
+      "資訊安全與事件應變管理",
+      "風險管理與供應商管理",
+      "一般性公共關係與政策宣導管理",
+      "人力資源與採購管理"
+    ],
+    "type": "單選",
+    "course": "業務持續運作管理概要",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "一般性公共關係與政策宣導管理",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T09:06:42.158Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "ee160da6ff40425947d1bf3ce1878560350862438b1264033e2d39965247385f",
+    "question": "完成業務持續運作計畫(Business Continuity Plan，BCP)演練後，下列哪一項處理方式較為適當？",
+    "options": [
+      "完成演練報告後即可結案，不需後續處理",
+      "僅確認參與人數是否達標",
+      "只要系統最後恢復，就不需檢討復原過程",
+      "檢討目標達成、流程、資源及協作情形，並追蹤改善事項"
+    ],
+    "type": "單選",
+    "course": "業務持續運作管理概要",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "檢討目標達成、流程、資源及協作情形，並追蹤改善事項",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T09:06:42.158Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "f6897f884da7de3126a09e153621246782b1160f27204bb60c77597a1dce82d5",
+    "question": "以下何者不是進行 BCMS 全景評估時，通常須考量的利害關係人？",
+    "options": [
+      "提供關鍵設備或服務的供應商與委外廠商",
+      "與組織不存在營運依賴或相互影響關係的企業",
+      "使用組織產品或服務的客戶與民眾",
+      "對組織具有監督或法規要求的主管機關"
+    ],
+    "type": "單選",
+    "course": "業務持續運作管理概要",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "與組織不存在營運依賴或相互影響關係的企業",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T09:06:42.159Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "4abaf6b9e112d5935d82a63c6de608219f5714a25b82eacab4ce9816ace03845",
+    "question": "下列有關 BCMS 持續改善之敘述，何者不正確？",
+    "options": [
+      "矯正措施完成後，只需確認文件已修改，不必再驗證改善成效",
+      "可依據實際事件、演練及內部稽核結果進行改善",
+      "管理審查結果可作為 BCMS 改善的重要輸入",
+      "發現不符合事項時，應分析原因並採取適當矯正措施"
+    ],
+    "type": "單選",
+    "course": "業務持續運作管理概要",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "矯正措施完成後，只需確認文件已修改，不必再驗證改善成效",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T09:06:42.159Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "d1cf1c18e834047b039c8066fae195b3118fce150ab0ff47fbab8ffe4b3e000f",
+    "question": "發生重大業務中斷事件時，下列何者可能屬於 BCMS 外部溝通的對象？",
+    "options": [
+      "負責事件處理的內部應變小組與業務主管",
+      "民眾或客戶、主管機關、供應商及委外廠商",
+      "組織內部資訊、總務及人力資源等支援單位",
+      "高階管理階層及各業務單位主管"
+    ],
+    "type": "單選",
+    "course": "業務持續運作管理概要",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "民眾或客戶、主管機關、供應商及委外廠商",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T09:06:42.160Z",
+    "review_state": "candidate_ready"
+  }
+]
