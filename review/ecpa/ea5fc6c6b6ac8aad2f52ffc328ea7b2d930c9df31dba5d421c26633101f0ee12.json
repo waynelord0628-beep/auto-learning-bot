@@ -1,0 +1,192 @@
+[
+  {
+    "id": "9c19c3bba4df956b5f7f0569a681a6c81fad20724ec5c7045c937b6c47452655",
+    "question": "依據 ISO/IEC 27001:2022 第 6.1.2 節，關於資訊安全風險評鑑過程的文件化資訊，下列何者正確？",
+    "options": [
+      "僅需保存供應商的硬體報價單，無須記錄風險評鑑方法",
+      "組織應定義並套用風險評鑑過程及風險準則，並保留相關文件化資訊；可使用程序書、制度文件或其他適當形式承載",
+      "ISO/IEC 27001:2022 強制要求所有組織使用名為《資訊安全風險管理程序書》的單一文件",
+      "風險評鑑只需口頭說明，完全不必保留文件化資訊"
+    ],
+    "type": "單選",
+    "course": "ISO/IEC 27001導入與控制措施概要",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "組織應定義並套用風險評鑑過程及風險準則，並保留相關文件化資訊；可使用程序書、制度文件或其他適當形式承載",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T09:27:04.712Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "4c50de3392232a795aa456523f0892b2ea4acc576c3f482ce23cde3264ed31a5",
+    "question": "依據第 9.3 節「管理階層審查」，審查結果（9.3.3）最核心的產出應包含下列何者？",
+    "options": [
+      "針對各伺服器主機風扇轉速的詳細量測日誌",
+      "與持續改善機會及任何對 ISMS 變更需要的相關決策",
+      "次年度所有員工調薪與福利分配方案",
+      "懲處所有在稽核中被開立缺失人員之處分令"
+    ],
+    "type": "單選",
+    "course": "ISO/IEC 27001導入與控制措施概要",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "與持續改善機會及任何對 ISMS 變更需要的相關決策",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T09:27:04.735Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "59ce907aeb141e4563a040ebbe3e8ec4a6a2a420b99b98b789e777b872316c64",
+    "question": "第三方驗證稽核查核 ISO/IEC 27001:2022 第 5.1 節「領導與承諾」時，下列何種作法較為適當？",
+    "options": [
+      "只訪談基層工程師，不檢視管理階層的領導承諾與資源配置",
+      "視稽核方案訪談最高管理階層，並結合政策、資源配置及相關紀錄等客觀證據進行評估",
+      "只要管理階層答不出一項問題，就直接判定重大不符合並宣告驗證失敗",
+      "僅檢查機房設備保養合約，即可確認最高管理階層已履行所有領導承諾"
+    ],
+    "type": "單選",
+    "course": "ISO/IEC 27001導入與控制措施概要",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "視稽核方案訪談最高管理階層，並結合政策、資源配置及相關紀錄等客觀證據進行評估",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T09:27:04.735Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "3f7f038456ea066a9e64e00b4509e275fe981e23541385732ac16ae321fb36ad",
+    "question": "依據 ISO/IEC 27001:2022 第 8.1 節「運作之規劃與控制」，針對委外提供的過程，下列何者符合要求？",
+    "options": [
+      "委外廠商擁有最大存取權限，組織無需監督，違規則依契約罰責追究",
+      "組織應對委外之過程予以鑑別並實施控制，確保其符合安全要求",
+      "委外廠商之資安疏失與主辦機關完全無涉",
+      "委外合約中皆可不需提及資安與保密條款"
+    ],
+    "type": "單選",
+    "course": "ISO/IEC 27001導入與控制措施概要",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "組織應對委外之過程予以鑑別並實施控制，確保其符合安全要求",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T09:27:04.738Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "71ba63fa1a6c69d46666b3286e3d573c59f0af756ef2a0be208ec1289a49b9a7",
+    "question": "ISO/IEC 27001 本文架構的七大核心結構（第 4 章至第 10 章），其中哪一章節聚焦於「配置資源、能力、認知與溝通管道」？",
+    "options": [
+      "第 4 章 組織全景",
+      "第 5 章 領導作為",
+      "第 7 章 支援",
+      "第 8 章 運作"
+    ],
+    "type": "單選",
+    "course": "ISO/IEC 27001導入與控制措施概要",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "第 7 章 支援",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T09:27:04.741Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "e617ec21f97d9358cefad5b0e3a8f73a16bf7e316d505abbce4443d27372deca",
+    "question": "依據 ISO/IEC 27001:2022 第 4.3 節，組織決定資訊安全管理系統 (ISMS) 的範圍時，下列何者「不是」標準所要求的事項？",
+    "options": [
+      "界定 ISMS 的邊界與適用性，並將範圍作為可取得的文件化資訊",
+      "考量第 4.1 節的內外部議題、第 4.2 節關注方要求，以及組織活動的介面與相依性",
+      "ISMS 範圍文件必須先取得外部驗證機構核准，才可生效",
+      "評估組織與其他組織所執行活動之間的介面與相依性"
+    ],
+    "type": "單選",
+    "course": "ISO/IEC 27001導入與控制措施概要",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "ISMS 範圍文件必須先取得外部驗證機構核准，才可生效",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T09:27:04.743Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "00af5ed4d4f0a3c1e1a99b7c1c75aac7b818e492bf7361cd0716fdffd53a21e3",
+    "question": "依據 ISO/IEC 27001:2022 第 5.2 節要求，資訊安全政策應符合相關要求，下列何者「不屬於」其要求事項？",
+    "options": [
+      "適合組織的目的",
+      "包含或提供目標框架",
+      "達成零資安事件與絕對零風險之承諾",
+      "持續改善的承諾"
+    ],
+    "type": "單選",
+    "course": "ISO/IEC 27001導入與控制措施概要",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "達成零資安事件與絕對零風險之承諾",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T09:27:04.746Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "37afdb73d0f82009dd0680b6cfd2c34c74d9195b3bd8b789c22ba06e97a79924",
+    "question": "依據第 8.2 節要求，組織執行「資訊安全風險評鑑」的時機為何？",
+    "options": [
+      "僅在新成立機關的第一年執行，之後永不需重複執行",
+      "依規劃之期間（如每年一次），或當提議/發生重大變更時",
+      "僅在發生重大資安事件被媒體報導後才被動執行",
+      "僅在更換資訊主管時才執行"
+    ],
+    "type": "單選",
+    "course": "ISO/IEC 27001導入與控制措施概要",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "依規劃之期間（如每年一次），或當提議/發生重大變更時",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T09:27:04.747Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "f80839024f8c10e13e2d525a86115a2776c15c7892027822160c82ed162f38b5",
+    "question": "在雙向存取防護架構中，針對「外部連入管理（防止自動化爬蟲、隱藏內部真實 IP）」，建議部署的機制為何？",
+    "options": [
+      "正向代理 (Forward Proxy)",
+      "反向代理 (Reverse Proxy)",
+      "直接在伺服器上安裝撥接軟體",
+      "開放所有邊界防火牆通透連線"
+    ],
+    "type": "單選",
+    "course": "ISO/IEC 27001導入與控制措施概要",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "反向代理 (Reverse Proxy)",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T09:27:04.749Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "d25983ac472aa479a55a964cfb95dfe610d64ce484d73947f114f6da824a7a5e",
+    "question": "在傳統邊界防禦與代理架構中，下列何者為僅依賴 NAT 與網路層／傳輸層存取控制時可能存在的限制？",
+    "options": [
+      "完全無法阻擋任何 L3/L4 的未授權連線",
+      "若缺乏應用層檢測或解密檢查機制，僅允許 HTTPS 443 連線仍無法單憑 NAT 判斷加密流量內是否包含惡意應用層內容",
+      "運作速度比應用層反向代理慢上百倍",
+      "強制終止所有對外網路連線"
+    ],
+    "type": "單選",
+    "course": "ISO/IEC 27001導入與控制措施概要",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "若缺乏應用層檢測或解密檢查機制，僅允許 HTTPS 443 連線仍無法單憑 NAT 判斷加密流量內是否包含惡意應用層內容",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T09:27:04.750Z",
+    "review_state": "candidate_ready"
+  }
+]
