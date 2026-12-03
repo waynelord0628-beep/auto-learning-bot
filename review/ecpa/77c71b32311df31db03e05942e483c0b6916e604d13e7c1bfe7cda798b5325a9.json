@@ -188,5 +188,81 @@
     "source": "ai_unverified",
     "created_at": "2026-12-03T09:29:13.751Z",
     "review_state": "candidate_ready"
+  },
+  {
+    "id": "a3f9aa035cf230cc06dd8574b8b82e8236530317af9084004ebfff1ef94cb9e3",
+    "question": "下列何者不是課程內容所列高風險 AI 應用的主要判斷關注事項？",
+    "options": [
+      "基本權利是否可能遭受嚴重危害",
+      "生命安全與財產保障是否可能遭受嚴重危害",
+      "社會秩序與生態環境是否可能遭受嚴重危害",
+      "企業營收成長速度是否低於預期"
+    ],
+    "type": "單選",
+    "course": "AI資安合規標準實踐與防護趨勢",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "企業營收成長速度是否低於預期",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T09:29:50.031Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "a26af7c5a043f16c52fc8b6dd9f6ae33dd06c52960402013ba92f6f82fb525e3",
+    "question": "ISO/IEC 42001:2023 的主要定位為何？",
+    "options": [
+      "規範組織建立、實施、維持並持續改善人工智慧管理系統",
+      "只規定單一模型的準確率測試方法",
+      "只適用於自行開發大型語言模型的企業",
+      "提供 AI 晶片效能與能耗的測試標準"
+    ],
+    "type": "單選",
+    "course": "AI資安合規標準實踐與防護趨勢",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "規範組織建立、實施、維持並持續改善人工智慧管理系統",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T09:29:50.032Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "89eb2c8ae7b702bb3c425fba82c3926cf5835d08f665c527269f0ff552b1eecc",
+    "question": "依數位發展部《人工智慧風險分類框架》，AI 風險治理的四步驟操作流程，正確順序為何？",
+    "options": [
+      "識別風險、盤點應用情境、應對風險、評估風險",
+      "評估風險、應對風險、盤點應用情境、識別風險",
+      "盤點應用情境、識別風險、評估風險、應對風險",
+      "盤點應用情境、評估風險、識別風險、應對風險"
+    ],
+    "type": "單選",
+    "course": "AI資安合規標準實踐與防護趨勢",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "識別風險、盤點應用情境、應對風險、評估風險",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T09:29:50.033Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "78914269cece3491f144bad0bd25ec51bb80c5fd3601261305530dee3a0c3f9a",
+    "question": "在「客服知識庫 AI 助理」案例中，下列何者屬於降低 AI 錯誤內容直接影響客戶的適當控管措施？",
+    "options": [
+      "允許 AI 自動承諾退款，不需人工確認",
+      "AI 產生的草稿可直接傳送給客戶",
+      "AI 產生錯誤答案時轉由人工協助，並保留必要的使用紀錄",
+      "AI 上線後不需再檢查是否產生錯誤或幻覺"
+    ],
+    "type": "單選",
+    "course": "AI資安合規標準實踐與防護趨勢",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "AI 產生錯誤答案時轉由人工協助，並保留必要的使用紀錄",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T09:29:50.034Z",
+    "review_state": "candidate_ready"
   }
 ]
