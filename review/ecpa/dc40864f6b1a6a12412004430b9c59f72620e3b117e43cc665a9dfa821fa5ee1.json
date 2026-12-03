@@ -340,5 +340,43 @@
     "source": "ai_unverified",
     "created_at": "2026-12-03T09:25:40.431Z",
     "review_state": "candidate_ready"
+  },
+  {
+    "id": "641ddf17e851ab86c47c4ede518b9535a9284e33a0e89ea413647ed54e1fd9a6",
+    "question": "當機關發生「第三級」或「第四級」資通安全事件時，應由誰召開會議研商？",
+    "options": [
+      "資通安全長(CISO)",
+      "資訊室主管",
+      "委外廠商的客服人員",
+      "當日的總值日生"
+    ],
+    "type": "單選",
+    "course": "資安稽核實務概要",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "資通安全長(CISO)",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T09:26:14.860Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "e7e333e23c6fce89d6b77aafa2134164b8566dff69e474131c7763a207b3e6b9",
+    "question": "依據資通安全管理法相關規定，對受託者(委外廠商)的監督應採行何種方式？",
+    "options": [
+      "一律要求廠商通過 ISO/IEC 27001 驗證，無需機關再行稽核",
+      "必須且僅能採取實地稽核方式",
+      "由廠商簽署保密切結書即可，不須實質監督",
+      "稽核或其他適當方式(如專案會議報告)"
+    ],
+    "type": "單選",
+    "course": "資安稽核實務概要",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "稽核或其他適當方式(如專案會議報告)",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T09:26:14.861Z",
+    "review_state": "candidate_ready"
   }
 ]
