@@ -77,7 +77,12 @@
     "candidate_answer": "由組織本身或其代表者所執行，即所謂的內部稽核",
     "source": "ai_unverified",
     "created_at": "2026-12-03T09:25:05.782Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-10T13:20:11.854Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   },
   {
     "id": "9737b5e506fa8c37980e7cbfca5cb7c5622fc24f91e741cbea671173c07a97a0",
