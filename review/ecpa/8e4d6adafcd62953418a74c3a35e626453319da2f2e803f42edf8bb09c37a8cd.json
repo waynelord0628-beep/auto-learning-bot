@@ -188,5 +188,100 @@
     "source": "ai_unverified",
     "created_at": "2026-12-03T09:09:02.884Z",
     "review_state": "candidate_ready"
+  },
+  {
+    "id": "f7a5d27c63e919036fe77992933b4d88f50bd25211488b6d52db9df58bfb094c",
+    "question": "在通報應變小組架構中，主要負責「跡證保全及留存、事件根因查找與提出改善建議」的是哪一個分組？",
+    "options": [
+      "情資及計畫組",
+      "應變執行組",
+      "後勤調度組",
+      "財務行政組"
+    ],
+    "type": "單選",
+    "course": "資安事件通報與應變概要",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "應變執行組",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T09:09:30.841Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "0b84dfd77213e0da254227e037fd2a0f81c204b54d9097a73a4699f34f519880",
+    "question": "資安責任等級A、B級之機關，須於何時前完成端點偵測應變機制（EDR）建置作業？",
+    "options": [
+      "108年1月1日",
+      "115年1月5日",
+      "114年12月1日",
+      "112年8月23日"
+    ],
+    "type": "單選",
+    "course": "資安事件通報與應變概要",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "114年12月1日",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T09:09:30.841Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "a9165477a49f90886380579fad636897795a22765cca40eca66a74f78187f14a",
+    "question": "懷疑電腦中毒或遭勒索軟體攻擊時，應「不關機」的主要原因為何？",
+    "options": [
+      "避免影響打卡系統運作",
+      "記憶體殘留與系統日誌（Event Log）會因關機而消失",
+      "關機會導致電腦硬體直接損壞",
+      "關機會自動將資料傳送給駭客"
+    ],
+    "type": "單選",
+    "course": "資安事件通報與應變概要",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "記憶體殘留與系統日誌（Event Log）會因關機而消失",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T09:09:30.842Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "94f71c4c705a60b4b87380e0f41961816f80786637b2b136333a3a18762983c9",
+    "question": "依據資安規範，A級機關應保存全部資通系統與各項資通及防護設備最近多久時間之日誌紀錄（Log）？",
+    "options": [
+      "1個月",
+      "3個月",
+      "6個月",
+      "1年"
+    ],
+    "type": "單選",
+    "course": "資安事件通報與應變概要",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "1年",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T09:09:30.842Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "fe076f501118e579d13e266ea809fcaa8d3f99312cdfbe43974be46cf34ac2ab",
+    "question": "機關發生「第三級或第四級」資通安全事件時，應於知悉後多久時間內完成損害控制或復原作業？",
+    "options": [
+      "12小時內",
+      "24小時內",
+      "36小時內",
+      "72小時內"
+    ],
+    "type": "單選",
+    "course": "資安事件通報與應變概要",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "24小時內",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T09:09:30.842Z",
+    "review_state": "candidate_ready"
   }
 ]
