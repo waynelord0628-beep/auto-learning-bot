@@ -283,5 +283,119 @@
     "source": "ai_unverified",
     "created_at": "2026-12-03T09:09:30.842Z",
     "review_state": "candidate_ready"
+  },
+  {
+    "id": "3955e0d00ff7a9ce4084bbc1c4d05aaba54f78742500bcb115f5e5fa11db6f66",
+    "question": "機關發生「第一級或第二級」資通安全事件時，應於知悉後多久時間內完成損害控制或復原作業？",
+    "options": [
+      "12小時內",
+      "24小時內",
+      "36小時內",
+      "72小時內"
+    ],
+    "type": "單選",
+    "course": "資安事件通報與應變概要",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "24小時內",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T09:10:05.437Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "2607b9a0f516cef4f56b49cff03075ca4ef2e2deb59ec5d65522d931de8714e5",
+    "question": "根據「資通安全事件通報應變及演練辦法」，資通安全事件由輕至重共分為幾個等級？",
+    "options": [
+      "2個等級（1-2級）",
+      "3個等級（1-3級）",
+      "4個等級（1-4級）",
+      "5個等級（1-5級）"
+    ],
+    "type": "單選",
+    "course": "資安事件通報與應變概要",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "4個等級（1-4級）",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T09:10:05.438Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "24a2902db2ac70c83562bcfb4c1ea773da17b8a6f024a071c3fb845562b3ea4a",
+    "question": "日誌紀錄（Log）內容須包含四大關鍵資訊，下列何者「不屬於」應包含的要素？",
+    "options": [
+      "事件類型",
+      "發生時間",
+      "發生位置及使用者身分識別",
+      "設備採購金額與保固期限"
+    ],
+    "type": "單選",
+    "course": "資安事件通報與應變概要",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "設備採購金額與保固期限",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T09:10:05.439Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "ee09f77888949070badf560e26703e0c3cab5016402d5850d8195554eea06ce9",
+    "question": "資通安全三要素（CIA）中的「機密性」（Confidentiality）主要是在確保何種狀態不發生？",
+    "options": [
+      "系統服務非預期受到影響或停止",
+      "敏感或限閱資訊被未授權揭露",
+      "系統資料、程序被未授權竄改",
+      "網路連線封包延遲"
+    ],
+    "type": "單選",
+    "course": "資安事件通報與應變概要",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "敏感或限閱資訊被未授權揭露",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T09:10:05.439Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "22a419dfa58a7f241a978306cd61f8cf12bfa57bdb41789563e3612313913bd2",
+    "question": "資通安全事件通報應變及演練辦法第16條規定，公務機關及特定非公務機關應配合主管機關之規劃辦理何種作業？",
+    "options": [
+      "財務審計作業",
+      "網路攻防演練",
+      "採購驗收作業",
+      "人事考績審查"
+    ],
+    "type": "單選",
+    "course": "資安事件通報與應變概要",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "網路攻防演練",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T09:10:05.440Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "c102d9941671325d9123d9cdf063ab11b26f7084bf90efffdb6c8ea5ccab0f0e",
+    "question": "針對第三級及第四級資安事件，機關應以何種方式將調查、處理及改善報告送交主管機關及上級機關？",
+    "options": [
+      "普通平信寄送",
+      "一般電子郵件傳送",
+      "以密件公文送交",
+      "口頭電話說明即可"
+    ],
+    "type": "單選",
+    "course": "資安事件通報與應變概要",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "以密件公文送交",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T09:10:05.440Z",
+    "review_state": "candidate_ready"
   }
 ]
