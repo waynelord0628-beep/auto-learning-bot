@@ -88,7 +88,12 @@
     "candidate_answer": "未來應用與體驗設計",
     "source": "ai_unverified",
     "created_at": "2026-12-03T04:02:22.847Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-10T10:20:14.487Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   },
   {
     "id": "0fc756dd039f40e5c82ac25e4589fb6b321b40a152e7a690534ee1ccb5742e69",
