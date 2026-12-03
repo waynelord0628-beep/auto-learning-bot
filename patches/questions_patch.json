@@ -146069,5 +146069,30 @@
       "model": "gpt-6-luna",
       "checked_at": "2026-12-02T12:20:28.052Z"
     }
+  },
+  {
+    "question": "Which verb correctly describes the action of preparing ink using an inkstick and an inkstone?",
+    "type": "單選",
+    "options": [
+      "stir",
+      "grind",
+      "mix",
+      "shake"
+    ],
+    "course": "屏東文化與美食盛宴：可可園區、客家文化中心與宗聖公祠巡禮",
+    "answer": "grind",
+    "source": "official_source_reviewed",
+    "source_review": {
+      "answer": "grind",
+      "sources": [
+        {
+          "url": "https://theme.npm.edu.tw/exh112/Inkstones/en/page-2-2.html",
+          "quote": "An inkstone, or \"yan\" in Chinese, is a tool used for grinding inksticks into ink."
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-03T00:20:26.794Z"
+    }
   }
 ]

@@ -33,17 +33,31 @@
     ],
     "type": "單選",
     "course": "屏東文化與美食盛宴：可可園區、客家文化中心與宗聖公祠巡禮",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "grind",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-09-10T05:59:43.520Z",
-    "review_state": "candidate_ready",
-    "verify_attempts": 2,
+    "review_state": "source_reviewed",
+    "verify_attempts": 3,
     "verify_policy": "course_first_v2",
-    "verify_after": "2026-11-26T14:20:18.657Z",
-    "verification_status": "insufficient_sources"
+    "verify_after": "2026-12-10T00:20:29.217Z",
+    "verification_status": "source_supported",
+    "service_failures": 0,
+    "source_review": {
+      "answer": "grind",
+      "sources": [
+        {
+          "url": "https://theme.npm.edu.tw/exh112/Inkstones/en/page-2-2.html",
+          "quote": "An inkstone, or \"yan\" in Chinese, is a tool used for grinding inksticks into ink."
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-03T00:20:26.794Z"
+    },
+    "resolved_answer": "grind"
   },
   {
     "id": "22d600a55cb92cb6286af94a1ea214fc5c79f54ee947f7844a56b2903a3d3c6b",
