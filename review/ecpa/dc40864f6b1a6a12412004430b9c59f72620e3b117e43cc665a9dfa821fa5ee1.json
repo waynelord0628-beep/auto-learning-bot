@@ -188,5 +188,157 @@
     "source": "ai_unverified",
     "created_at": "2026-12-03T09:25:05.791Z",
     "review_state": "candidate_ready"
+  },
+  {
+    "id": "d131ec99895d193869aab4eb0caa92330ae5202c94ba4f3cb81c14eb5a7ae1e9",
+    "question": "稽核項目「資通系統或服務委外辦理之管理措施」中，建議在何時識別系統等級？",
+    "options": [
+      "等到發生資安事件之後",
+      "系統開發完成準備上線時",
+      "採購前的需求階段",
+      "第一次稽核報告產出之後"
+    ],
+    "type": "單選",
+    "course": "資安稽核實務概要",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "採購前的需求階段",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T09:25:40.427Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "03f834ffbac3c5c2a237b98f9a98c357979dff687f83564377e07806bbc1ee5a",
+    "question": "在抽樣原則中，下列何者「不是」有效的抽樣策略？",
+    "options": [
+      "高風險區域優先抽樣",
+      "從主要活動中選出具代表性的樣本",
+      "根據時間掌握情況決定適當的抽樣數量",
+      "優先挑選受稽單位表現最好的樣本以降低缺失數"
+    ],
+    "type": "單選",
+    "course": "資安稽核實務概要",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "優先挑選受稽單位表現最好的樣本以降低缺失數",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T09:25:40.428Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "4f7949814213dddada57c33956613d98ac9a3c71bee39d7167fd699f98d86113",
+    "question": "下列何者「不屬於」受稽機關在實地稽核前應整備的配合事項？",
+    "options": [
+      "準備資安推動情形簡報",
+      "填寫資通安全實地稽核項目檢核表",
+      "提供資通安全維護計畫電子檔",
+      "提供稽核小組成員的私人財務信用紀錄"
+    ],
+    "type": "單選",
+    "course": "資安稽核實務概要",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "提供稽核小組成員的私人財務信用紀錄",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T09:25:40.428Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "8c517d70d94f0446272159c119f9b62986e29084e2a9259ac941be463e3ef041",
+    "question": "根據實地稽核時程規劃範例，稽核當日最後一個正式議程通常為何？",
+    "options": [
+      "啟始會議與人員介紹",
+      "結束會議與稽核結果報告",
+      "實地視察機房設施",
+      "稽核團隊內部討論"
+    ],
+    "type": "單選",
+    "course": "資安稽核實務概要",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "結束會議與稽核結果報告",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T09:25:40.429Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "3d0626d606f79890ef428675f6936eb5f0cc6ea33a0af442477979a65f786214",
+    "question": "第三方稽核的主要重點在於確認受稽機關的何種事項？",
+    "options": [
+      "機關內部的差勤系統與薪資核發流程是否合規",
+      "機關內部所有員工的個人隱私行為調查",
+      "委外廠商的獲利能力與財務健全度",
+      "全部核心資通系統導入 ISMS 並通過驗證的有效性"
+    ],
+    "type": "單選",
+    "course": "資安稽核實務概要",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "全部核心資通系統導入 ISMS 並通過驗證的有效性",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T09:25:40.429Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "e9a257a8c279c139344f1d91ae091a47c68440f23c6281dedecbc65e3dafc15d",
+    "question": "下列何者「不屬於」資安稽核共同發現事項中關於資通系統分級的建議？",
+    "options": [
+      "每年應定期檢視分級之妥適性",
+      "建立全機關客觀一致之評估標準",
+      "應依 C、I、A、L 四個構面進行評估",
+      "將所有資通系統統一設定為「普」級以簡化流程"
+    ],
+    "type": "單選",
+    "course": "資安稽核實務概要",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "將所有資通系統統一設定為「普」級以簡化流程",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T09:25:40.430Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "f2e31378f19c5824813c0faa2dadf95f82789434317eb2e8591ac06a19721103",
+    "question": "稽核人員稽核原則中的「專業審慎(Due Professional Care)」是指什麼？",
+    "options": [
+      "稽核結果必須如實反映事實，不隱瞞缺失",
+      "稽核人員必須具備誠實與責任感，遵守法律",
+      "對稽核過程中獲得的商業機密絕對保密",
+      "依任務重要性施以應有的勤勉與專業判斷力"
+    ],
+    "type": "單選",
+    "course": "資安稽核實務概要",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "依任務重要性施以應有的勤勉與專業判斷力",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T09:25:40.430Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "1fbad9f508dc33fdfc7155f5afa1ef38fb1256494daefe7fd5c5d40579356da8",
+    "question": "資安責任等級為 A 級的公務機關，其內部稽核的頻率應為何？",
+    "options": [
+      "每 2 年 1 次",
+      "每 3 年 1 次",
+      "每年 1 次",
+      "每年 2 次"
+    ],
+    "type": "單選",
+    "course": "資安稽核實務概要",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "每年 1 次",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T09:25:40.431Z",
+    "review_state": "candidate_ready"
   }
 ]
