@@ -1,0 +1,192 @@
+[
+  {
+    "id": "8ade06616190e22dc093591a332834a34a3ba5c90d64620a693e2cad44301742",
+    "question": "美國律師引用 ChatGPT 虛構案件的案例，最直接反映哪一項管理要求？",
+    "options": [
+      "凡使用生成式 AI 起草文件，都不需要保留查核紀錄",
+      "AI 生成內容應由人類檢查後再提交或使用",
+      "只要內容含正式術語，就可視為可靠證據",
+      "模型聲稱資料可查核時，即可免除使用者責任"
+    ],
+    "type": "單選",
+    "course": "AI資安合規標準實踐與防護趨勢",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "AI 生成內容應由人類檢查後再提交或使用",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T09:29:13.739Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "036c17de0bd2e01081c4168e9eaf863a9e6dc78ac86a28c102b22f4738c1baf9",
+    "question": "在 ISO/IEC 42001 的 AI 治理中，「供應鏈與營運」的主要風險為第三方模型不透明、契約不足及事件無法追溯。下列哪一組最適合作為其落地證據？",
+    "options": [
+      "威脅模型、測試報告、紅隊結果、備援與停用機制",
+      "供應商審查、契約條款、監測紀錄、事件與矯正措施",
+      "資料來源紀錄、品質規則、模型文件、版本紀錄",
+      "使用告知、影響評估、申訴與人工覆核管道"
+    ],
+    "type": "單選",
+    "course": "AI資安合規標準實踐與防護趨勢",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "供應商審查、契約條款、監測紀錄、事件與矯正措施",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T09:29:13.742Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "1875a9e1161af1486fe418284c99ab0600553db425f4293c9d3c656a884851d5",
+    "question": "建立 AI 資產清冊時，最完整的盤點內容為何？",
+    "options": [
+      "模型、資料、用途、供應商、負責人及風險等級",
+      "只記錄模型名稱與版本",
+      "只記錄採購金額與合約期間",
+      "只記錄使用者人數與登入次數"
+    ],
+    "type": "單選",
+    "course": "AI資安合規標準實踐與防護趨勢",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "模型、資料、用途、供應商、負責人及風險等級",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T09:29:13.743Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "3bff2bfe1f75e459bdda8999ded65dc398d19a1d46236049e7472fe0fe8fd1d3",
+    "question": "在 ISO/IEC 42001 的 PDCA 邏輯中，CHECK 階段主要包含哪些活動？",
+    "options": [
+      "建立情境、領導、規畫與支援",
+      "監測、內部稽核與管理審查",
+      "執行風險、影響與生命週期控制",
+      "矯正、改善並更新管理系統"
+    ],
+    "type": "單選",
+    "course": "AI資安合規標準實踐與防護趨勢",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "監測、內部稽核與管理審查",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T09:29:13.744Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "e43e5930e9a707e3163c67ed3f58e0de613ac08f5e0f10eb2c14615ba496c01e",
+    "question": "依 ISO/IEC 42001 的條款架構，條款 8「運作」的重點為何？",
+    "options": [
+      "範圍、利害關係人與內外部議題",
+      "資源、能力、溝通與文件化資訊",
+      "風險處理、影響評估與控制執行",
+      "不符合、矯正措施與持續改善"
+    ],
+    "type": "單選",
+    "course": "AI資安合規標準實踐與防護趨勢",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "資源、能力、溝通與文件化資訊",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T09:29:13.745Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "16f96aa006b71619f9559f9990d34299c2c82948201afb70a77f6efecb9fa70c",
+    "question": "下列何者屬於我國人工智慧基本法所定義之 AI 發展原則？",
+    "options": [
+      "公平與不歧視",
+      "市場占有率優先",
+      "運算成本最低化",
+      "模型規模最大化"
+    ],
+    "type": "單選",
+    "course": "AI資安合規標準實踐與防護趨勢",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "公平與不歧視",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T09:29:13.746Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "b8548e0c4c8e9d5d8b8b1aa4a87e6da9589a693996a763027afb05b646fa0c80",
+    "question": "OECD「全生命週期風險管理框架報告」將 AI 風險管理分為哪四個環節？",
+    "options": [
+      "規畫、設計、採購、驗收",
+      "開發、測試、部署、停用",
+      "定義、評估、處理、治理",
+      "預防、偵測、通報、復原"
+    ],
+    "type": "單選",
+    "course": "AI資安合規標準實踐與防護趨勢",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "開發、測試、部署、停用",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T09:29:13.748Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "de8e42ea529cdd2e4e197b3fda65377fefa883b9aeba221555d8042cabd18194",
+    "question": "在 AI 風險分類框架中，「部署後操作及人機互動問題」屬於哪一類？",
+    "options": [
+      "A 類：AI 系統本身之技術設計缺陷",
+      "B 類：部署後操作及人機互動問題",
+      "C 類：廣泛社會結構與環境衝擊",
+      "D 類：供應商財務與採購風險"
+    ],
+    "type": "單選",
+    "course": "AI資安合規標準實踐與防護趨勢",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "B 類：部署後操作及人機互動問題",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T09:29:13.748Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "69a6e76803a83fa42f923e7d864f3d4d1c51b0a4701e3acbb4687d25ffc41ff0",
+    "question": "組織選擇 ISO/IEC 42001 Annex A 控制時，應如何留下治理依據？",
+    "options": [
+      "所有控制一律採用，不需評估適用性",
+      "僅由技術人員口頭說明採用原因",
+      "只記錄已採用控制，不需說明排除原因",
+      "連結風險處理結果，並在適用性聲明記錄採用或排除理由"
+    ],
+    "type": "單選",
+    "course": "AI資安合規標準實踐與防護趨勢",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "連結風險處理結果，並在適用性聲明記錄採用或排除理由",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T09:29:13.750Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "0d0c6492303654e8eea76d2a77d937b0ba5581ca3da66e8695904c2c9000e749",
+    "question": "歐盟對生成式 AI 新增的透明度義務包含哪一項？",
+    "options": [
+      "免除訓練資料來源的揭露責任",
+      "只要內部使用就不必採取內容保護措施",
+      "允許生成內容不加標示，以促進創新",
+      "標記生成內容，以降低遭濫用的風險"
+    ],
+    "type": "單選",
+    "course": "AI資安合規標準實踐與防護趨勢",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "標記生成內容，以降低遭濫用的風險",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T09:29:13.751Z",
+    "review_state": "candidate_ready"
+  }
+]
