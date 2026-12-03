@@ -64,7 +64,12 @@
     "candidate_answer": "將文化轉為可理解的語言與體驗",
     "source": "ai_unverified",
     "created_at": "2026-12-03T04:02:22.847Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-10T10:19:59.510Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   },
   {
     "id": "bf695745574cece34840682fc883ea21b1018761a23168bcc7cd5b18126ac0eb",
