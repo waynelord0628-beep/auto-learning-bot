@@ -180,5 +180,149 @@
     "source": "ai_unverified",
     "created_at": "2026-12-03T22:43:29.368Z",
     "review_state": "awaiting_multiselect_support"
+  },
+  {
+    "id": "e177419cd73271e3ae039c86c34c122e39317279a4353b5c6debe18e7147d3f9",
+    "question": "社工執業安全委員會、工作小組需要協助督導面對社工職場安全事件。",
+    "options": [
+      "正確",
+      "錯誤"
+    ],
+    "type": "是非",
+    "course": "社工督導人員：如何在實務工作中維護社工人員之執業安全",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "正確",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T22:44:14.521Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "901dba3552872cd670758b058394060df00885a21ea9fa90ab4e023ffe6c4185",
+    "question": "單位應繪製工作環境的安全地圖，規劃緊急逃離路線。",
+    "options": [
+      "正確",
+      "錯誤"
+    ],
+    "type": "是非",
+    "course": "社工督導人員：如何在實務工作中維護社工人員之執業安全",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "正確",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T22:44:14.522Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "6a0cf80eb2550b2126367baaa5e522d710500352ce9c09a6802d1cd6d314dbb3",
+    "question": "若有嚴重威脅情勢，應以什麼廣播，提醒工作人員儘速離開？",
+    "options": [
+      "部門名稱",
+      "事件地點",
+      "安全密碼",
+      "機構名稱"
+    ],
+    "type": "單選",
+    "course": "社工督導人員：如何在實務工作中維護社工人員之執業安全",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "安全密碼",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T22:44:14.522Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "cec15de8ead7b015247dc0b4095620aad1bea2cc1c83a577c56e2170989a362d",
+    "question": "對受督導者的創傷，督導者的反應包括什麼？",
+    "options": [
+      "復原反應",
+      "重建反應",
+      "情緒反應",
+      "調停反應"
+    ],
+    "type": "多選",
+    "course": "社工督導人員：如何在實務工作中維護社工人員之執業安全",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": null,
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T22:44:14.523Z",
+    "review_state": "awaiting_multiselect_support"
+  },
+  {
+    "id": "9fab04df689a1fab02eefc7055507d4913bf93c3681f46314284faf70d0b2a0c",
+    "question": "為避免接收服務對象的負面情緒，單位可不提供服務對象情緒抒發與案件申訴管道。",
+    "options": [
+      "正確",
+      "錯誤"
+    ],
+    "type": "是非",
+    "course": "社工督導人員：如何在實務工作中維護社工人員之執業安全",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "錯誤",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T22:44:14.523Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "389918038c1044e97d43ea6d77fe11c780567f119f42ace93d0c2c6cb88ff955",
+    "question": "機構擬定安全防護政策時，應考量哪些面向，以反映不同族群之需要？",
+    "options": [
+      "性別",
+      "薪水多寡",
+      "業務內容",
+      "年齡"
+    ],
+    "type": "多選",
+    "course": "社工督導人員：如何在實務工作中維護社工人員之執業安全",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": null,
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T22:44:14.524Z",
+    "review_state": "awaiting_multiselect_support"
+  },
+  {
+    "id": "021ec7aef19ee0b59b6b0f5503fa17b71a955400e20d1d23fec715cd5e80f1ca",
+    "question": "一般認為最有效的危機處遇時機，是在危機事件發生後的黃金96小時內。",
+    "options": [
+      "正確",
+      "錯誤"
+    ],
+    "type": "是非",
+    "course": "社工督導人員：如何在實務工作中維護社工人員之執業安全",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "正確",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T22:44:14.524Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "00b58ba852364ccf5d3bb472a80a20dea43a03d8ee27da5a7fe2910fd2310105",
+    "question": "關於遭身體攻擊的防衛策略，以下何者正確？",
+    "options": [
+      "如果對方拉扯頭髮儘量拉開",
+      "被攻擊時保護頭部",
+      "假如被咬，朝著對方方向推",
+      "站立時，直接面向施暴者"
+    ],
+    "type": "多選",
+    "course": "社工督導人員：如何在實務工作中維護社工人員之執業安全",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": null,
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T22:44:14.525Z",
+    "review_state": "awaiting_multiselect_support"
   }
 ]
