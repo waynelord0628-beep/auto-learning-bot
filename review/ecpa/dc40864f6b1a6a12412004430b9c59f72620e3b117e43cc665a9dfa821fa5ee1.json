@@ -10,13 +10,31 @@
     ],
     "type": "單選",
     "course": "資安稽核實務概要",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "24 小時內",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-03T09:25:05.779Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-10T12:21:06.489Z",
+    "verification_status": "source_supported",
+    "service_failures": 0,
+    "source_review": {
+      "answer": "1 小時內",
+      "sources": [
+        {
+          "url": "https://web.moda.gov.tw/ACS/laws/faq/07/644",
+          "quote": "資通安全事件通報應變及演練辦法第6條第1項規定：「公務機關知悉資通安全事件後，應於一小時內至主管機關指定之系統平臺通報。」"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-03T12:20:56.339Z"
+    },
+    "resolved_answer": "1 小時內"
   },
   {
     "id": "b800eb869c443108d667ec66b1b7d7e057e731c772f0c734e921bb769f8945ad",

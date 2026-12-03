@@ -146119,5 +146119,30 @@
       "model": "gpt-6-luna",
       "checked_at": "2026-12-03T04:19:59.670Z"
     }
+  },
+  {
+    "question": "資通安全管理法規之適用機關於知悉資通安全事件後，應於多久時間內完成通報？",
+    "type": "單選",
+    "options": [
+      "24 小時內",
+      "等事件修復完成後再通報",
+      "每週五下午彙整通報一次即可",
+      "1 小時內"
+    ],
+    "course": "資安稽核實務概要",
+    "answer": "1 小時內",
+    "source": "official_source_reviewed",
+    "source_review": {
+      "answer": "1 小時內",
+      "sources": [
+        {
+          "url": "https://web.moda.gov.tw/ACS/laws/faq/07/644",
+          "quote": "資通安全事件通報應變及演練辦法第6條第1項規定：「公務機關知悉資通安全事件後，應於一小時內至主管機關指定之系統平臺通報。」"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-03T12:20:56.339Z"
+    }
   }
 ]
