@@ -188,5 +188,157 @@
     "source": "ai_unverified",
     "created_at": "2026-12-03T09:06:42.160Z",
     "review_state": "candidate_ready"
+  },
+  {
+    "id": "883cbdc0be6e36b99899c63b359b87067c267b76ce72086145b28cc8de592782",
+    "question": "下列哪一項標準／技術規範主要提供營運衝擊分析(Business Impact Analysis，BIA)的建立、執行、維護與文件化方法？",
+    "options": [
+      "ISO 22322:2022",
+      "ISO/TS 22330:2018",
+      "ISO 22398:2013",
+      "ISO/TS 22317:2021"
+    ],
+    "type": "單選",
+    "course": "業務持續運作管理概要",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "ISO/TS 22317:2021",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T09:07:13.767Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "43f0332b13f1733b920289063120521da179ac2c7dd4e4f9b43ddfb595e1f047",
+    "question": "A 級公務機關針對全部核心資通系統之營運持續計畫，應多久辦理一次演練？",
+    "options": [
+      "每半年 1 次",
+      "每年 1 次",
+      "每 2 年 1 次",
+      "沒有演練要求"
+    ],
+    "type": "單選",
+    "course": "業務持續運作管理概要",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "每年 1 次",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T09:07:13.768Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "02470fcffa41c7292326f740360804d4e504f0eeafc8a852d5b366bca0eb55d1",
+    "question": "在 ISO 22301:2019 的 PDCA 管理循環中，營運衝擊分析、風險評估、業務持續策略及業務持續運作計畫的執行主要屬於哪一階段？",
+    "options": [
+      "Plan",
+      "Do",
+      "Check",
+      "Act"
+    ],
+    "type": "單選",
+    "course": "業務持續運作管理概要",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "Do",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T09:07:13.769Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "60bcfeaf907e06bf7d0107e36d81c04efdd3816e71f7fdcae6963c99306ef219",
+    "question": "為避免主要負責人在中斷事件發生時失聯或無法執行職務，較適當的作法為何？",
+    "options": [
+      "關鍵角色設置代理人或替代人員",
+      "所有決策統一延後至主要負責人返回後處理",
+      "將所有決策權交由外部供應商",
+      "只建立緊急聯絡名單，不另設代理機制"
+    ],
+    "type": "單選",
+    "course": "業務持續運作管理概要",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "關鍵角色設置代理人或替代人員",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T09:07:13.769Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "7fd75ca9e1aec66406e59f6a38ed23cf959f24ba5f6aa2287cab4f36b15c60cc",
+    "question": "組織在建立 BCMS 的過程中，以下哪項屬於高階管理者應盡的責任？",
+    "options": [
+      "定期檢視各部門的業務持續運作計畫(Business Continuity Plan，BCP)文件內容，並負責逐項修訂",
+      "展現對 BCMS 的承諾，確保政策、目標及所需資源獲得支持",
+      "指派各部門負責人自行決定 BCMS 的推動方向與資源需求",
+      "以上皆是"
+    ],
+    "type": "單選",
+    "course": "業務持續運作管理概要",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "展現對 BCMS 的承諾，確保政策、目標及所需資源獲得支持",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T09:07:13.770Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "17461da5a016730a2c7a89e376f7e1d37215c8bb416ee069bead272fa70eaa25",
+    "question": "下列何者屬於 BCMS 應建立並妥善控管的重要文件或紀錄？",
+    "options": [
+      "年度一般行政業務統計報表",
+      "部門例行會議紀錄與工作分配表",
+      "設備定期維護與保養紀錄",
+      "營運衝擊分析報告、業務持續運作計畫、演練紀錄及改善追蹤紀錄"
+    ],
+    "type": "單選",
+    "course": "業務持續運作管理概要",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "營運衝擊分析報告、業務持續運作計畫、演練紀錄及改善追蹤紀錄",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T09:07:13.771Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "12e14e87641710a233a7fd37863f0767934b97ee50c1dbac86a9cfc2bc5af6b6",
+    "question": "BCMS 人員訓練應採取下列何種方式較為適當？",
+    "options": [
+      "所有人員均接受完全相同的課程",
+      "僅高階主管需要接受 BCMS 訓練",
+      "依不同角色提供對應的訓練內容",
+      "只有實際發生中斷事件後才需要訓練"
+    ],
+    "type": "單選",
+    "course": "業務持續運作管理概要",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "依不同角色提供對應的訓練內容",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T09:07:13.771Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "efc02fe0eede9bae5cbbde773d45f583b7bdb88031361a9f187b83fccdd05c31",
+    "question": "某關鍵業務要求「即使發生重大中斷，也必須維持至少 40% 的服務能力」。此項要求最接近下列何者？",
+    "options": [
+      "復原時間目標(Recovery Time Objective，RTO)",
+      "復原點目標(Recovery Point Objective，RPO)",
+      "工作復原時間(Work Recovery Time，WRT)",
+      "最低業務持續運作目標(Minimum Business Continuity Objective，MBCO)"
+    ],
+    "type": "單選",
+    "course": "業務持續運作管理概要",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "最低業務持續運作目標(Minimum Business Continuity Objective，MBCO)",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T09:07:13.772Z",
+    "review_state": "candidate_ready"
   }
 ]
