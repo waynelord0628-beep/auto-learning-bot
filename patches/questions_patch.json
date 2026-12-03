@@ -146094,5 +146094,30 @@
       "model": "gpt-6-luna",
       "checked_at": "2026-12-03T00:20:26.794Z"
     }
+  },
+  {
+    "question": "關於隱私的處理原則，以下哪個選項錯誤？",
+    "type": "單選",
+    "options": [
+      "只要取得使用者的同意，就可以取得使用者的所有個人資料",
+      "須取得使用者同意才能收集個人資料",
+      "如使用者要刪除個人資料，就應該讓他刪除",
+      "由於個人資料很重要，所以要做好資安防護措施"
+    ],
+    "course": "雲端應用安全實務",
+    "answer": "只要取得使用者的同意，就可以取得使用者的所有個人資料",
+    "source": "official_source_reviewed",
+    "source_review": {
+      "answer": "只要取得使用者的同意，就可以取得使用者的所有個人資料",
+      "sources": [
+        {
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=I0050021",
+          "quote": "個人資料之蒐集、處理或利用，應尊重當事人之權益，依誠實及信用方法為之，不得逾越特定目的之必要範圍"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-03T04:19:59.670Z"
+    }
   }
 ]

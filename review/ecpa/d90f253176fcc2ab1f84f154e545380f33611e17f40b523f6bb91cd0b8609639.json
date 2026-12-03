@@ -313,17 +313,31 @@
     ],
     "type": "單選",
     "course": "雲端應用安全實務",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "只要取得使用者的同意，就可以取得使用者的所有個人資料",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-09-17T10:34:38.431Z",
-    "review_state": "candidate_ready",
-    "verify_attempts": 1,
+    "review_state": "source_reviewed",
+    "verify_attempts": 2,
     "verify_policy": "course_first_v2",
-    "verify_after": "2026-10-27T08:41:58.455Z",
-    "verification_status": "insufficient_sources"
+    "verify_after": "2026-12-10T04:20:05.702Z",
+    "verification_status": "source_supported",
+    "service_failures": 0,
+    "source_review": {
+      "answer": "只要取得使用者的同意，就可以取得使用者的所有個人資料",
+      "sources": [
+        {
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=I0050021",
+          "quote": "個人資料之蒐集、處理或利用，應尊重當事人之權益，依誠實及信用方法為之，不得逾越特定目的之必要範圍"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-03T04:19:59.670Z"
+    },
+    "resolved_answer": "只要取得使用者的同意，就可以取得使用者的所有個人資料"
   },
   {
     "id": "57ac137b9b1430a5cb24eaf8bf5eb0a7fddab8f2353fe1075873781b261ba19d",
