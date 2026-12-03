@@ -169,5 +169,24 @@
     "source": "ai_unverified",
     "created_at": "2026-12-03T09:08:52.379Z",
     "review_state": "candidate_ready"
+  },
+  {
+    "id": "29cb68847228c96c259f5c4dbb32d456f3ea47f4e3328b055edaa41399a04695",
+    "question": "下列何者屬於資通安全管理法中規定的「特定非公務機關」？",
+    "options": [
+      "地方縣市政府",
+      "關鍵基礎設施提供者、公營事業、特定財團法人或受政府控制之事業、團體或機構",
+      "立法院與監察院",
+      "國防部及其直屬機關"
+    ],
+    "type": "單選",
+    "course": "資安事件通報與應變概要",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "關鍵基礎設施提供者、公營事業、特定財團法人或受政府控制之事業、團體或機構",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T09:09:02.884Z",
+    "review_state": "candidate_ready"
   }
 ]
