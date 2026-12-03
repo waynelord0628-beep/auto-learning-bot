@@ -397,5 +397,100 @@
     "source": "ai_unverified",
     "created_at": "2026-12-03T09:10:05.440Z",
     "review_state": "candidate_ready"
+  },
+  {
+    "id": "7a1b83fde88699c39280e49c843abc92b0d79841b627ede5ea82a6bc74dcadf6",
+    "question": "根據資通安全管理法施行細則第13條規定，所謂「重大資通安全事件」是指哪幾個等級之事件？",
+    "options": [
+      "第一級及第二級",
+      "第二級及第三級",
+      "第三級及第四級",
+      "僅第四級"
+    ],
+    "type": "單選",
+    "course": "資安事件通報與應變概要",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "第一級及第二級",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T09:21:27.808Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "60f5db25c46bca46d5790c448eb28b8c315a223b84f3bea2d332785434b386c7",
+    "question": "機關應變資安事件時，現場處置的三大核心建議原則為何？",
+    "options": [
+      "預防勝於治療、備份資料、隨時更新",
+      "先隔離、不關機、不重灌",
+      "立即重灌、關閉電源、通知廠商",
+      "保持連線、重啟系統、更改密碼"
+    ],
+    "type": "單選",
+    "course": "資安事件通報與應變概要",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "先隔離、不關機、不重灌",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T09:21:27.819Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "993d173b87f079252794c12ce1ed76b41e868a3f0574896427cb594b79b6535a",
+    "question": "事件處理後進行事後學習會議，檢視後續處理報告與程序，建議於事件後多久時間內進行？",
+    "options": [
+      "3天內",
+      "1週內",
+      "2週內",
+      "半年內"
+    ],
+    "type": "單選",
+    "course": "資安事件通報與應變概要",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "1週內",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T09:21:27.822Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "a403457a5172bfb39b20dfbbc48ef1dbb488ac07cc0adf6038ade7278f0c196f",
+    "question": "依本課程案例，機關官網不幸遭駭客進行頁面置換時，初期緊急損害控制的處置建議為何？",
+    "options": [
+      "放置廣告遮擋",
+      "將官網改為靜態網頁「網站維修中」，阻斷負面形象",
+      "切斷整個機關對外電話",
+      "刪除整個資料庫數據"
+    ],
+    "type": "單選",
+    "course": "資安事件通報與應變概要",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "將官網改為靜態網頁「網站維修中」，阻斷負面形象",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T09:21:27.844Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "742098510511928470a2de1a3e3376968db1cb0e80f9a78e53c7b77d4ca82ce7",
+    "question": "進行「事件根因分析」的目的不包括下列何者？",
+    "options": [
+      "了解如何預防未來類似攻擊",
+      "了解如何偵測和應變處置類似攻擊",
+      "評估防禦措施之成本效益",
+      "尋找特定員工進行行政扣薪與懲處"
+    ],
+    "type": "單選",
+    "course": "資安事件通報與應變概要",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "尋找特定員工進行行政扣薪與懲處",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T09:21:27.845Z",
+    "review_state": "candidate_ready"
   }
 ]
