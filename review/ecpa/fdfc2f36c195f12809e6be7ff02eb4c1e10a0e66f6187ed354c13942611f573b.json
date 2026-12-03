@@ -324,5 +324,137 @@
     "source": "ai_unverified",
     "created_at": "2026-12-03T22:44:14.525Z",
     "review_state": "awaiting_multiselect_support"
+  },
+  {
+    "id": "7183ba1286ed1835b227f022b6eefc4fdc6717e3343b54f00f2a92a6656a6f11",
+    "question": "受督導者在面對創傷時，可能有什麼樣的正常反應？",
+    "options": [
+      "惡夢連連",
+      "反覆回想創傷事件",
+      "因驚嚇、高度警覺或惶恐而失眠",
+      "以上皆是"
+    ],
+    "type": "單選",
+    "course": "社工督導人員：如何在實務工作中維護社工人員之執業安全",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "以上皆是",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T22:44:50.797Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "5de82daaee66d0b2a94698b5ca424902b3af330cef596f5d7404b9c9072b7281",
+    "question": "以下何者屬於舒適的等待區、接待區設計？",
+    "options": [
+      "播放重金屬音樂",
+      "文件檔案隨意擺放",
+      "室內空調調整成涼爽的溫度",
+      "光線昏暗不明"
+    ],
+    "type": "單選",
+    "course": "社工督導人員：如何在實務工作中維護社工人員之執業安全",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "室內空調調整成涼爽的溫度",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T22:44:50.799Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "7f33d211d60eb43f513cac203e27790a56beb418ad010169f26fa5fd58f00475",
+    "question": "實習生非正式聘用的社工，因此不須為實習生制定職場安全計畫。",
+    "options": [
+      "正確",
+      "錯誤"
+    ],
+    "type": "是非",
+    "course": "社工督導人員：如何在實務工作中維護社工人員之執業安全",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "錯誤",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T22:44:50.800Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "844c2a87d35605f5d929b2044a658e8d4c1d351653e19e31f19970e3aa5ec699",
+    "question": "心理危機減壓團體的步驟包括以下哪些？",
+    "options": [
+      "介紹",
+      "想法",
+      "事實",
+      "反應",
+      "教導",
+      "再進入"
+    ],
+    "type": "多選",
+    "course": "社工督導人員：如何在實務工作中維護社工人員之執業安全",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": null,
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T22:44:50.800Z",
+    "review_state": "awaiting_multiselect_support"
+  },
+  {
+    "id": "e958c61dd7a2237f98088abc8109d21165e01b1f109d8ee6b6a76fa4b25527ee",
+    "question": "在建立行政程序方面，督導應提醒社工人員避免將何種資料透過網路流傳出去？",
+    "options": [
+      "機構代號",
+      "工作檔案",
+      "個案故事",
+      "機構名稱",
+      "工作人員資料"
+    ],
+    "type": "多選",
+    "course": "社工督導人員：如何在實務工作中維護社工人員之執業安全",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": null,
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T22:44:50.801Z",
+    "review_state": "awaiting_multiselect_support"
+  },
+  {
+    "id": "07fcb9b38aaa3fd3d4db53350c0ae67274f0a7f9863f8d11fd9e295d6a23a111",
+    "question": "安全事件發生後的即時處理包括準備新聞稿，統一窗口對外說明經過與處理情形。",
+    "options": [
+      "正確",
+      "錯誤"
+    ],
+    "type": "是非",
+    "course": "社工督導人員：如何在實務工作中維護社工人員之執業安全",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "正確",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T22:44:50.802Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "6631a59a1e96fbb3758365d27b9888cd83940a8c21fcb8ad2dbaf8f86be1c821",
+    "question": "社工如有需要留下聯絡資料，應選擇何種資料較為安全？",
+    "options": [
+      "社工個人手機號碼",
+      "社工本人姓名",
+      "社工服務機構代號",
+      "社工私人住址"
+    ],
+    "type": "單選",
+    "course": "社工督導人員：如何在實務工作中維護社工人員之執業安全",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "社工服務機構代號",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T22:44:50.803Z",
+    "review_state": "candidate_ready"
   }
 ]
