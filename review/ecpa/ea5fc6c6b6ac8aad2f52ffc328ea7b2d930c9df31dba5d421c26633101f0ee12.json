@@ -321,5 +321,100 @@
     "source": "ai_unverified",
     "created_at": "2026-12-03T09:27:43.990Z",
     "review_state": "candidate_ready"
+  },
+  {
+    "id": "fbde2516d4302d02cd7074ef2aee270a15f04c12e8a1bd8278216b3ba6acb078",
+    "question": "第 7 章「支援」包含了五大支柱以建構穩固的防線，下列哪一組完全符合所定義的五大支柱？",
+    "options": [
+      "預算、防火牆、密碼、稽核、改善",
+      "資源、能力、認知、溝通、文件",
+      "政策、組織、實體、技術、供應商",
+      "規劃、執行、檢查、行動、回饋"
+    ],
+    "type": "單選",
+    "course": "ISO/IEC 27001導入與控制措施概要",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "政策、組織、實體、技術、供應商",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T09:28:21.531Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "dc01d1f0e58cfe4198b4f6fe969d78520a2baa68ef71c4e4fac8d11e7400902b",
+    "question": "依據 ISO/IEC 27001:2022 第 6.1.3 節風險處理要求，組織在決定控制措施時，應建立下列哪一項必要的文件化資訊，以記錄必要控制措施、納入理由、實作狀態及排除理由？",
+    "options": [
+      "營運持續計畫 (BCP)",
+      "適用性聲明書 (Statement of Applicability，SoA)",
+      "社交工程演練報告",
+      "防火牆規則設定清單"
+    ],
+    "type": "單選",
+    "course": "ISO/IEC 27001導入與控制措施概要",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "適用性聲明書 (Statement of Applicability，SoA)",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T09:28:21.534Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "922d1c7f1c82e6dca5427fa6f9da931b4b349ed93b19356214c56243cebb1441",
+    "question": "依據 ISO/IEC 27001:2022 第 10.2 節，處理不符合事項與矯正措施時，下列哪一組為合理的處理流程順序？",
+    "options": [
+      "反應(React)->評估(Evaluate)->實作(Implement)->審查(Review)->變更 (Change)",
+      "變更 (Change) ->懲處 (Punish) ->審查 (Review) ->評估(Evaluate)-->結案 (Close)",
+      "忽視 (Ignore) ->隱蔽 (Cover) ->補報 (Report) ->修正(Modify)-->備份 (Backup)",
+      "稽核 (Audit) ->認證 (Certify) ->結案 (Close) ->改善 (Improve) ->歸檔 (Archive)"
+    ],
+    "type": "單選",
+    "course": "ISO/IEC 27001導入與控制措施概要",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "反應(React)->評估(Evaluate)->實作(Implement)->審查(Review)->變更 (Change)",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T09:28:21.534Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "857043b82fb3e57c7475e9b654e68c04e61a326dcac305237dd71608d4c9a24c",
+    "question": "ISO/IEC 27001 結構的核心精神為 PDCA 持續改善循環，其中「確保資訊與處理方法的準確性與完整性」屬於資安 CIA 三要素中的哪一項？",
+    "options": [
+      "機密性 (Confidentiality)",
+      "完整性 (Integrity)",
+      "可用性 (Availability)",
+      "當責性 (Accountability)"
+    ],
+    "type": "單選",
+    "course": "ISO/IEC 27001導入與控制措施概要",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "完整性 (Integrity)",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T09:28:21.535Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "a340195495c32c1a6250aefbc6a2436a5247041a747aa3467602842b466bca42",
+    "question": "下列何者屬於確保「可用性 (Availability)」的實務技術範例？",
+    "options": [
+      "數位簽章與雜湊演算法",
+      "營運持續管理 (BCM) 與災害復原計畫 (DRP)",
+      "資料庫全面加密儲存",
+      "網路連線身分驗證"
+    ],
+    "type": "單選",
+    "course": "ISO/IEC 27001導入與控制措施概要",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "營運持續管理 (BCM) 與災害復原計畫 (DRP)",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T09:28:21.538Z",
+    "review_state": "candidate_ready"
   }
 ]
