@@ -1,0 +1,173 @@
+[
+  {
+    "id": "a4005818660c35bf56579f88c020ac4c198c704a2230c3929f756fd8208e8d90",
+    "question": "同仁發現電腦異常向資安窗口敘述時，建議善用「5W1H」溝通術，其中簡述「拔除網路線、拍照紀錄」屬於哪一個項目？",
+    "options": [
+      "What（事）",
+      "Where（地）",
+      "Object（對象）",
+      "Action（處置）"
+    ],
+    "type": "單選",
+    "course": "資安事件通報與應變概要",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "Action（處置）",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T09:08:52.374Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "25e252cb0b882712b1eabe8394fbcb5da4a04019f413229e98f254edeb9ca8b3",
+    "question": "受通報機關於接獲「第三級或第四級」通報後，應於多久時間內完成等級審核？",
+    "options": [
+      "1小時內",
+      "2小時內",
+      "4小時內",
+      "8小時內"
+    ],
+    "type": "單選",
+    "course": "資安事件通報與應變概要",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "2小時內",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T09:08:52.375Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "98e3616629ba8f45f632d472dcc0e268106e614948b0e044ad507ac9b2173e32",
+    "question": "開源軟體工程師誤用「惡意同名套件」，以致使用者端更新了有問題的版本，此種資安威脅型態屬於下列何者？",
+    "options": [
+      "分散式阻斷服務攻擊（DDoS）",
+      "供應鏈攻擊",
+      "網頁木馬攻擊",
+      "社交工程攻擊"
+    ],
+    "type": "單選",
+    "course": "資安事件通報與應變概要",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "供應鏈攻擊",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T09:08:52.376Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "15d999e037bcc78783016ffa1b3eb4b2e2bec3e7cb3c0770c9aeafc6e9cb0799",
+    "question": "資安事件處理時「先隔離」的主要實施動作與主要目的為何？",
+    "options": [
+      "拔除實體網路線與關閉 Wi-Fi，防止惡意程式在內網橫向擴散",
+      "關閉總電源以節省電力",
+      "將電腦搬離辦公室隔離",
+      "鎖定螢幕防止同仁觀看"
+    ],
+    "type": "單選",
+    "course": "資安事件通報與應變概要",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "拔除實體網路線與關閉 Wi-Fi，防止惡意程式在內網橫向擴散",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T09:08:52.376Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "679bbf2af23c392c858466a6e3fcc117d03874b3efa5f44dc93ace62f2869784",
+    "question": "各機關通報應變小組成員組成，得經由機關內何人同意後調整小組組成及各分組代表？",
+    "options": [
+      "人事室主任",
+      "資通安全長",
+      "總務處處長",
+      "秘書室主任"
+    ],
+    "type": "單選",
+    "course": "資安事件通報與應變概要",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "資通安全長",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T09:08:52.377Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "f017d9577e033cf613aff8d310f6b49ee776f6205859f7ddd1fa35dbc5b24ec0",
+    "question": "機關接獲入侵警訊（INT）的5步驟處置流程中，STEP 1 是什麼？",
+    "options": [
+      "判斷應變措施",
+      "執行通報程序",
+      "確認受駭資訊設備",
+      "參考復原建議"
+    ],
+    "type": "單選",
+    "course": "資安事件通報與應變概要",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "執行通報程序",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T09:08:52.377Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "93a72227a09c3ddcdac0affa3ee02ce9fcea791d8b5aacc707f7803035795e9e",
+    "question": "機關發生重大資安事件成立緊急應變小組時，建議由機關內何種職務之人員擔任事件指揮官？",
+    "options": [
+      "人事室主任",
+      "主計室主任",
+      "資通安全長",
+      "第一線資訊維護人員"
+    ],
+    "type": "單選",
+    "course": "資安事件通報與應變概要",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "資通安全長",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T09:08:52.378Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "49580681ed93facfb01942915cd8c5f55e437925d8dd57bd6f6f1f1972aebf67",
+    "question": "同仁使用個人設備（BYOD）連接公司網路，SOC 告警該設備連線惡意中繼站並下載惡意程式，是哪種類型的資安事件？",
+    "options": [
+      "機密性受影響的資安事件",
+      "完整性受影響的資安事件",
+      "可用性受影響的資安事件",
+      "僅屬個人行為，不予處理"
+    ],
+    "type": "單選",
+    "course": "資安事件通報與應變概要",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "機密性受影響的資安事件",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T09:08:52.379Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "0e1fb05c656de7d17712db5b782d53e47fbe1bcdad1ce2a464fd57e8bf7e76fa",
+    "question": "資通安全管理法及相關子法於何時首次施行，納管機關應開始落實各項法遵義務？",
+    "options": [
+      "106年1月1日",
+      "107年1月1日",
+      "108年1月1日",
+      "109年1月1日"
+    ],
+    "type": "單選",
+    "course": "資安事件通報與應變概要",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "106年1月1日",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T09:08:52.379Z",
+    "review_state": "candidate_ready"
+  }
+]
