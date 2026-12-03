@@ -379,5 +379,24 @@
     },
     "resolved_answer": "一個月內",
     "verification_status": "source_supported"
+  },
+  {
+    "id": "f029c734c96bd707e1623f00f44c62bd0711d0a6bfd737f2abb48b0b231ffac8",
+    "question": "依修法理由，下列何者「不一定」需要持續發生，仍可被認定為職場霸凌？",
+    "options": [
+      "同事間偶爾的不愉快",
+      "僅造成工作滿意度低落的輕微言行",
+      "情節重大的單次人格侮辱行為",
+      "僅涉及工作流程上的輕微爭執"
+    ],
+    "type": "單選",
+    "course": "職場霸凌防治新制解析-公務人員執行職務安全及衛生防護辦法",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "同事間偶爾的不愉快",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T06:55:45.026Z",
+    "review_state": "candidate_ready"
   }
 ]
