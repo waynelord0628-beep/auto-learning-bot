@@ -146144,5 +146144,30 @@
       "model": "gpt-6-luna",
       "checked_at": "2026-12-03T12:20:56.339Z"
     }
+  },
+  {
+    "question": "對於高等級資通系統，其備份資料的儲存有何特殊要求？",
+    "type": "單選",
+    "options": [
+      "必須儲存在與主機相同的伺服器機架上以便快速還原",
+      "應建立資料異地備份機制",
+      "不論系統等級為何，一律僅需存放在公有雲端平台",
+      "僅需儲存在稽核人員的私人電腦中即可"
+    ],
+    "course": "資安稽核實務概要",
+    "answer": "應建立資料異地備份機制",
+    "source": "official_source_reviewed",
+    "source_review": {
+      "answer": "應建立資料異地備份機制",
+      "sources": [
+        {
+          "url": "https://moda.gov.tw/ACS/laws/faq/04/638",
+          "quote": "資通安全責任等級分級辦法附表十有關營運持續計畫高等級防護基準應建立資料「異地備份」機制"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-03T15:20:49.704Z"
+    }
   }
 ]
