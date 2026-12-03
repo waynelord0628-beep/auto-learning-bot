@@ -184,5 +184,170 @@
     "source": "ai_unverified",
     "created_at": "2026-12-03T09:12:41.573Z",
     "review_state": "candidate_ready"
+  },
+  {
+    "id": "e12e596c825022010b833f9e9348fa3f6cebeaa63d513ee54ab1f0bfb995a0d6",
+    "question": "資訊服務採購之資安經費應如何編列？",
+    "options": [
+      "併入其他工作項目編列即可",
+      "資安經費應單獨計列",
+      "一律由廠商自行吸收",
+      "僅發生資安事件後才能編列"
+    ],
+    "type": "單選",
+    "course": "資訊服務採購及資安風險管理",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "資安經費應單獨計列",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T09:24:10.276Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "cab097a2e40aa63bce91313361447f52c7bf1f0d4565d92cd5f2428f60ea4469",
+    "question": "「各類資訊（服務）採購之共通性資通安全基本要求參考一覽表」的正確定位為何？",
+    "options": [
+      "行政指導文件，機關應依採購類型及個案特性選擇適當項目納入需求規格",
+      "法律，所有項目均須強制適用",
+      "法規命令",
+      "由廠商自行選擇辦理的內部規範"
+    ],
+    "type": "單選",
+    "course": "資訊服務採購及資安風險管理",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "行政指導文件，機關應依採購類型及個案特性選擇適當項目納入需求規格",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T09:24:10.277Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "a5c2bc7b17ef1514a7ad7ab227706eaa6f0c25c15ef0acd406fbf19b0bf653ca",
+    "question": "客製化資通系統委外開發時，何種情況應有第三方安全性檢測？",
+    "options": [
+      "所有金額未滿10萬元的案件",
+      "系統屬核心資通系統，或委託金額達新臺幣1000萬元以上",
+      "僅有雲端服務採購案件",
+      "只有廠商主動提出要求時"
+    ],
+    "type": "單選",
+    "course": "資訊服務採購及資安風險管理",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "系統屬核心資通系統，或委託金額達新臺幣1000萬元以上",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T09:24:10.278Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "38f0dc00a36b7ea04020457967f948c1ea49e25ea8492fd3054bf17cc31b69fe",
+    "question": "公務機關對於「危害國家資通安全產品」，原則上應如何處理？",
+    "options": [
+      "可自由下載但不得安裝",
+      "不得下載、安裝或使用",
+      "僅限制於國外出差時使用",
+      "只要經廠商同意即可使用"
+    ],
+    "type": "單選",
+    "course": "資訊服務採購及資安風險管理",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "不得下載、安裝或使用",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T09:24:10.279Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "8861d1067d5474cc6b18522171cf8394e6977f3a4fdba83d3f85f7243c9a4997",
+    "question": "資訊服務採購若採限制性招標準用最有利標，議價程序採購人員一定要議減價格或要求廠商提出優規。",
+    "options": [
+      "正確",
+      "錯誤"
+    ],
+    "type": "是非",
+    "course": "資訊服務採購及資安風險管理",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "錯誤",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T09:24:10.279Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "f67c1a6b83418d73bb241428a14f99ea6439efd263a1373570a6189af92baed8",
+    "question": "資訊服務採購契約執行過程中，下列敘述何者為非？",
+    "options": [
+      "執行過程不得使用「危害國家資通安全產品」，如果因業務需求且無其他替代方案時，需經機關資安長及上級機關資安長逐級核可，且需函報數發部核准",
+      "資訊服務採購案履約人員不得為陸籍",
+      "機關委外營運場所所提供公眾視聽之傳播設備，有連網功能且有危害資安之虞者，同樣受限制",
+      "廠商所交付標的不得為大陸廠牌之資通訊軟硬體產品，但廠商提供資訊服務過程中使用大陸廠牌資通訊軟硬體產品不受限制"
+    ],
+    "type": "單選",
+    "course": "資訊服務採購及資安風險管理",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "廠商所交付標的不得為大陸廠牌之資通訊軟硬體產品，但廠商提供資訊服務過程中使用大陸廠牌資通訊軟硬體產品不受限制",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T09:24:10.280Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "95776c89dce818485f5f38485a613f68db486004f44ca09bac8f6b40aa5ed407",
+    "question": "資訊服務採購標的若涉及國安或資安，應不允許陸資廠商投標。",
+    "options": [
+      "正確",
+      "錯誤"
+    ],
+    "type": "是非",
+    "course": "資訊服務採購及資安風險管理",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "正確",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T09:24:10.280Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "e30ca0c25b0d42a35e237ab1ef6777949efc78e3b5c7302a465a6cabfa50b08e",
+    "question": "考量機關預算經費有限及避免採購程序繁複，資訊服務採購以最低標為原則。",
+    "options": [
+      "正確",
+      "錯誤"
+    ],
+    "type": "是非",
+    "course": "資訊服務採購及資安風險管理",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "錯誤",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T09:24:10.281Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "2694929455851ae8b337154bcb8fec4a3e38e7b579cd12aad78c764fd0c0703b",
+    "question": "工程會與數發部訂定之「各類資訊（服務）採購之共通性資通安全基本要求參考一覽表」是對應以下何者？",
+    "options": [
+      "資安事件等級",
+      "機關的資通安全責任等級",
+      "公務人員考績",
+      "資通系統防護需求等級"
+    ],
+    "type": "單選",
+    "course": "資訊服務採購及資安風險管理",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "機關的資通安全責任等級",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T09:24:10.282Z",
+    "review_state": "candidate_ready"
   }
 ]
