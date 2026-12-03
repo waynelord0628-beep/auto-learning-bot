@@ -340,5 +340,62 @@
     "source": "ai_unverified",
     "created_at": "2026-12-03T09:07:13.772Z",
     "review_state": "candidate_ready"
+  },
+  {
+    "id": "34d5f7a9fb6e6c6cd2227da68486fd9bc58045b85c8d51ec56262002f8eefcf0",
+    "question": "關於 ISO 22301:2019 與 ISO 22313:2020，下列敘述何者正確？",
+    "options": [
+      "兩者皆可作為獨立的 BCMS 驗證標準",
+      "ISO 22313:2020 規定組織取得驗證時必須符合的要求",
+      "ISO 22301:2019 為要求事項，ISO 22313:2020 則提供實施指引",
+      "ISO 22301:2019 僅適用於已完成第三方驗證的組織"
+    ],
+    "type": "單選",
+    "course": "業務持續運作管理概要",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "ISO 22301:2019 為要求事項，ISO 22313:2020 則提供實施指引",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T09:07:55.806Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "eb724edb81612379bdbe2c2d8a1541b3c974e85b7a83a8d083f72bf6ff6b5ce0",
+    "question": "下列哪項屬於組織在建構 BCMS 全景時，需考量的內部議題／因素？",
+    "options": [
+      "關鍵業務流程對特定人員與資訊系統的依賴程度",
+      "主管機關對重大中斷事件的通報要求",
+      "主要供應商的營運持續能力",
+      "客戶對服務中斷時間的可接受程度"
+    ],
+    "type": "單選",
+    "course": "業務持續運作管理概要",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "關鍵業務流程對特定人員與資訊系統的依賴程度",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T09:07:55.821Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "166e826825c79fdbb2c597ede9ef1a247e274f0c5a0cc03ccb9f8b55056264a5",
+    "question": "2024年，知名資安公司 CrowdStrike 的 Falcon Sensor 更新異常，造成全球大量 Windows 系統出現藍色畫面當機狀況，對不少組織營運造成嚴重的影響。請問從 BCMS 的角度，為防範類似事件再次發生，組織應採取以下何種對策？",
+    "options": [
+      "停止使用所有第三方資安軟體，以避免更新造成系統中斷",
+      "所有系統更新均於發布後立即全面部署，以確保版本一致",
+      "建立更新測試與分階段部署機制，以降低關鍵業務中斷風險",
+      "將系統復原工作完全交由軟體供應商處理，組織無須另外建立應變機制"
+    ],
+    "type": "單選",
+    "course": "業務持續運作管理概要",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "建立更新測試與分階段部署機制，以降低關鍵業務中斷風險",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T09:07:55.822Z",
+    "review_state": "candidate_ready"
   }
 ]
