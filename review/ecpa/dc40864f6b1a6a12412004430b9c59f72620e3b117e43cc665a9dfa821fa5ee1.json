@@ -197,7 +197,12 @@
     "candidate_answer": "最大可容忍中斷時間 (Maximum Tolerable Period of Disruption)",
     "source": "ai_unverified",
     "created_at": "2026-12-03T09:25:05.786Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-10T15:20:04.482Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   },
   {
     "id": "7aa74f4d077f1207f942473454c7f11efbb306f317b36d427b126f75801a88e0",
