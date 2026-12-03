@@ -1,0 +1,192 @@
+[
+  {
+    "id": "84b750eb2348a1ea6258ae11831fbc65ee0c7519b68545940785557e69c76a19",
+    "question": "資通安全管理法規之適用機關於知悉資通安全事件後，應於多久時間內完成通報？",
+    "options": [
+      "24 小時內",
+      "等事件修復完成後再通報",
+      "每週五下午彙整通報一次即可",
+      "1 小時內"
+    ],
+    "type": "單選",
+    "course": "資安稽核實務概要",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "24 小時內",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T09:25:05.779Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "b800eb869c443108d667ec66b1b7d7e057e731c772f0c734e921bb769f8945ad",
+    "question": "在資安稽核制度發展趨勢中，未來稽核將從「靜態合規」轉向何種模式？",
+    "options": [
+      "僅關注單點防禦而不考慮供應鏈安全",
+      "持續性、即時監測的動態治理",
+      "完全依賴人工紙本查核的傳統模式",
+      "大幅減少稽核頻率以降低機關行政負擔"
+    ],
+    "type": "單選",
+    "course": "資安稽核實務概要",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "持續性、即時監測的動態治理",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T09:25:05.781Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "5b193581406089d2a283ff54ef363f0c22298e0688826810435735b5acf7a220",
+    "question": "下列關於「第一方稽核」的敘述，何者正確？",
+    "options": [
+      "由與組織有利害關係的團體(如客戶)所執行的稽核",
+      "由組織本身或其代表者所執行，即所謂的內部稽核",
+      "專指兩個以上稽核組織對同一個受稽單位執行的稽核",
+      "由獨立的驗證機構進行的公共第三方驗證"
+    ],
+    "type": "單選",
+    "course": "資安稽核實務概要",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "由組織本身或其代表者所執行，即所謂的內部稽核",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T09:25:05.782Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "9737b5e506fa8c37980e7cbfca5cb7c5622fc24f91e741cbea671173c07a97a0",
+    "question": "資安稽核報告完成後，為什麼要與受稽機關人員討論確認？",
+    "options": [
+      "討論該如何將大缺失縮小化以減輕行政處分",
+      "避免認知不一致等爭議，並取得一致的意見",
+      "讓受稽機關有機會透過請客賄賂來修改內容",
+      "這僅是例行公事，無需實質討論內容"
+    ],
+    "type": "單選",
+    "course": "資安稽核實務概要",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "避免認知不一致等爭議，並取得一致的意見",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T09:25:05.783Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "2569a3d5082aff1fabfd7e30f2e9f35f1ca11ac7eb1ef34190eaed03637c76aa",
+    "question": "在 OT(營運科技)稽核中，常見的帳號管理缺失為何？",
+    "options": [
+      "共用帳號且無監管措施，或密碼為供應商持有未變更",
+      "帳號密碼設定過於複雜導致系統當機",
+      "系統不提供任何登入功能，完全靠實體鎖頭保護",
+      "每位員工都有獨立帳號且定期審核權限"
+    ],
+    "type": "單選",
+    "course": "資安稽核實務概要",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "共用帳號且無監管措施，或密碼為供應商持有未變更",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T09:25:05.784Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "b5df1b4afa5dc4f638444d34f2a4c5f99fab24b81d67edacebbe8636bddf7ce6",
+    "question": "「證據導向(Evidence-based Approach)」要求稽核結論必須建立在哪種基礎之上？",
+    "options": [
+      "可驗證的客觀證據(如文件、紀錄、現場觀察等)",
+      "受稽單位人員的口頭承諾與保證",
+      "業界流傳的關於該機關資安狀況的小道消息",
+      "稽核員根據過往經驗所做出的個人直覺推斷"
+    ],
+    "type": "單選",
+    "course": "資安稽核實務概要",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "可驗證的客觀證據(如文件、紀錄、現場觀察等)",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T09:25:05.784Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "b11397a0aa57a7b088d10a5d428320b3adb2cfe6fd4759fd091ab3531a2a4a81",
+    "question": "在稽核後改善追蹤流程中，若受稽機關的改善填報被「退回」，通常代表什麼？",
+    "options": [
+      "稽核發現事項被判定為錯誤發現，無需處理",
+      "該項缺失被認定為不可改善，因此撤銷",
+      "上級機關或資安署對改善內容或時程規劃不同意",
+      "受稽機關已經完全改善完成，可以結案"
+    ],
+    "type": "單選",
+    "course": "資安稽核實務概要",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "上級機關或資安署對改善內容或時程規劃不同意",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T09:25:05.785Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "f1d7846e0028efb46174b80e3a9b59d7c05f27ddf62f97505c5e1449c9172a31",
+    "question": "關於營運持續計畫中的 MTPD，其全稱為何？",
+    "options": [
+      "最低管理效能數據 (Minimum Team Performance Data)",
+      "維護團隊處理天數 (Maintenance Team Process Days)",
+      "最大可容忍中斷時間 (Maximum Tolerable Period of Disruption)",
+      "最大資安防護預算 (Maximum Technical Protection Deposit)"
+    ],
+    "type": "單選",
+    "course": "資安稽核實務概要",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "最大可容忍中斷時間 (Maximum Tolerable Period of Disruption)",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T09:25:05.786Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "7aa74f4d077f1207f942473454c7f11efbb306f317b36d427b126f75801a88e0",
+    "question": "在資安維護計畫的績效指標設定上，下列哪一種指標「較不適當」？",
+    "options": [
+      "人員資安教育訓練完成率",
+      "將資安事件發生數作為量化指標",
+      "高風險漏洞在期限內修補完成的比率",
+      "核心系統備份還原演練的成功率"
+    ],
+    "type": "單選",
+    "course": "資安稽核實務概要",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "將資安事件發生數作為量化指標",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T09:25:05.790Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "be2cb381b1095817e924abfbad09139bae7809f1af5b2bc0e8bed035d5de2449",
+    "question": "對於高等級資通系統，其備份資料的儲存有何特殊要求？",
+    "options": [
+      "必須儲存在與主機相同的伺服器機架上以便快速還原",
+      "應建立資料異地備份機制",
+      "不論系統等級為何，一律僅需存放在公有雲端平台",
+      "僅需儲存在稽核人員的私人電腦中即可"
+    ],
+    "type": "單選",
+    "course": "資安稽核實務概要",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "應建立資料異地備份機制",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T09:25:05.791Z",
+    "review_state": "candidate_ready"
+  }
+]
