@@ -188,5 +188,43 @@
     "source": "ai_unverified",
     "created_at": "2026-12-03T09:10:40.979Z",
     "review_state": "candidate_ready"
+  },
+  {
+    "id": "0112a0d40449f74441eb723e32fa119d4a1c106fb3cdcfa84e5a7f7c110fcf5a",
+    "question": "開發人員將 API Key 寫入程式原始碼後上傳公開 GitHub，數分鐘後即遭攻擊者使用。最適合的改善方式為何？",
+    "options": [
+      "將 API Key 改為較長字串",
+      "將 API Key 寫入另一個程式檔",
+      "使用 Secret Manager 或 Key Vault 集中管理並定期輪換",
+      "停止記錄 API 使用日誌"
+    ],
+    "type": "單選",
+    "course": "雲端技術與安全應用",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "使用 Secret Manager 或 Key Vault 集中管理並定期輪換",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T09:11:30.722Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "bf14d385148b269595c54d03f2fc899a11182e0f7aa2094beda1c82f57cb3354",
+    "question": "某機關同時使用地端 AD 與公有雲，兩端透過 Directory Sync 與 VPN 相連。攻擊者取得其中一端權限後，最大的額外風險為何？",
+    "options": [
+      "雲端無法使用 MFA",
+      "可能利用既有信任關係橫向移動至另一環境",
+      "SaaS 服務會自動停止",
+      "所有備份會立即失效"
+    ],
+    "type": "單選",
+    "course": "雲端技術與安全應用",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "可能利用既有信任關係橫向移動至另一環境",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T09:11:30.724Z",
+    "review_state": "candidate_ready"
   }
 ]
