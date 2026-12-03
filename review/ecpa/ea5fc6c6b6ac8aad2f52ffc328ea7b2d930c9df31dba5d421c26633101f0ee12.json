@@ -188,5 +188,138 @@
     "source": "ai_unverified",
     "created_at": "2026-12-03T09:27:04.750Z",
     "review_state": "candidate_ready"
+  },
+  {
+    "id": "a6e570dc07add77b66500bea6e81a5d6005227b7ae8edf909129a5e2cc5da48e",
+    "question": "依據國際標準 ISO/IEC 27001 之演進歷程，該標準的最早起源可追溯至 1995 年的哪一項標準？",
+    "options": [
+      "BS 7799",
+      "ISO 9001",
+      "ISO/IEC 27002",
+      "NIST SP 800-53"
+    ],
+    "type": "單選",
+    "course": "ISO/IEC 27001導入與控制措施概要",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "BS 7799",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T09:27:43.977Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "066392407788645a3c7878ef8acfeebe2081dc8718cad42694581896ece72c35",
+    "question": "依據第 7.3 節「認知 (Awareness)」的要求，組織應確保人員認知三大核心事項，下列何者「不屬於」這三者？",
+    "options": [
+      "資訊安全政策",
+      "其對 ISMS 有效性之貢獻",
+      "未遵循要求事項之可能後果",
+      "核心伺服器的 Root 管理員密碼"
+    ],
+    "type": "單選",
+    "course": "ISO/IEC 27001導入與控制措施概要",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "核心伺服器的 Root 管理員密碼",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T09:27:43.980Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "81aca1f153b618c71e47ca0be7b449263c8984ce077293fd26bd8ef3a77e0d12",
+    "question": "在 ISO/IEC 27002:2022 的四個控制措施領域中，哪一個領域涵蓋存取控制、加密、網路安全及安全開發等議題，並包含 34 項控制措施？",
+    "options": [
+      "領域 1：組織控制措施 (Organizational Controls)",
+      "領域 2：人員控制措施 (People Controls)",
+      "領域 3：實體控制措施 (Physical Controls)",
+      "領域 4：技術控制措施 (Technological Controls)"
+    ],
+    "type": "單選",
+    "course": "ISO/IEC 27001導入與控制措施概要",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": null,
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T09:27:43.982Z",
+    "review_state": "awaiting_candidate"
+  },
+  {
+    "id": "84684c2f747bb4c1454460734f2182effedf38fd57018b57d4b748ce696753ae",
+    "question": "依據 ISO/IEC 27001:2022 第 7.5.3 節「文件化資訊之控制」，下列何者為防止舊版文件遭非預期使用的適當作法之一？",
+    "options": [
+      "立即丟棄且不保留任何紀錄",
+      "繼續放在公開資料夾供同仁自由參考",
+      "將已取代的文件標示為「作廢」，並管制其存取或使用，以防止誤用",
+      "私下寄送電子郵件通知主管即可，不需調整文件系統"
+    ],
+    "type": "單選",
+    "course": "ISO/IEC 27001導入與控制措施概要",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "將已取代的文件標示為「作廢」，並管制其存取或使用，以防止誤用",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T09:27:43.985Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "9fec41e42d2d7886452c13decc1b0acc6014b491c79a6d5b8e14c51ce266a60c",
+    "question": "依據 ISO/IEC 27001:2022 第 6.2 節，組織規劃如何達成資訊安全目標時，下列何者「不屬於」應決定的事項？",
+    "options": [
+      "為達成目標需要做什麼",
+      "達成目標需要哪些資源，以及由誰負責",
+      "預計何時完成，以及如何評估結果",
+      "所有資安目標必須以固定的 5W1H 英文縮寫對應，且不得使用其他形式呈現"
+    ],
+    "type": "單選",
+    "course": "ISO/IEC 27001導入與控制措施概要",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "所有資安目標必須以固定的 5W1H 英文縮寫對應，且不得使用其他形式呈現",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T09:27:43.986Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "730c680c1191a82d11e66938c40dc678337bd43e53051ac3265d87198ab042c0",
+    "question": "關於 ISO/IEC 27001 與 ISO/IEC 27002 的共生關係，下列敘述何者完全正確？",
+    "options": [
+      "ISO/IEC 27001 定義組織可以「如何做 (How)」的實施指南，ISO/IEC 27002 則是頂層策略要求",
+      "ISO/IEC 27001 提供 ISMS 要求事項，定義「做什麼 (What)」與「為何做 (Why)」；ISO/IEC 27002 則闡述「如何做 (How)」",
+      "兩者皆為強制性要求事項標準，組織取得認證時兩者均需完全符合本文條文",
+      "ISO/IEC 27002 是一套獨立的管理系統框架，取代了 ISO/IEC 27001 的 PDCA 流程"
+    ],
+    "type": "單選",
+    "course": "ISO/IEC 27001導入與控制措施概要",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "ISO/IEC 27001 提供 ISMS 要求事項，定義「做什麼 (What)」與「為何做 (Why)」；ISO/IEC 27002 則闡述「如何做 (How)」",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T09:27:43.987Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "b93731d42f5c8b839e6f5c21da0c81f9ff23bf8de7fad0d369499caabd8232ea",
+    "question": "依據第 6.1.1 節「處理風險與機會的行動」，下列關於「機會 (Opportunities)」的敘述何者正確？",
+    "options": [
+      "ISO/IEC 27001 僅要求控管負面威脅，禁止組織考慮任何正面機會",
+      "導入新型自動化防護工具（如 SOAR 或新一代雲端架構），在降低人力負擔的同時提升防禦敏捷度，即屬於資安機會的範例",
+      "機會是指駭客攻擊系統時成功入侵的機會",
+      "機會僅專指取得外部商業贊助款項的機會"
+    ],
+    "type": "單選",
+    "course": "ISO/IEC 27001導入與控制措施概要",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "導入新型自動化防護工具（如 SOAR 或新一代雲端架構），在降低人力負擔的同時提升防禦敏捷度，即屬於資安機會的範例",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T09:27:43.990Z",
+    "review_state": "candidate_ready"
   }
 ]
