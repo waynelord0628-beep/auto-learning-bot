@@ -264,5 +264,24 @@
     "source": "ai_unverified",
     "created_at": "2026-12-03T09:29:50.034Z",
     "review_state": "candidate_ready"
+  },
+  {
+    "id": "67732bd01836e394126166deb7d0dc2633ff8b14c4d6e49721d523abb54dcd35",
+    "question": "下列哪一項最符合本課程所列的「資訊安全」風險？",
+    "options": [
+      "未標示生成內容的資料出處",
+      "國家立場或政治輿論操弄",
+      "機敏資料外流或資料未合法保存與使用",
+      "生成內容違反倫理道德"
+    ],
+    "type": "單選",
+    "course": "AI資安合規標準實踐與防護趨勢",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "機敏資料外流或資料未合法保存與使用",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T15:22:01.319Z",
+    "review_state": "candidate_ready"
   }
 ]
