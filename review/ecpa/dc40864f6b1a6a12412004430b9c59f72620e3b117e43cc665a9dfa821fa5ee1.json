@@ -426,5 +426,100 @@
     "source": "ai_unverified",
     "created_at": "2026-12-03T09:26:14.861Z",
     "review_state": "candidate_ready"
+  },
+  {
+    "id": "bf75174123e0199099a534b8c977b03c2afc7ffa7525108361b2745a36799875",
+    "question": "資安稽核的主要定義為何？",
+    "options": [
+      "針對受稽機關之資通系統進行日常漏洞掃描與技術維護的作業",
+      "由高階管理階層制定資安策略與配置資源的行政管理流程",
+      "一個有系統、獨立及文件化獲取客觀證據，並客觀地評估以鑑別符合程度的過程",
+      "由資訊單位對所屬設備進行不定期抽查的非正式紀錄過程"
+    ],
+    "type": "單選",
+    "course": "資安稽核實務概要",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "一個有系統、獨立及文件化獲取客觀證據，並客觀地評估以鑑別符合程度的過程",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T14:40:06.205Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "65f5d9934be82282c461c3c8c48de8cd906bdfbec003922828b31570e69da958",
+    "question": "在管理面稽核中，關於「資訊資產盤點」常見的態樣(缺失)為何？",
+    "options": [
+      "盤點紀錄過於詳細，包含每台滑鼠的序號",
+      "僅盤點資訊單位維運的設備，未涵蓋全機關(含業務單位)",
+      "將所有電腦都標註為「機密」等級",
+      "使用電子化系統進行資產管理而非手寫清冊"
+    ],
+    "type": "單選",
+    "course": "資安稽核實務概要",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "僅盤點資訊單位維運的設備，未涵蓋全機關(含業務單位)",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T14:40:06.206Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "0dd62662f61aa2bcd2a41e36bf265136d6fc3e652d3e23563e468eaaee2ecbc0",
+    "question": "受稽機關在稽核現場配合事項中，下列何者為「禁止行為」？",
+    "options": [
+      "由機關內部人員回答稽核委員的提問",
+      "主動展示系統的操作畫面以供查證",
+      "提供經過加密處理的電子佐證資料檔",
+      "對稽核現場進行未經許可的拍照、錄音及錄影"
+    ],
+    "type": "單選",
+    "course": "資安稽核實務概要",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "對稽核現場進行未經許可的拍照、錄音及錄影",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T14:40:06.207Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "5938a7f414280b841642c3e9053ad8ba4dd6ddb2f63c090ce3d08588f8cb774f",
+    "question": "在「營運持續計畫演練」中，建議納入何種情境以切合實際複雜情形？",
+    "options": [
+      "針對廠商倒閉的情境，演練如何更換新的廠商",
+      "新興資安威脅及複合式情境(如勒索病毒加斷網)",
+      "想像機關所有電腦同時遺失的情境",
+      "僅測試機房電力跳脫的單一硬體故障"
+    ],
+    "type": "單選",
+    "course": "資安稽核實務概要",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "新興資安威脅及複合式情境(如勒索病毒加斷網)",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T14:40:06.208Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "fc8a0a71a16bb155401e4331161c6b5f5b20ad26856c9181222f9de051be66c2",
+    "question": "稽核訪談中，下列哪一種提問方式最能獲得詳細的資訊？",
+    "options": [
+      "封閉式提問(如：你有沒有做備份測試？)",
+      "開放式提問(如：請告訴我如何進行備份測試？)",
+      "指責式提問(如：你為什麼又忘記做紀錄了？)",
+      "誘導式提問(如：你們都是每天下班前手動備份的，對吧？)"
+    ],
+    "type": "單選",
+    "course": "資安稽核實務概要",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "開放式提問(如：請告訴我如何進行備份測試？)",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T14:40:06.208Z",
+    "review_state": "candidate_ready"
   }
 ]
