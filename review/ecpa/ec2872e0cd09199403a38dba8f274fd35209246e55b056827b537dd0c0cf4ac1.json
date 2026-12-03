@@ -1,0 +1,192 @@
+[
+  {
+    "id": "e8869ddbff9db2987b0af1f9313bc6bbfaab893cdd931ad0836ccef9ce62afb1",
+    "question": "管理員為方便遠端維運，將雲端 VM 的 RDP 3389 允許來源設為 0.0.0.0/0。這最符合哪一類雲端風險？",
+    "options": [
+      "軟體供應鏈攻擊",
+      "雲端設定錯誤",
+      "資料分類錯誤",
+      "憑證生命週期管理"
+    ],
+    "type": "單選",
+    "course": "雲端技術與安全應用",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "雲端設定錯誤",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T09:10:40.973Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "fa3a895e0ae088521fe8d329b086f72bc03a88a9dcd54d080b5d3a2534b674b4",
+    "question": "某服務帳號需每日存取雲端資料庫，目前使用一組永不過期的 API Key。下列哪一項作法最符合服務帳號安全原則？",
+    "options": [
+      "將 API Key 存入 Excel",
+      "改用受管理的服務身分",
+      "將 API Key 分享給更多管理員備用",
+      "固定每年手動修改一次密碼"
+    ],
+    "type": "單選",
+    "course": "雲端技術與安全應用",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "改用受管理的服務身分",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T09:10:40.974Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "5f01f49995ec12809a323a54b4bf8392a08cec969fe1bb806e9cbcbdbc0a459d",
+    "question": "資安事件發生後，管理員準備立刻格式化遭入侵的 VM。依據事件應變原則，下列何種作法較為適當？",
+    "options": [
+      "先刪除所有日誌",
+      "先保存相關日誌、快照與必要證據，再進行清除",
+      "立即重新安裝即可",
+      "只修改使用者密碼即可"
+    ],
+    "type": "單選",
+    "course": "雲端技術與安全應用",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "先保存相關日誌、快照與必要證據，再進行清除",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T09:10:40.975Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "e142a862015748e35d2d78134b9409e5c771ae95031ad965ec9ccb8a1586bad6",
+    "question": "某機關全面採用 SaaS 郵件服務後，資安人員認為所有安全責任都已交給供應商。依責任共擔模型，哪一項最需要由使用單位持續管理？",
+    "options": [
+      "雲端機房消防設備",
+      "SaaS 底層虛擬化平台",
+      "使用者帳號、資料與存取權限",
+      "供應商硬體設備汰換"
+    ],
+    "type": "單選",
+    "course": "雲端技術與安全應用",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "使用者帳號、資料與存取權限",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T09:10:40.976Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "d1f318df010919b0785ee9686ecc0693dda7419ef7af7a842fe2de441ca47704",
+    "question": "某企業希望即使遭勒索軟體入侵，攻擊者也無法同時修改或刪除備份資料。最適合採取哪一項措施？",
+    "options": [
+      "增加備份檔案容量",
+      "採用 Immutable Backup 或 WORM",
+      "每週手動重新命名備份",
+      "將備份與正式資料放在相同目錄"
+    ],
+    "type": "單選",
+    "course": "雲端技術與安全應用",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "採用 Immutable Backup 或 WORM",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T09:10:40.976Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "c9ff99239f1a4aa045e3fd5a3bd3b214e882084ca0b7e809f669d0e7176aebbc",
+    "question": "某使用者已通過公司內部網路登入驗證，但在短時間內突然從海外 IP 存取敏感資料。依零信任原則，最適當的處理方式為何？",
+    "options": [
+      "因已從內網登入，所以持續信任",
+      "只要密碼正確就允許",
+      "重新評估身分、位置及風險，必要時要求額外驗證",
+      "永久封鎖所有海外 IP"
+    ],
+    "type": "單選",
+    "course": "雲端技術與安全應用",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "重新評估身分、位置及風險，必要時要求額外驗證",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T09:10:40.977Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "713dbd17479c92409bdc9fcb916653ec64ac627c576e822cd84d01e4ddf54979",
+    "question": "SIEM 偵測到某帳號在凌晨登入後，先提升權限、建立帳號，再大量下載資料。下列哪一種處理方式最能有效偵測此類異常行為？",
+    "options": [
+      "只檢查是否登入成功",
+      "僅確認來源 IP 是否在國內",
+      "將登入、權限變更、帳號建立與資料存取事件進行關聯分析",
+      "關閉日誌以降低儲存成本"
+    ],
+    "type": "單選",
+    "course": "雲端技術與安全應用",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "將登入、權限變更、帳號建立與資料存取事件進行關聯分析",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T09:10:40.977Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "c54f20f3984e8fcc4317c760b172b328c4045e24aec5b4b4805e7083a264c563",
+    "question": "資安團隊希望持續檢查數百項雲端資源是否符合 CIS Benchmark，並在錯誤設定時提供修復建議。最適合導入哪一類機制？",
+    "options": [
+      "CSPM",
+      "DLP",
+      "VPN",
+      "EDR"
+    ],
+    "type": "單選",
+    "course": "雲端技術與安全應用",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "CSPM",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T09:10:40.978Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "3e3005539309e048d27dd2c114cfbd9d90b274e63305e95f2ef020def5f6b2fc",
+    "question": "某機關將既有系統移轉至 IaaS 雲端虛擬機器，雲端供應商已負責實體機房與虛擬化平台安全。下列哪一項仍最屬於機關本身應負責的工作？",
+    "options": [
+      "實體機房門禁管理",
+      "虛擬化主機硬體維護",
+      "作業系統安全更新與強化",
+      "雲端資料中心供電"
+    ],
+    "type": "單選",
+    "course": "雲端技術與安全應用",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "作業系統安全更新與強化",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T09:10:40.978Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "3fb7177ed456aa406b72d5695237db806049eb83c1fb63861a2eb518f4984fb3",
+    "question": "某機關已完成 MFA、資料加密與 CSPM 建置，因此主管認為「雲端安全專案已經完成，後續不需再檢查」。下列哪一項說法最正確？",
+    "options": [
+      "正確，只要首次建置完成即可",
+      "正確，只需每五年檢查一次",
+      "不正確，雲端安全需要持續性的治理、監控、稽核與改善",
+      "不正確，因為所有安全控制都應交給雲端供應商"
+    ],
+    "type": "單選",
+    "course": "雲端技術與安全應用",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "不正確，雲端安全需要持續性的治理、監控、稽核與改善",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T09:10:40.979Z",
+    "review_state": "candidate_ready"
+  }
+]
