@@ -226,5 +226,24 @@
     "source": "ai_unverified",
     "created_at": "2026-12-03T09:11:30.724Z",
     "review_state": "candidate_ready"
+  },
+  {
+    "id": "14ba29fd93d35fa22f9ab4f6e086d138188820e4c039af9f8aa8bb35715fa223",
+    "question": "某員工帳號遭釣魚竊取，但因其本身擁有全域管理權限，攻擊者登入後立即建立新的管理員帳號。最直接暴露了哪項安全管理缺失？",
+    "options": [
+      "未實施最小權限",
+      "未建立異地備份",
+      "未使用容器",
+      "未設定 RPO"
+    ],
+    "type": "單選",
+    "course": "雲端技術與安全應用",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "未實施最小權限",
+    "source": "ai_unverified",
+    "created_at": "2026-12-03T09:11:56.705Z",
+    "review_state": "candidate_ready"
   }
 ]
