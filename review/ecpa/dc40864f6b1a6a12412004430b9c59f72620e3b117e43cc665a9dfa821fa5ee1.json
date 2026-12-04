@@ -402,7 +402,12 @@
     "candidate_answer": "將所有資通系統統一設定為「普」級以簡化流程",
     "source": "ai_unverified",
     "created_at": "2026-12-03T09:25:40.430Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-11T01:20:39.166Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   },
   {
     "id": "f2e31378f19c5824813c0faa2dadf95f82789434317eb2e8591ac06a19721103",
