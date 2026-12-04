@@ -178,5 +178,145 @@
     "source": "ai_unverified",
     "created_at": "2026-12-04T10:29:07.880Z",
     "review_state": "candidate_ready"
+  },
+  {
+    "id": "43ae4c5def8d31399ab62bcf33fb5e226667c4160c3938b8e91cd8785f96f5c0",
+    "question": "為了大幅提升績效管理效率，企業應全面採用 AI 系統來直接替員工進行考績打分，這完全符合現行法規與治理要求。",
+    "options": [
+      "正確",
+      "錯誤"
+    ],
+    "type": "是非",
+    "course": "打造AI Ready 新組織｜管理虛擬員工Ｘ人機協作創新",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "錯誤",
+    "source": "ai_unverified",
+    "created_at": "2026-12-04T10:29:42.244Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "69b1efe0e32e52e8eb413f6fc700ad25a35ef7b363dfcd37b4bea26c507a18ee",
+    "question": "企業自建地端算力中心（AI Data Center）時，除了購買算力晶片的費用外，電力供應也是影響算力與模型運作的關鍵因素。",
+    "options": [
+      "正確",
+      "錯誤"
+    ],
+    "type": "是非",
+    "course": "打造AI Ready 新組織｜管理虛擬員工Ｘ人機協作創新",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "正確",
+    "source": "ai_unverified",
+    "created_at": "2026-12-04T10:29:42.245Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "4882df8e5269a294ad19a6bacc5b184c5f2391a5b51b9164ff1674487cd25c4d",
+    "question": "對於「AI 任務型」的人才（熟悉度高但使用謹慎），企業適合運用其專業背景，讓其扮演品質與風險控管的角色。",
+    "options": [
+      "正確",
+      "錯誤"
+    ],
+    "type": "是非",
+    "course": "打造AI Ready 新組織｜管理虛擬員工Ｘ人機協作創新",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "正確",
+    "source": "ai_unverified",
+    "created_at": "2026-12-04T10:29:42.246Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "280c25bac84de2147aff20f30b58c4ea0f3cbf41cffbf03b401064869788cd82",
+    "question": "在技能型組織的績效管理中，主管不應只以「結果/KPI」為唯一考量，還應將「技能成長」與「技能模型成熟度」納入績效討論中。",
+    "options": [
+      "正確",
+      "錯誤"
+    ],
+    "type": "是非",
+    "course": "打造AI Ready 新組織｜管理虛擬員工Ｘ人機協作創新",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "正確",
+    "source": "ai_unverified",
+    "created_at": "2026-12-04T10:29:42.246Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "d80f970911dd9613a7659dafccf6db633759f46112db90890a5f4e78a819b36b",
+    "question": "在 AI 時代推動敏捷專案管理時，關於專案時程與目標設定，最適合的做法為何？",
+    "options": [
+      "堅持以三至五年為單位的長期專案規劃，期間不進行任何階段性檢討。",
+      "取消所有專案目標與績效指標，給予團隊無限期探索與嘗試的自由。",
+      "將年度專案拆解為約三個月可衡量的 Sprint，並搭配 OKR 或 KPI 評估效益。",
+      "每日更換一次專案的核心策略與目的，以完全迎合市場的碎片化需求。"
+    ],
+    "type": "單選",
+    "course": "打造AI Ready 新組織｜管理虛擬員工Ｘ人機協作創新",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "將年度專案拆解為約三個月可衡量的 Sprint，並搭配 OKR 或 KPI 評估效益。",
+    "source": "ai_unverified",
+    "created_at": "2026-12-04T10:29:42.247Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "581f3ea99adf164843f1b2231d5344c052ff44a5c4bb1d0bdfb519ed9d7edba0",
+    "question": "在 POS（Proof of Service，服務驗證）階段，檢核重點主要在於大語言模型技術本身能否成功運行，而非服務流程的整體效能與品質。",
+    "options": [
+      "正確",
+      "錯誤"
+    ],
+    "type": "是非",
+    "course": "打造AI Ready 新組織｜管理虛擬員工Ｘ人機協作創新",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "錯誤",
+    "source": "ai_unverified",
+    "created_at": "2026-12-04T10:29:42.247Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "7544f88dd8614c053730c4a3da6a465c483ba927bc27124533ef711446de0e07",
+    "question": "關於企業營運面向的 AI 專案價值驗證，下列何者是評估「專案商用落地與複用性」的最佳優良表現？",
+    "options": [
+      "專案順利上線，且底層架構可持續提供給其他部門重複使用。",
+      "POC 階段持續進行超過六個月以確保技術成熟。",
+      "每個部門皆能針對自身需求各自獨立開發專屬的 AI 模型。",
+      "上線前免去繁瑣的品質檢測以爭取產品最早上市時機。"
+    ],
+    "type": "單選",
+    "course": "打造AI Ready 新組織｜管理虛擬員工Ｘ人機協作創新",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "專案順利上線，且底層架構可持續提供給其他部門重複使用。",
+    "source": "ai_unverified",
+    "created_at": "2026-12-04T10:29:42.248Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "ddca9fefbd51fd5459d8641f149b51c92a24cc222726b797414f85f3e7746851",
+    "question": "當企業進入「跨流程協作」階段時，AI Agent 可以被視為內部的虛擬人力派遣團隊，由部門主管進行資源調度與跨流程支援。",
+    "options": [
+      "正確",
+      "錯誤"
+    ],
+    "type": "是非",
+    "course": "打造AI Ready 新組織｜管理虛擬員工Ｘ人機協作創新",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "正確",
+    "source": "ai_unverified",
+    "created_at": "2026-12-04T10:29:42.248Z",
+    "review_state": "candidate_ready"
   }
 ]
