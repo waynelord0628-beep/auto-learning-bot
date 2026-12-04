@@ -136,12 +136,30 @@
     ],
     "type": "是非",
     "course": "走近故宮國寶：紙質載體－古籍、檔案、輿圖",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "錯誤",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-24T14:18:46.426Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-11T07:20:14.537Z",
+    "verification_status": "source_supported",
+    "service_failures": 0,
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://theme.npm.edu.tw/selection/DigitalArticle.aspx?sNo=00000063",
+          "quote": "龍藏經是清康熙皇帝之祖母孝莊太皇太后於康熙六年（1667）下詔開始抄寫，康熙八年（1669）完成的佛經，共108函。"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-04T07:20:13.520Z"
+    },
+    "resolved_answer": "正確"
   }
 ]

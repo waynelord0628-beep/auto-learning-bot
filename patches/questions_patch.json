@@ -146261,5 +146261,28 @@
       "model": null,
       "checked_at": "2026-12-04T07:19:49.039Z"
     }
+  },
+  {
+    "question": "龍藏經製作的發起人是孝莊太皇太后。",
+    "type": "是非",
+    "options": [
+      "正確",
+      "錯誤"
+    ],
+    "course": "走近故宮國寶：紙質載體－古籍、檔案、輿圖",
+    "answer": "正確",
+    "source": "official_source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://theme.npm.edu.tw/selection/DigitalArticle.aspx?sNo=00000063",
+          "quote": "龍藏經是清康熙皇帝之祖母孝莊太皇太后於康熙六年（1667）下詔開始抄寫，康熙八年（1669）完成的佛經，共108函。"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-04T07:20:13.520Z"
+    }
   }
 ]
