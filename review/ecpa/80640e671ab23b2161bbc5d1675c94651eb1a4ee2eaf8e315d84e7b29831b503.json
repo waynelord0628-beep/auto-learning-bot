@@ -1,0 +1,172 @@
+[
+  {
+    "id": "8438199c9cccf1c14af57dab1e789f0a7553c6c7de5263ce6d3a523b20e79d72",
+    "question": "在建置公開或跨單位檢視的資安監控儀表板時，為了阻絕資料外洩風險，可將網站實際網址與名稱進行去識別化（例如以代碼顯示）。",
+    "options": [
+      "正確",
+      "錯誤"
+    ],
+    "type": "是非",
+    "course": "紙上談兵不如動手做：資訊服務處 AI 實戰分享",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "正確",
+    "source": "ai_unverified",
+    "created_at": "2026-12-04T11:39:29.971Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "17a6c54e56bb3f0961c8ef47f62c8910708f3c78372d957fa5bffd5f8457ffc3",
+    "question": "建置專屬的「行政 AI 助手」時，可以直接將未經整理、包含機敏或過期的所有檔案上傳給 AI，不需事前進行資料篩選與清理。",
+    "options": [
+      "正確",
+      "錯誤"
+    ],
+    "type": "是非",
+    "course": "紙上談兵不如動手做：資訊服務處 AI 實戰分享",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "錯誤",
+    "source": "ai_unverified",
+    "created_at": "2026-12-04T11:39:29.973Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "078fd474a93a6c3906ce43f2d93a9419274a9dbfdea83d76aaff8d2f64476ce7",
+    "question": "為了確保單位內的機敏數據與日誌不外洩，可以採用完全於本地環境（Local AI）運行的語言模型進行資料分析運算。",
+    "options": [
+      "正確",
+      "錯誤"
+    ],
+    "type": "是非",
+    "course": "紙上談兵不如動手做：資訊服務處 AI 實戰分享",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "正確",
+    "source": "ai_unverified",
+    "created_at": "2026-12-04T11:39:29.974Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "f2fac3fb1bf16d88b0cb164e4233d61a128696db19b02588c4aaa4e5f35133fc",
+    "question": "在進行巨量日誌（Log）分析前，可透過預處理機制進行『篩選、去重複、彙整、分塊』，以降低 AI 模型運算負擔並縮減 95% 以上的人工核閱時間",
+    "options": [
+      "正確",
+      "錯誤"
+    ],
+    "type": "是非",
+    "course": "紙上談兵不如動手做：資訊服務處 AI 實戰分享",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "正確",
+    "source": "ai_unverified",
+    "created_at": "2026-12-04T11:39:29.975Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "c357a49754dc2b0a7bced2882df86d9c65030b412f8f5ce1a45ff90f310abba5",
+    "question": "在使用 AI 輔助寫程式或處理業務時，因為 AI 技術成熟，產出的程式碼與分析結果可以完全信任，不需要任何人為審查與驗證。",
+    "options": [
+      "正確",
+      "錯誤"
+    ],
+    "type": "是非",
+    "course": "紙上談兵不如動手做：資訊服務處 AI 實戰分享",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "錯誤",
+    "source": "ai_unverified",
+    "created_at": "2026-12-04T11:39:29.976Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "690efd32a7670154ef91429c52a5c8ce0401c900feba01d7ed5e561ed97406c5",
+    "question": "為了讓資安防禦資源發揮最大效益，可將外部漏洞情資與內部核心設備清單進行比對，僅針對單位實際擁有的曝險設備進行重點提醒。",
+    "options": [
+      "正確",
+      "錯誤"
+    ],
+    "type": "是非",
+    "course": "紙上談兵不如動手做：資訊服務處 AI 實戰分享",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "正確",
+    "source": "ai_unverified",
+    "created_at": "2026-12-04T11:39:29.980Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "ccd44d21395fcab868428bd7a9ed7b66f46c77fe4f936a70b82b17b7eb41eafa",
+    "question": "採用「規格驅動開發（如 OpenSpec）」時，可以在動工前先用規格將開發範圍框好，有助於降低 AI 與開發人員之間的認知落差並控制開發範圍。",
+    "options": [
+      "正確",
+      "錯誤"
+    ],
+    "type": "是非",
+    "course": "紙上談兵不如動手做：資訊服務處 AI 實戰分享",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "正確",
+    "source": "ai_unverified",
+    "created_at": "2026-12-04T11:39:29.981Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "36f172011d73401f21f9c082c91f3c9e4f2ca9942629912dea0d7fefe523327d",
+    "question": "建置 AI 驅動的視覺化報表平台時，重點不在於綁定單一 AI 工具，而是建立資料管理、AI 分析與報表呈現能自動化分工合作的流程。",
+    "options": [
+      "正確",
+      "錯誤"
+    ],
+    "type": "是非",
+    "course": "紙上談兵不如動手做：資訊服務處 AI 實戰分享",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "正確",
+    "source": "ai_unverified",
+    "created_at": "2026-12-04T11:39:29.982Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "bff9ba1682edcc39ffb854b99a44cdfb31251a8824022e50e7dd002721527bd8",
+    "question": "導入 AI 輔助監控後，系統告警僅能停留在傳統的「報錯提示」，無法進一步提供問題摘要、可能原因與修復建議。",
+    "options": [
+      "正確",
+      "錯誤"
+    ],
+    "type": "是非",
+    "course": "紙上談兵不如動手做：資訊服務處 AI 實戰分享",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "錯誤",
+    "source": "ai_unverified",
+    "created_at": "2026-12-04T11:39:29.982Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "9166a08064631f1fe3cc12ec0251ab62a9e69338f345a7b4d6f48ec41e6fa69a",
+    "question": "在處理系統告警與分析任務時，可以依據不同需求（例如：輕量快速分流 vs. 深度邏輯推理）配置不同特色的 AI 模型協同分工。",
+    "options": [
+      "正確",
+      "錯誤"
+    ],
+    "type": "是非",
+    "course": "紙上談兵不如動手做：資訊服務處 AI 實戰分享",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "正確",
+    "source": "ai_unverified",
+    "created_at": "2026-12-04T11:39:29.983Z",
+    "review_state": "candidate_ready"
+  }
+]
