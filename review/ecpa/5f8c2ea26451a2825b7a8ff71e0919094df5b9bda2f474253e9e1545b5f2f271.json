@@ -318,5 +318,119 @@
     "source": "ai_unverified",
     "created_at": "2026-12-04T10:29:42.248Z",
     "review_state": "candidate_ready"
+  },
+  {
+    "id": "d3f100e0a8d814d49b8f60107925631abc7d5f6f2a80425741fc47eac29d08a8",
+    "question": "關於企業在推動「代理經濟（Agent Economy）」時的考量，下列何者最符合本課程的主張？",
+    "options": [
+      "應優先追求技術的極限突破，財務與風險可在規模化後再進行調整。",
+      "應以全面自動化為唯一指標，盡可能減少人類員工在過程中的參與程度。",
+      "必須在考量成本、財務與風險的前提下，確保 AI Agent 仍具備實質商業價值。",
+      "應將代理經濟定位為短期行銷手段，以提升品牌在資本市場上的話題性。"
+    ],
+    "type": "單選",
+    "course": "打造AI Ready 新組織｜管理虛擬員工Ｘ人機協作創新",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "必須在考量成本、財務與風險的前提下，確保 AI Agent 仍具備實質商業價值。",
+    "source": "ai_unverified",
+    "created_at": "2026-12-04T10:30:20.011Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "a49a116bb819994c7159bcc3309593548a46a5ae25a327c17262e7e29e4050f9",
+    "question": "企業在設計 AI 上線前的測試驗證計畫時，如何同時兼顧「測試成本/時間」與「風險控制」？",
+    "options": [
+      "將測試樣本數減半，僅針對正常情境（Happy Path）進行快速驗證。",
+      "建立風險導向的測試計畫，並善用 AI 工具來擴大測試案例與驗證效率。",
+      "直接將 AI 部署至正式環境上線，藉由真實用戶的反饋進行即時修正。",
+      "將所有測試作業完全委外給第三方機構，企業無須投入內部資源。"
+    ],
+    "type": "單選",
+    "course": "打造AI Ready 新組織｜管理虛擬員工Ｘ人機協作創新",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "建立風險導向的測試計畫，並善用 AI 工具來擴大測試案例與驗證效率。",
+    "source": "ai_unverified",
+    "created_at": "2026-12-04T10:30:20.013Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "04d89c9ba5c76bc3196424a69724219570f9191e5954221d56e1814428f5984d",
+    "question": "依本課程，關於「雙元組織模式」（Ambidextrous Model），以下敘述何者正確？",
+    "options": [
+      "將公司拆分為兩家完全獨立的企業，各自承擔財務虧損與盈餘責任。",
+      "集中作業部門負責高重複性與標準化流程，敏捷團隊則專注於創新與快速迭代。",
+      "規定員工上半天處理傳統業務，下半天完全投入 AI 創新專案的研發。",
+      "要求傳統科層組織與敏捷專案團隊套用完全相同的 KPI 績效考核標準。"
+    ],
+    "type": "單選",
+    "course": "打造AI Ready 新組織｜管理虛擬員工Ｘ人機協作創新",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "集中作業部門負責高重複性與標準化流程，敏捷團隊則專注於創新與快速迭代。",
+    "source": "ai_unverified",
+    "created_at": "2026-12-04T10:30:20.014Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "4d82c2e0ede9599693307a08194c43f2720a42266ad0d6294a013b1ac5841135",
+    "question": "在評估人機協作的績效指標中，「價值移轉指標」的核心評量標準為何？",
+    "options": [
+      "員工將庶務性工作釋放後，投入高價值工作與創造最終價值的比重。",
+      "員工每天使用 AI 工具的總時數與操作頻率。",
+      "AI 替代人類員工完成單一任務的絕對數量。",
+      "部門內 AI Agent 數量與傳統人力數量的精準比例。"
+    ],
+    "type": "單選",
+    "course": "打造AI Ready 新組織｜管理虛擬員工Ｘ人機協作創新",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "員工將庶務性工作釋放後，投入高價值工作與創造最終價值的比重。",
+    "source": "ai_unverified",
+    "created_at": "2026-12-04T10:30:20.015Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "0bf963364fdfd0a3ae7fae8f26c8dbdfc188341ec4f8654ab7ae7ab97c547e7f",
+    "question": "關於虛擬員工在訓練與維運過程中的「隱私與資料安全」挑戰，下列哪一項是企業應採取的合理應對策略？",
+    "options": [
+      "為確保模型訓練效果，可直接使用所有歷史客戶互動資料，免去取得個人同意的繁瑣程序。",
+      "將訓練任務完全委外給第三方供應商，即可自動免除企業自身的個資合規責任。",
+      "全面盤點預訓練至前台推論的完整資料流，並特別注意資料跨境離境的合規風險。",
+      "只要將資料上傳至公有雲算力平台，系統便會自動符合國內個資法規範。"
+    ],
+    "type": "單選",
+    "course": "打造AI Ready 新組織｜管理虛擬員工Ｘ人機協作創新",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "全面盤點預訓練至前台推論的完整資料流，並特別注意資料跨境離境的合規風險。",
+    "source": "ai_unverified",
+    "created_at": "2026-12-04T10:30:20.016Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "7b1181bb8f03f8247d8aeb5d5387453d5bbcbf057b7224297196bd80ccd664f0",
+    "question": "依本課程，關於企業推動 AI 商業化的三階段檢核機制，以下敘述何者正確？",
+    "options": [
+      "POS（驗證服務水準）→ POC（驗證技術可行性）→ POB（驗證商業價值）。",
+      "POC（驗證技術可行性）→ POS（驗證服務效能與品質）→ POB（驗證商業價值與整體成本）。",
+      "POB（驗證商業價值）→ POC（驗證技術可行性）→ POS（驗證服務效能與品質）。",
+      "POC（驗證財務成本）→ POB（驗證技術可行性）→ POS（驗證整體營收貢獻）。"
+    ],
+    "type": "單選",
+    "course": "打造AI Ready 新組織｜管理虛擬員工Ｘ人機協作創新",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "POC（驗證技術可行性）→ POS（驗證服務效能與品質）→ POB（驗證商業價值與整體成本）。",
+    "source": "ai_unverified",
+    "created_at": "2026-12-04T10:30:20.017Z",
+    "review_state": "candidate_ready"
   }
 ]
