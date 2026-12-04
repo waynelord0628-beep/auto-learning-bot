@@ -354,7 +354,12 @@
     "candidate_answer": "結束會議與稽核結果報告",
     "source": "ai_unverified",
     "created_at": "2026-12-03T09:25:40.429Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-11T01:20:02.055Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   },
   {
     "id": "3d0626d606f79890ef428675f6936eb5f0cc6ea33a0af442477979a65f786214",
