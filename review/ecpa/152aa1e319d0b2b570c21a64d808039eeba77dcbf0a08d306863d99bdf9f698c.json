@@ -174,5 +174,124 @@
     "source": "ai_unverified",
     "created_at": "2026-12-04T14:31:23.323Z",
     "review_state": "candidate_ready"
+  },
+  {
+    "id": "93d7f27767f5e48a5c6ee4895c61f595231f35f339635421e973f9babfc5501a",
+    "question": "使用 YouTube 影片下載工具「Yout」時，可自行設定影片片段的起始與結束時間，僅下載指定片段，無須輸出整部影片。",
+    "options": [
+      "正確",
+      "錯誤"
+    ],
+    "type": "是非",
+    "course": "AI語音軟體辨識處理與應用",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "正確",
+    "source": "ai_unverified",
+    "created_at": "2026-12-04T14:32:01.493Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "425628db69178c822170219ab9f811dce6f64ac1b1b781545a61eb81fd3a4b4c",
+    "question": "在「Vrew」的逐字稿編輯中，若要將同一段文字拆分成兩個片段，可以在剪輯軌中將游標移至指定位置，按下 Enter 鍵進行分段。",
+    "options": [
+      "正確",
+      "錯誤"
+    ],
+    "type": "是非",
+    "course": "AI語音軟體辨識處理與應用",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "正確",
+    "source": "ai_unverified",
+    "created_at": "2026-12-04T14:32:01.494Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "d37cf364b322362f0f2d46f44f7fdeaa10ee28c550f24c3d928637771d9e08b3",
+    "question": "若會議記錄時間在2小時以內，且檔案大小不超過 1GB，可使用「會議記錄小幫手-ChatEverywhere」協助整理成會議記錄可使用的檔案。",
+    "options": [
+      "正確",
+      "錯誤"
+    ],
+    "type": "是非",
+    "course": "AI語音軟體辨識處理與應用",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "正確",
+    "source": "ai_unverified",
+    "created_at": "2026-12-04T14:32:01.495Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "a1d62a90c8b6c82838062b055713c5b1fa81eb6a5dda95b6eda46c77d05aed06",
+    "question": "「問問 Gemini」功能可將 Gemini 開啟於瀏覽器側邊欄，點選開始對話後，即可搭配目前瀏覽的網頁內容進行提問，並協助整理及分析網頁資訊。",
+    "options": [
+      "正確",
+      "錯誤"
+    ],
+    "type": "是非",
+    "course": "AI語音軟體辨識處理與應用",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "正確",
+    "source": "ai_unverified",
+    "created_at": "2026-12-04T14:32:01.496Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "e7fe9871469dcb798db6467055846d1958621356a0cad8220247cd17806269f8",
+    "question": "下載較大的影片檔案時，建議使用「yt-dlp（Python）」進行下載，下載過程相對穩定。",
+    "options": [
+      "正確",
+      "錯誤"
+    ],
+    "type": "是非",
+    "course": "AI語音軟體辨識處理與應用",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "正確",
+    "source": "ai_unverified",
+    "created_at": "2026-12-04T14:32:01.496Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "3a1e9eaded66711b74e85caa35a7b78ca79bfd78369b0595727cf3291907c0d6",
+    "question": "在 Windows 語音輸入功能的設定中，可開啟「自動標點符號」功能，讓系統在語音輸入時自動判斷並加入適當的標點符號。",
+    "options": [
+      "正確",
+      "錯誤"
+    ],
+    "type": "是非",
+    "course": "AI語音軟體辨識處理與應用",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "正確",
+    "source": "ai_unverified",
+    "created_at": "2026-12-04T14:32:01.497Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "eefcb3bf4446883a30304eed2907489296fb6a079977b4838ffe3774ef2c028a",
+    "question": "Gemini Notebook 的「語音摘要」功能會以第三人稱的角度檢視使用者提供的資料，分析使用者提供的資料並整理及呈現資料重點。",
+    "options": [
+      "正確",
+      "錯誤"
+    ],
+    "type": "是非",
+    "course": "AI語音軟體辨識處理與應用",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "正確",
+    "source": "ai_unverified",
+    "created_at": "2026-12-04T14:32:01.497Z",
+    "review_state": "candidate_ready"
   }
 ]
