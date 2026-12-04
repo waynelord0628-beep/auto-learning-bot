@@ -1,0 +1,192 @@
+[
+  {
+    "id": "b48c1e7accb9fbf73268e279a8e1061ae86912c31938f2ad5956ce5e2ef2d440",
+    "question": "使用 MCP 的優點包括哪些？",
+    "options": [
+      "降低大語言模型的幻覺",
+      "無需授權即可讀取所有資料",
+      "敏感檔案可在本地端執行檢索而無需上傳雲端",
+      "可直接呼叫原本的 API 降低開發轉換時間"
+    ],
+    "type": "多選",
+    "course": "Antigravity 基礎教學(3)-MCP篇",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": null,
+    "source": "ai_unverified",
+    "created_at": "2026-12-04T11:04:55.882Z",
+    "review_state": "awaiting_multiselect_support"
+  },
+  {
+    "id": "14108c744e9fc74b26be61b8b435831dc5b6ef419bbbb30615529c2f5d503924",
+    "question": "關於 MCP 與 Skill 的區別，下列描述何者正確？",
+    "options": [
+      "MCP 像操作手冊，Skill 像 USB 介面",
+      "MCP 決定能否連到外部資料，Skill 決定執行流程與步驟",
+      "MCP 負責分析輸出，Skill 負責讀取原始檔案",
+      "兩者功能完全相同，可互換使用"
+    ],
+    "type": "單選",
+    "course": "Antigravity 基礎教學(3)-MCP篇",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": null,
+    "source": "ai_unverified",
+    "created_at": "2026-12-04T11:04:55.886Z",
+    "review_state": "awaiting_candidate"
+  },
+  {
+    "id": "2b1c677e9f32ee82c1287c3bb8795337021056b4ee543d1958000a26c7305210",
+    "question": "在安裝 MCP 伺服器進行安全性審查時，審查 pyproject.toml 檔案的主要目的是什麼？",
+    "options": [
+      "確認 Token 是否僅從本地 config.json 或環境變數讀取",
+      "確認所有工具是否只做 API 查詢，沒有檔案寫入操作",
+      "確認依賴套件僅有 mcp、httpx、websockets，無可疑套件",
+      "確認連接的 IP 位址沒有向其他地方發送資料"
+    ],
+    "type": "單選",
+    "course": "Antigravity 基礎教學(3)-MCP篇",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": null,
+    "source": "ai_unverified",
+    "created_at": "2026-12-04T11:04:55.886Z",
+    "review_state": "awaiting_candidate"
+  },
+  {
+    "id": "eb63d0f244d675ee9240100f52106416bcadf80bbc8337d27e206b46127fcfc6",
+    "question": "關於 MCP Server 可以做的事，提供 LLM 完成任務所需資訊（如讀寫文件、資料庫）屬於哪一項？",
+    "options": [
+      "Tools",
+      "Resources",
+      "Prompts",
+      "Skills"
+    ],
+    "type": "單選",
+    "course": "Antigravity 基礎教學(3)-MCP篇",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": null,
+    "source": "ai_unverified",
+    "created_at": "2026-12-04T11:04:55.887Z",
+    "review_state": "awaiting_candidate"
+  },
+  {
+    "id": "00c9caa59bb80cc47f3984fe8aa59f9c40a841237c23de1d4ca0958d389af052",
+    "question": "在 MCP 核心架構中，負責接收指令、處理需求並回傳結果給 LLM 的組件是？",
+    "options": [
+      "Host",
+      "MCP Client",
+      "MCP Server",
+      "MCP Skill"
+    ],
+    "type": "單選",
+    "course": "Antigravity 基礎教學(3)-MCP篇",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": null,
+    "source": "ai_unverified",
+    "created_at": "2026-12-04T11:04:55.887Z",
+    "review_state": "awaiting_candidate"
+  },
+  {
+    "id": "ffa0fca1af34892bfdbfa6d3e44edfdef028301b81f3186c6a943aa1110789d1",
+    "question": "下列哪些是 MCP Server 可以提供的功能？",
+    "options": [
+      "Tools（利用外部程式提供必要資訊）",
+      "Resources（提供 LLM 完成任務所需的讀寫數據與資訊）",
+      "Prompts（給予使用者提示）",
+      "Hardware Control（直接對硬體進行控制）"
+    ],
+    "type": "多選",
+    "course": "Antigravity 基礎教學(3)-MCP篇",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": null,
+    "source": "ai_unverified",
+    "created_at": "2026-12-04T11:04:55.888Z",
+    "review_state": "awaiting_multiselect_support"
+  },
+  {
+    "id": "bde526cd3ca8a443afbdd1b7639353d758e2e3eada360b9ecc27b167dccb1952",
+    "question": "在 Antigravity IDE 中註冊 MCP 服務後，必須執行下列哪個動作才能載入設定？",
+    "options": [
+      "重新啟動電腦",
+      "點選 Refresh",
+      "重新安裝 Python",
+      "刪除設定檔"
+    ],
+    "type": "單選",
+    "course": "Antigravity 基礎教學(3)-MCP篇",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": null,
+    "source": "ai_unverified",
+    "created_at": "2026-12-04T11:04:55.889Z",
+    "review_state": "awaiting_candidate"
+  },
+  {
+    "id": "346cc12d25ee47822d6118d0712d8e4b3613be2466ea03603d36a8520928edc8",
+    "question": "MCP 與 API 的主要區別是什麼？",
+    "options": [
+      "API 是給 LLM 使用，MCP 是給開發者使用",
+      "API 透過 MCP 呼叫，MCP 透過 API 執行",
+      "API 給開發者使用，MCP 則是給 LLM 使用",
+      "兩者在功能上完全相同，沒有區別"
+    ],
+    "type": "單選",
+    "course": "Antigravity 基礎教學(3)-MCP篇",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": null,
+    "source": "ai_unverified",
+    "created_at": "2026-12-04T11:04:55.889Z",
+    "review_state": "awaiting_candidate"
+  },
+  {
+    "id": "d279dc32920471f3a03b622e277db90ab74eba805568798aab5ff851c0b25bd8",
+    "question": "MCP 被譽為 AI 界的什麼？",
+    "options": [
+      "萬用 USB-C 接口",
+      "通用傳輸協議",
+      "標準操作手冊",
+      "雲端連接橋樑"
+    ],
+    "type": "單選",
+    "course": "Antigravity 基礎教學(3)-MCP篇",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": null,
+    "source": "ai_unverified",
+    "created_at": "2026-12-04T11:04:55.890Z",
+    "review_state": "awaiting_candidate"
+  },
+  {
+    "id": "6c9663da99dd7e08aada1bb8500752533402df3b09a51dd551b4991f01834caa",
+    "question": "下列何者不屬於 MCP 核心架構的三要素？",
+    "options": [
+      "Host（宿主）",
+      "MCP Client（客戶端）",
+      "MCP Server（伺服器）",
+      "MCP Router（路由器）"
+    ],
+    "type": "單選",
+    "course": "Antigravity 基礎教學(3)-MCP篇",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": null,
+    "source": "ai_unverified",
+    "created_at": "2026-12-04T11:04:55.890Z",
+    "review_state": "awaiting_candidate"
+  }
+]
