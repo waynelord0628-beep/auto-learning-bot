@@ -182,5 +182,111 @@
     "source": "ai_unverified",
     "created_at": "2026-12-04T08:15:20.760Z",
     "review_state": "candidate_ready"
+  },
+  {
+    "id": "3f94b36ed04e0a0174830a4e76794f41e1a4385f3b51d3f1f2f03f8bffaec86b",
+    "question": "提升 AI 應用能力時，應先回顧過去一週的工作內容，找出瓶頸，再選擇合適的 AI 工具或方法改善。",
+    "options": [
+      "正確",
+      "錯誤"
+    ],
+    "type": "是非",
+    "course": "職場生存外掛：解鎖AI核心3大能力，重塑高效工作流",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "正確",
+    "source": "ai_unverified",
+    "created_at": "2026-12-04T08:16:08.566Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "54b17837a18fdff457b00a359135b39be91b2d9b9ef1e2ffe416265c8f5d41ad",
+    "question": "進行「自我診斷」時，學員應該回想過去一週的哪項指標來決定優先改進的方向？",
+    "options": [
+      "哪一些事情占掉你最多的時間。",
+      "同事對你的工作評價。",
+      "電腦的使用頻率。",
+      "回覆電子郵件的數量。"
+    ],
+    "type": "單選",
+    "course": "職場生存外掛：解鎖AI核心3大能力，重塑高效工作流",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "哪一些事情占掉你最多的時間。",
+    "source": "ai_unverified",
+    "created_at": "2026-12-04T08:16:08.570Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "1810167afa4337ee67d701033e10a9044ec260a96f537d4b84751b69eafad645",
+    "question": "在面對 AI 可能產生的「幻覺」時，本課程建議採取哪種做法？",
+    "options": [
+      "盲目相信 AI 的結果，因為它比人類聰明。",
+      "減少使用次數，改回傳統的手工搜索。",
+      "進行交叉驗證，利用不同 AI 模型（如 Gemini、Claude）互相比對。",
+      "只要 AI 給出連結，就代表資訊百分之百正確。"
+    ],
+    "type": "單選",
+    "course": "職場生存外掛：解鎖AI核心3大能力，重塑高效工作流",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "進行交叉驗證，利用不同 AI 模型（如 Gemini、Claude）互相比對。",
+    "source": "ai_unverified",
+    "created_at": "2026-12-04T08:16:08.584Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "5cb85ab2fe79b6e08461d3a8c70c2cdf68dbbcb33fb8bcfc7687576913cc063f",
+    "question": "使用 AI 提煉知識的主要目的，是完全取代人類的判斷與決策。",
+    "options": [
+      "正確",
+      "錯誤"
+    ],
+    "type": "是非",
+    "course": "職場生存外掛：解鎖AI核心3大能力，重塑高效工作流",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "錯誤",
+    "source": "ai_unverified",
+    "created_at": "2026-12-04T08:16:08.587Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "cacfe69a72577996e1d2d55f2bcb969672eb8d32beb91e40cc5160f2ca766238",
+    "question": "當 AI 無法精準理解工作需求時，可以透過優化提示詞、運用 RODES 技巧或交叉提問，提高回答的精確度。",
+    "options": [
+      "正確",
+      "錯誤"
+    ],
+    "type": "是非",
+    "course": "職場生存外掛：解鎖AI核心3大能力，重塑高效工作流",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "正確",
+    "source": "ai_unverified",
+    "created_at": "2026-12-04T08:16:08.596Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "30a49b6f879c36a04e5931854023d07d5ac62f3d9b0cbe9600a87c9203dfd4f3",
+    "question": "生成式 AI 已能支援多種創作媒介，包括圖片、音樂、語音及影片，因此創作者可以透過不同工具進行跨媒介創作。",
+    "options": [
+      "正確",
+      "錯誤"
+    ],
+    "type": "是非",
+    "course": "職場生存外掛：解鎖AI核心3大能力，重塑高效工作流",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "正確",
+    "source": "ai_unverified",
+    "created_at": "2026-12-04T08:16:08.602Z",
+    "review_state": "candidate_ready"
   }
 ]
