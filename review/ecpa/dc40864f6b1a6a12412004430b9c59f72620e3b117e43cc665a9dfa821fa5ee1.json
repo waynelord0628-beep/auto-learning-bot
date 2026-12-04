@@ -522,7 +522,12 @@
     "candidate_answer": "一個有系統、獨立及文件化獲取客觀證據，並客觀地評估以鑑別符合程度的過程",
     "source": "ai_unverified",
     "created_at": "2026-12-03T14:40:06.205Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-11T03:20:21.545Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   },
   {
     "id": "65f5d9934be82282c461c3c8c48de8cd906bdfbec003922828b31570e69da958",
