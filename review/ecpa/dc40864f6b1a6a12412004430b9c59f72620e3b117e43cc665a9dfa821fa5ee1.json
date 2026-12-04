@@ -546,7 +546,12 @@
     "candidate_answer": "僅盤點資訊單位維運的設備，未涵蓋全機關(含業務單位)",
     "source": "ai_unverified",
     "created_at": "2026-12-03T14:40:06.206Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-11T03:20:36.989Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   },
   {
     "id": "0dd62662f61aa2bcd2a41e36bf265136d6fc3e652d3e23563e468eaaee2ecbc0",
