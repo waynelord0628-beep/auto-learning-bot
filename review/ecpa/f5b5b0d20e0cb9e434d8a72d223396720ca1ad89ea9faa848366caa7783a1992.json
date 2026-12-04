@@ -1,0 +1,192 @@
+[
+  {
+    "id": "1763b1a6bab7926829cba7c221abe1dd4cb6405f2d8fd8d067ff19f769f11dee",
+    "question": "Physical security often employs 'concentric circle layered access control.' Among these, which areas are restricted to a very small number of researchers who have undergone thorough background checks and obtained project authorization?",
+    "options": [
+      "Cold Zone (General Area).",
+      "Warm Zone (Control Zone).",
+      "Visitor Zone (Reception Area).",
+      "Hot Zone (High-sensitive Zone or Core)."
+    ],
+    "type": "單選",
+    "course": "2026 Laboratory Biosecurity",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": null,
+    "source": "ai_unverified",
+    "created_at": "2026-12-04T12:53:24.144Z",
+    "review_state": "awaiting_candidate"
+  },
+  {
+    "id": "1a38ae1d11910ed28eddd36d0cacdcca9e9329988d22ff6edf8cafc016da2bc3",
+    "question": "Which stage is the most vulnerable and poses the highest risk of theft, hijacking, or loss of high-risk materials?\"",
+    "options": [
+      "When stored in a locked ultra-low temperature freezer.",
+      "When conducting vivo cultures inside a safety cabinet.",
+      "When performing autoclave decontamination procedures.",
+      "During the transfer and transportation process of high-risk materials leaving the containment laboratory."
+    ],
+    "type": "單選",
+    "course": "2026 Laboratory Biosecurity",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "During the transfer and transportation process of high-risk materials leaving the containment laboratory.",
+    "source": "ai_unverified",
+    "created_at": "2026-12-04T12:53:24.147Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "80572fc7834e883c01a07f011c540d53fdcba358ba6a051c00b8fff57217facd",
+    "question": "What kind of management culture should organizations promote regarding \"near misses\"—abnormal incidents that did not cause actual losses (e.g., a lost ID badge being recovered, or a brief electronic access control failure)?",
+    "options": [
+      "Severe punishment for whistleblowers to make an example of them.",
+      "Since no actual leakage occurred, it can be ignored and left unrecorded.",
+      "Establish a \"No-Fault Reporting Culture,\" viewing it as a golden opportunity to patch system vulnerabilities.",
+      "Conceal the incident to maintain the laboratory's perfect public reputation."
+    ],
+    "type": "單選",
+    "course": "2026 Laboratory Biosecurity",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "Establish a \"No-Fault Reporting Culture,\" viewing it as a golden opportunity to patch system vulnerabilities.",
+    "source": "ai_unverified",
+    "created_at": "2026-12-04T12:53:24.148Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "9f6cf1ff45193369a892eedc78ec7bdf5dedc9bd18316469179eb91b26b25a04",
+    "question": "What are the differences of protective priorities between biosafety and biosecurity?",
+    "options": [
+      "Biosafety aims to prevent \"intentional\" leaks, while biosecurity prevents \"accidental\" exposure.",
+      "Biosafety aims to prevent \"accidental\" exposure, while biosecurity aims to prevent the \"deliberate\" unauthorized acquisition, misuse, or release of pathogens and information.",
+      "Both focus only on the mutation probability and transmissibility of the pathogen itself.",
+      "Biosecurity applies only to agricultural environments, while biosafety applies only to medical environments."
+    ],
+    "type": "單選",
+    "course": "2026 Laboratory Biosecurity",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "Biosafety aims to prevent \"accidental\" exposure, while biosecurity aims to prevent the \"deliberate\" unauthorized acquisition, misuse, or release of pathogens and information.",
+    "source": "ai_unverified",
+    "created_at": "2026-12-04T12:53:24.148Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "e5be44cfa21336cb33e3d212f6d176122befd8055dbbcafca58198c157f0268e",
+    "question": "When conducting the Evaluating Risks (Step 2) of the 5 Steps of Biosecurity Risk Assessment, because it is extremely difficult to predict the 'likelihood' of a malicious human attack, the assessment should focus highly on which of the following?",
+    "options": [
+      "Depreciation rate and purchasing cost of equipment.",
+      "Duration of the exmperiment.",
+      "The severity of the consequence of the incident.",
+      "Daily power consumption of the laboratory."
+    ],
+    "type": "單選",
+    "course": "2026 Laboratory Biosecurity",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "The severity of the consequence of the incident.",
+    "source": "ai_unverified",
+    "created_at": "2026-12-04T12:53:24.149Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "6a9a09839876caccddf4dbbd1bd9c9814eb7b15da5e7101cda3d97ae3b410bd0",
+    "question": "The risk remaining after implementing various protective measures is called \"Residual Risk.\" According to the biosecurity decision principle, if the residual risk remains in an \"unacceptable\" condition after assessment, what actions should the laboratory take?",
+    "options": [
+      "Increase the number of experimenters to continue testing.",
+      "The experiment must be stopped.",
+      "Concealing risks and reporting safety to the competent authorities.",
+      "Move the experiment to a general public area."
+    ],
+    "type": "單選",
+    "course": "2026 Laboratory Biosecurity",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "The experiment must be stopped.",
+    "source": "ai_unverified",
+    "created_at": "2026-12-04T12:53:24.149Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "9300edace74bfe301b74a1d3ae25a93201786193b62fc70afe63f5ce5c5d2f22",
+    "question": "When developing control strategies to mitigate risk at the source, if a sensitive project is split into separate independent teams, the \"Need-to-Know\" principle is implemented to prevent a single team controlling all high-risk details. What is this strategy called?",
+    "options": [
+      "Downsizing.",
+      "Alternative models.",
+      "Digital simulation.",
+      "Breaking down the project."
+    ],
+    "type": "單選",
+    "course": "2026 Laboratory Biosecurity",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "Breaking down the project.",
+    "source": "ai_unverified",
+    "created_at": "2026-12-04T12:53:24.150Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "5689731e4c2d452d4608e82474ed29c896d1fa41da51308c6a4d89c8812659f1",
+    "question": "For inventory and equipment control, to prevent single-point failures or insider theft, two authorized personnel must be present simultaneously to confirm the extraction or transfer of high-value and high-risk materials. This protection mechanism is called:",
+    "options": [
+      "Accountability",
+      "Two-person Rule",
+      "Full-time visitor escort policy",
+      "Information classification system"
+    ],
+    "type": "單選",
+    "course": "2026 Laboratory Biosecurity",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "Two-person Rule",
+    "source": "ai_unverified",
+    "created_at": "2026-12-04T12:53:24.150Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "fb834418c41fb8f806e9565295bdecb6414d3a016bd91314437e37e78352f5ed",
+    "question": "In addition to pathogens and toxins, what other important aspects does the 'core protection goal' of laboratory biosecurity include?",
+    "options": [
+      "Only includes the personal safety of researchers.",
+      "Only includes the building structure of the laboratory.",
+      "Includes sensitive intelligence and data (such as gene sequences, SOPs), as well as key instruments and equipment (such as DNA synthesizers).",
+      "Only includes personal protective equipment such as protective clothing and masks."
+    ],
+    "type": "單選",
+    "course": "2026 Laboratory Biosecurity",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "Includes sensitive intelligence and data (such as gene sequences, SOPs), as well as key instruments and equipment (such as DNA synthesizers).",
+    "source": "ai_unverified",
+    "created_at": "2026-12-04T12:53:24.151Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "e15c78f673e52a3242d7b3bd7238107632e3335c2ab3c695a3a92c54f641fb68",
+    "question": "Regarding the defense line of information security and waste destruction, what is the correct way to dispose of computers, hard drives, or instrument control panels containing sensitive research data in laboratories?",
+    "options": [
+      "Simply drag the files into the Recycle Bin and \"Delete\" them.",
+      "Format the hard disk drive and donate it to an external educational institution.",
+      "Physical destruction or military-grade data erasure must be performed to prevent the restoration of confidential data.",
+      "Discard directly as general plastic waste."
+    ],
+    "type": "單選",
+    "course": "2026 Laboratory Biosecurity",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "Physical destruction or military-grade data erasure must be performed to prevent the restoration of confidential data.",
+    "source": "ai_unverified",
+    "created_at": "2026-12-04T12:53:24.151Z",
+    "review_state": "candidate_ready"
+  }
+]
