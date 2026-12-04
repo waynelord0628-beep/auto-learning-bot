@@ -282,7 +282,12 @@
     "candidate_answer": "採購前的需求階段",
     "source": "ai_unverified",
     "created_at": "2026-12-03T09:25:40.427Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-11T00:20:09.989Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   },
   {
     "id": "03f834ffbac3c5c2a237b98f9a98c357979dff687f83564377e07806bbc1ee5a",
