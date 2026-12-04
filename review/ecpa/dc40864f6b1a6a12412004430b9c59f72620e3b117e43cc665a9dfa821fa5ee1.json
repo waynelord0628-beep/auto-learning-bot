@@ -450,7 +450,12 @@
     "candidate_answer": "每年 1 次",
     "source": "ai_unverified",
     "created_at": "2026-12-03T09:25:40.431Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-11T02:20:26.525Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   },
   {
     "id": "641ddf17e851ab86c47c4ede518b9535a9284e33a0e89ea413647ed54e1fd9a6",
