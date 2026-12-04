@@ -1,0 +1,178 @@
+[
+  {
+    "id": "cccaa72de3a01e209db0eb19de9f931fc7a55e5a5f505ec3c657b7224a2c9c26",
+    "question": "Gemini Notebook 的「影片摘要」功能會讀取使用者提供的資料，將整理後的資訊製作成簡報式影片，並透過影像與旁白解說的方式，呈現資料重點。",
+    "options": [
+      "正確",
+      "錯誤"
+    ],
+    "type": "是非",
+    "course": "AI語音軟體辨識處理與應用",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "正確",
+    "source": "ai_unverified",
+    "created_at": "2026-12-04T14:31:23.315Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "1e802878e20abcb40b5c063291085358ee80fe0406e08653e245d2e56e52a06b",
+    "question": "使用「Cobalt.tools」下載影片時，若要保留影片中的音訊，應選擇哪一項下載功能？",
+    "options": [
+      "auto",
+      "audio",
+      "mute",
+      "paste"
+    ],
+    "type": "單選",
+    "course": "AI語音軟體辨識處理與應用",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "audio",
+    "source": "ai_unverified",
+    "created_at": "2026-12-04T14:31:23.316Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "4b975ff4c76ab4b1ccbf577e94f4c9ca3d00a9e3db8226b7da3262e8290605b5",
+    "question": "使用 Windows 作業系統時，可按下鍵盤上的「Windows 鍵＋H」，快速開啟內建的語音輸入功能。",
+    "options": [
+      "正確",
+      "錯誤"
+    ],
+    "type": "是非",
+    "course": "AI語音軟體辨識處理與應用",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "正確",
+    "source": "ai_unverified",
+    "created_at": "2026-12-04T14:31:23.317Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "35492297d747dccbe965097570fc3400c3159d630bdd2a7e22e6b9afc8266520",
+    "question": "使用 AI 語音轉錄工具「 Typeless」 輸入語音內容時，系統並不會自動辨識並刪除口語中的贅字。",
+    "options": [
+      "正確",
+      "錯誤"
+    ],
+    "type": "是非",
+    "course": "AI語音軟體辨識處理與應用",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "錯誤",
+    "source": "ai_unverified",
+    "created_at": "2026-12-04T14:31:23.318Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "7f42d6afe744706d0aa727f63531ae84a9e588b5f7e21ab3914b0efd0fb6a402",
+    "question": "在 Gemini Notebook 中，完成「影片摘要」後，若要將影片分享給他人觀看，不需要將筆記本存取權限設定為公開，即可分享影片內容。",
+    "options": [
+      "正確",
+      "錯誤"
+    ],
+    "type": "是非",
+    "course": "AI語音軟體辨識處理與應用",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "錯誤",
+    "source": "ai_unverified",
+    "created_at": "2026-12-04T14:31:23.319Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "5cdbc55beaa55c250d20b2eed2635b91f426782a5befd59090fb68f0b87e0703",
+    "question": "Gemini Notebook 的「自訂語音摘要」提供四種生成模式，除了「深入探索」之外，還包含以下哪些模式？",
+    "options": [
+      "摘要、評論、辯論",
+      "教學、分析、問答",
+      "故事、訪談、聊天",
+      "探索、整理、比較"
+    ],
+    "type": "單選",
+    "course": "AI語音軟體辨識處理與應用",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "摘要、評論、辯論",
+    "source": "ai_unverified",
+    "created_at": "2026-12-04T14:31:23.320Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "2df216017524e805234f02ad447c41d7ffba37ae74050cfadc472c4ab342f69a",
+    "question": "使用社群影片下載網站colalt.tools時，以下哪些是此網站可以抓取的平台？",
+    "options": [
+      "Instagram",
+      "Facebook",
+      "Twitter",
+      "以上皆是"
+    ],
+    "type": "單選",
+    "course": "AI語音軟體辨識處理與應用",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "以上皆是",
+    "source": "ai_unverified",
+    "created_at": "2026-12-04T14:31:23.321Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "ba46063c29614a7bf84c56f5db36afac38d0cc3956fed9c2cb5c7da5265f92c0",
+    "question": "使用「Gemini Notebook」時，必須先自行提供資料來源，才能進行內容輸入、輸出與討論；來源可透過網路搜尋，或自行上傳檔案、連結等方式取得。",
+    "options": [
+      "正確",
+      "錯誤"
+    ],
+    "type": "是非",
+    "course": "AI語音軟體辨識處理與應用",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "正確",
+    "source": "ai_unverified",
+    "created_at": "2026-12-04T14:31:23.321Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "e3b4e00f6ff19b992a137cd9e6ae6cebd976db07b0ebc23383bd34d2964d8b5c",
+    "question": "若youtube影片需要翻譯，可使用擴充功能「沉浸式翻譯」",
+    "options": [
+      "正確",
+      "錯誤"
+    ],
+    "type": "是非",
+    "course": "AI語音軟體辨識處理與應用",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "正確",
+    "source": "ai_unverified",
+    "created_at": "2026-12-04T14:31:23.322Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "ef17dd92a3f6a8c9c56c00b5de693767aaf2174279b6c7be57ac1440d335b64f",
+    "question": "下載 YouTube 影片時，只要影片為公開且可供一般使用者觀看，非私人影片，即可複製影片網址，並貼入 YouTube 影片下載工具進行下載。",
+    "options": [
+      "正確",
+      "錯誤"
+    ],
+    "type": "是非",
+    "course": "AI語音軟體辨識處理與應用",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "正確",
+    "source": "ai_unverified",
+    "created_at": "2026-12-04T14:31:23.323Z",
+    "review_state": "candidate_ready"
+  }
+]
