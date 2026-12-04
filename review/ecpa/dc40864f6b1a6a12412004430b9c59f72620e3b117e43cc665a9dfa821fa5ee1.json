@@ -498,7 +498,12 @@
     "candidate_answer": "稽核或其他適當方式(如專案會議報告)",
     "source": "ai_unverified",
     "created_at": "2026-12-03T09:26:14.861Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-11T03:20:02.212Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   },
   {
     "id": "bf75174123e0199099a534b8c977b03c2afc7ffa7525108361b2745a36799875",
