@@ -288,5 +288,41 @@
     "source": "ai_unverified",
     "created_at": "2026-12-04T08:16:08.602Z",
     "review_state": "candidate_ready"
+  },
+  {
+    "id": "da1e75a961139908f5493d644ae2957d06e7af9de436000a6f8df6697b3a5f71",
+    "question": "在撰寫結構化提示詞（Prompt）時，若想要描述畫面中光影呈現（如：黃昏）或具體的環境氛圍，屬於五大要素中的哪一項？",
+    "options": [
+      "主體",
+      "風格",
+      "參數",
+      "細節"
+    ],
+    "type": "單選",
+    "course": "職場生存外掛：解鎖AI核心3大能力，重塑高效工作流",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "細節",
+    "source": "ai_unverified",
+    "created_at": "2026-12-04T08:16:37.202Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "87f8f3087d24ad8c15e0b96790ee108f1ea0fcd20b861bb884fd13974496810c",
+    "question": "撰寫影像生成提示詞時，應考慮主體、風格、構圖、細節與參數五項要素，以提高生成結果符合需求的機會。",
+    "options": [
+      "正確",
+      "錯誤"
+    ],
+    "type": "是非",
+    "course": "職場生存外掛：解鎖AI核心3大能力，重塑高效工作流",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "正確",
+    "source": "ai_unverified",
+    "created_at": "2026-12-04T08:16:37.207Z",
+    "review_state": "candidate_ready"
   }
 ]
