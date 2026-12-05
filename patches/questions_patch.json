@@ -146284,5 +146284,28 @@
       "model": "gpt-6-luna",
       "checked_at": "2026-12-04T07:20:13.520Z"
     }
+  },
+  {
+    "question": "依照《終身學習法》及相關規範，終身學習機構大致可分為社會教育機構、文化機構與其他多元學習場所三類。",
+    "type": "是非",
+    "options": [
+      "正確",
+      "錯誤"
+    ],
+    "course": "終身學習系列課程02 – 終身學習機構與資源介紹",
+    "answer": "正確",
+    "source": "official_source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=h0080048",
+          "quote": "三、學校、政府機關、社區大學與前二款以外提供人民多元學習之非營利機構及團體。"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-05T14:20:46.127Z"
+    }
   }
 ]
