@@ -273,7 +273,12 @@
     "candidate_answer": "民間影音平台",
     "source": "ai_unverified",
     "created_at": "2026-12-04T17:34:05.666Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-13T02:20:35.841Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   },
   {
     "id": "e925ffcd30e1f20e6a29719f69b517109f3d2f2c943874c015870a9368ef34d7",
