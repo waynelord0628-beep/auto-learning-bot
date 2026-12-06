@@ -513,7 +513,12 @@
     "candidate_answer": "解決生活問題，提升日常自主感",
     "source": "ai_unverified",
     "created_at": "2026-12-04T17:34:05.671Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-13T05:21:12.623Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   },
   {
     "id": "2b02872a1d700e8f481192f7ad6fd22f9f781dae372e17784278deb1c60cbb75",
