@@ -537,7 +537,12 @@
     "candidate_answer": "整合型路徑",
     "source": "ai_unverified",
     "created_at": "2026-12-04T17:34:05.671Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-13T06:20:16.350Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   },
   {
     "id": "3af79d9545c511a60f430d89b70b6492d2ef52cb9a0069396931cbb80d433c83",
