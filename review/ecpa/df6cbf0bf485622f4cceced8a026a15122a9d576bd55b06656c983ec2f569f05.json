@@ -369,7 +369,12 @@
     "candidate_answer": "接收方式與轉換方式",
     "source": "ai_unverified",
     "created_at": "2026-12-04T17:34:05.668Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-13T03:20:41.633Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   },
   {
     "id": "1083fd8a0406369621b5d922067c2edf6b5d1030f1247e60b8d4f23e4f84c12c",
