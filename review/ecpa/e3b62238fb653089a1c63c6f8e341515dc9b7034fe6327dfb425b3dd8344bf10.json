@@ -212,17 +212,31 @@
     ],
     "type": "單選",
     "course": "生成式 AI 基礎入門",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "生成器與判別器互相競爭學習",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-10-08T04:04:56.480Z",
-    "review_state": "candidate_ready",
-    "verify_attempts": 1,
+    "review_state": "source_reviewed",
+    "verify_attempts": 2,
     "verify_policy": "course_first_v2",
-    "verify_after": "2026-10-27T08:41:58.297Z",
-    "verification_status": "insufficient_sources"
+    "verify_after": "2026-12-13T13:20:30.373Z",
+    "verification_status": "source_supported",
+    "service_failures": 0,
+    "source_review": {
+      "answer": "生成器與判別器互相競爭學習",
+      "sources": [
+        {
+          "url": "https://ipfs.moda.gov.tw/press/multimedia/blog/12810.html",
+          "quote": "反覆經歷生成、鑑別、彼此競爭學習的過程，直到鑑別器無法分辨生成資料集的真偽"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-06T13:20:14.311Z"
+    },
+    "resolved_answer": "生成器與判別器互相競爭學習"
   },
   {
     "id": "4e19a41499135c90bf2b05819bace6c7cac0c0228ee6122c4dcaec8ac1e59b2d",

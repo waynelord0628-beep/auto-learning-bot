@@ -146336,5 +146336,30 @@
       "model": "gpt-6-luna",
       "checked_at": "2026-12-06T08:21:09.883Z"
     }
+  },
+  {
+    "question": "生成對抗網路（GAN）的運作核心為何？",
+    "type": "單選",
+    "options": [
+      "單一網路生成內容",
+      "生成器與判別器互相競爭學習",
+      "使用預設模組快速合成影像",
+      "透過資料清洗自動修正內容"
+    ],
+    "course": "生成式 AI 基礎入門",
+    "answer": "生成器與判別器互相競爭學習",
+    "source": "official_source_reviewed",
+    "source_review": {
+      "answer": "生成器與判別器互相競爭學習",
+      "sources": [
+        {
+          "url": "https://ipfs.moda.gov.tw/press/multimedia/blog/12810.html",
+          "quote": "反覆經歷生成、鑑別、彼此競爭學習的過程，直到鑑別器無法分辨生成資料集的真偽"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-06T13:20:14.311Z"
+    }
   }
 ]
