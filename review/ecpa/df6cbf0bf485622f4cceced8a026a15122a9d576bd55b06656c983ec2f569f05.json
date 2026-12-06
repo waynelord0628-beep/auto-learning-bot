@@ -489,7 +489,12 @@
     "candidate_answer": "可用於民間線上課程與私人補習班",
     "source": "ai_unverified",
     "created_at": "2026-12-04T17:34:05.670Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-13T05:20:53.042Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   },
   {
     "id": "5242597e2130613866d70ed4adc0d592f59472c3913671759b43379fe0606d77",
