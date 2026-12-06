@@ -297,17 +297,31 @@
     ],
     "type": "單選",
     "course": "生成式 AI 基礎入門",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "所有生成內容應由人工複核",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-10-08T04:05:33.965Z",
-    "review_state": "candidate_ready",
-    "verify_attempts": 1,
+    "review_state": "source_reviewed",
+    "verify_attempts": 2,
     "verify_policy": "course_first_v2",
-    "verify_after": "2026-10-27T08:41:58.304Z",
-    "verification_status": "insufficient_sources"
+    "verify_after": "2026-12-13T13:21:11.967Z",
+    "verification_status": "source_supported",
+    "service_failures": 0,
+    "source_review": {
+      "answer": "所有生成內容應由人工複核",
+      "sources": [
+        {
+          "url": "https://www.nstc.gov.tw/folksonomy/detail/f9242c02-6c3b-4289-8e38-b8daa7ab8a75",
+          "quote": "須客觀且專業的判斷生成資訊"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-06T13:21:07.301Z"
+    },
+    "resolved_answer": "所有生成內容應由人工複核"
   },
   {
     "id": "d6e75c19872ec083314b843f0e1fa7da85fbff47cbf1e3e306f7c573dca56933",

@@ -146361,5 +146361,30 @@
       "model": "gpt-6-luna",
       "checked_at": "2026-12-06T13:20:14.311Z"
     }
+  },
+  {
+    "question": "政府導入生成式 AI 時，何者為必要原則？",
+    "type": "單選",
+    "options": [
+      "完全仰賴 AI 判斷結果",
+      "讓 AI 處理所有公文發送",
+      "所有生成內容應由人工複核",
+      "不需說明 AI 使用方式"
+    ],
+    "course": "生成式 AI 基礎入門",
+    "answer": "所有生成內容應由人工複核",
+    "source": "official_source_reviewed",
+    "source_review": {
+      "answer": "所有生成內容應由人工複核",
+      "sources": [
+        {
+          "url": "https://www.nstc.gov.tw/folksonomy/detail/f9242c02-6c3b-4289-8e38-b8daa7ab8a75",
+          "quote": "須客觀且專業的判斷生成資訊"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-06T13:21:07.301Z"
+    }
   }
 ]
