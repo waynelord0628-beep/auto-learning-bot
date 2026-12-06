@@ -249,7 +249,12 @@
     "candidate_answer": "協助釐清需求、篩選資源，形成學習行動",
     "source": "ai_unverified",
     "created_at": "2026-12-04T17:34:05.666Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-13T02:20:12.279Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   },
   {
     "id": "498aeb86e84e80fef86656103165abe756931a965d86caa65a006f098820e58b",
