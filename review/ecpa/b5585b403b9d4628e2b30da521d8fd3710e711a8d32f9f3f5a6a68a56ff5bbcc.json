@@ -248,5 +248,43 @@
     "source": "ai_unverified",
     "created_at": "2026-12-07T04:52:45.879Z",
     "review_state": "candidate_ready"
+  },
+  {
+    "id": "2a243c3f7a1db1dec23fb0ff6f55e43d877a8606b31fa3d3f82245087e64a132",
+    "question": "環境場址評估程序可分為兩階段：E1527第一階段及E1903第二階段。下列說明何者正確？",
+    "options": [
+      "E1903第二階段場址現勘：須注意許多細節－包含了場址土地使用情形、水文地質以及地形狀態",
+      "E1527第一階段數據評估：評估對於採樣規劃是否適當、自然條件的假設及描述是否合理等",
+      "E1527第一階段人員訪談：對象包含了不動產所有權人、場址管理者及使用者",
+      "E1903第二階段紀錄審閱：包含了蒐集場址及周遭土地之行政紀錄、環境背景資料及回顧歷史資料"
+    ],
+    "type": "單選",
+    "course": "土壤與地下水污染整治",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": null,
+    "source": "ai_unverified",
+    "created_at": "2026-12-07T04:53:16.786Z",
+    "review_state": "awaiting_candidate"
+  },
+  {
+    "id": "20506d0c72aeb20ccd8ce580d97f9adc2ec913e57cf447c74f3db29e97ee8b7e",
+    "question": "有關油公司經常發生污染事件的設備與位置，下列說明哪些是正確的？",
+    "options": [
+      "長途管線：輸油管線、起泵站、中繼泵、清管站等泵站",
+      "以加油站為主之地下儲油槽系統：常被發現在卸油口及其管線，加油泵島則較無漏油風險",
+      "儲油槽系統：連接儲槽的進出口管線與閥件、槽底底板、破損之油槽槽壁等位置",
+      "半局限空間的陰井，經常被發現有油漬或微量油氣"
+    ],
+    "type": "多選",
+    "course": "土壤與地下水污染整治",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": null,
+    "source": "ai_unverified",
+    "created_at": "2026-12-07T04:53:16.789Z",
+    "review_state": "awaiting_multiselect_support"
   }
 ]
