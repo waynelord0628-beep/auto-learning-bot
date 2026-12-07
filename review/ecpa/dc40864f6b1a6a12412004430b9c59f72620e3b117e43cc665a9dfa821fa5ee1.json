@@ -662,5 +662,24 @@
     "source": "ai_unverified",
     "created_at": "2026-12-07T04:36:47.983Z",
     "review_state": "candidate_ready"
+  },
+  {
+    "id": "17cebbdded0d7aa26a80e0162da2e6e0cbd0b029f3106253845a77a6570c6409",
+    "question": "在資料復原目標中，復原點目標(Recovery Point Objective，RPO)主要關注的是什麼？",
+    "options": [
+      "資安事件通報所需的最快時間",
+      "機房空調故障後可維持運行的時間",
+      "可容忍的資料損失時間要求",
+      "系統從中斷到重新恢復服務所需的時間"
+    ],
+    "type": "單選",
+    "course": "資安稽核實務概要",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "可容忍的資料損失時間要求",
+    "source": "ai_unverified",
+    "created_at": "2026-12-07T04:37:26.436Z",
+    "review_state": "candidate_ready"
   }
 ]
