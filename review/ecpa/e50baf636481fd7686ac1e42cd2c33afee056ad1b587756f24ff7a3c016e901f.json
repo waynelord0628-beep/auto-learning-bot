@@ -307,17 +307,31 @@
     ],
     "type": "單選",
     "course": "消除一切形式種族歧視國際公約(ICERD)法院裁判分析",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "無權離去任何國家",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-09-28T17:48:33.053Z",
-    "review_state": "candidate_ready",
-    "verify_attempts": 1,
+    "review_state": "source_reviewed",
+    "verify_attempts": 2,
     "verify_policy": "course_first_v2",
-    "verify_after": "2026-10-27T08:41:55.506Z",
-    "verification_status": "insufficient_sources"
+    "verify_after": "2026-12-14T04:20:55.226Z",
+    "verification_status": "source_supported",
+    "service_failures": 0,
+    "source_review": {
+      "answer": "無權離去任何國家",
+      "sources": [
+        {
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=Y0000059",
+          "quote": "有權離去任何國家，連其本國在內，並有權歸返其本國；"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-07T04:20:52.774Z"
+    },
+    "resolved_answer": "無權離去任何國家"
   },
   {
     "id": "a9f21aec2326340f203d2b7d6c5e50fbdb799c04df2b9d8dc8cfd4418317fdd3",

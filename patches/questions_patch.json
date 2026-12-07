@@ -146641,5 +146641,30 @@
       "model": "gpt-6-luna",
       "checked_at": "2026-12-07T02:20:32.541Z"
     }
+  },
+  {
+    "question": "依據ICERD第5條規定，關於締約國保證人人得享受權利，下列何者錯誤？",
+    "type": "單選",
+    "options": [
+      "在法庭上及其他一切司法裁判機關中平等待遇之權",
+      "人身安全及國家保護之權",
+      "依據普遍平等投票權參與選舉之權",
+      "無權離去任何國家"
+    ],
+    "course": "消除一切形式種族歧視國際公約(ICERD)法院裁判分析",
+    "answer": "無權離去任何國家",
+    "source": "official_source_reviewed",
+    "source_review": {
+      "answer": "無權離去任何國家",
+      "sources": [
+        {
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=Y0000059",
+          "quote": "有權離去任何國家，連其本國在內，並有權歸返其本國；"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-07T04:20:52.774Z"
+    }
   }
 ]
