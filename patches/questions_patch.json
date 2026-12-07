@@ -146691,5 +146691,394 @@
       "model": "gpt-6-luna",
       "checked_at": "2026-12-07T05:20:49.501Z"
     }
+  },
+  {
+    "question": "2019年臺灣首座離岸風場海洋風電宣布第二階段25支風機安裝完成。",
+    "type": "是非",
+    "options": [
+      "正確",
+      "錯誤"
+    ],
+    "course": "臺灣海洋科技產業現況與未來",
+    "answer": "錯誤",
+    "source": "course_answer_page",
+    "source_review": {
+      "answer": "錯誤",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/04/ee_351.html",
+          "title": "「臺灣海洋科技產業現況與未來」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-07T08:19:53.178Z"
+    }
+  },
+  {
+    "question": "全球前二十風況中，臺灣離岸風電的風能潛力估計可達幾處？",
+    "type": "單選",
+    "options": [
+      "2",
+      "12",
+      "16",
+      "9"
+    ],
+    "course": "臺灣海洋科技產業現況與未來",
+    "answer": "16",
+    "source": "course_answer_page",
+    "source_review": {
+      "answer": "16",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/04/ee_351.html",
+          "title": "「臺灣海洋科技產業現況與未來」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-07T08:19:53.856Z"
+    }
+  },
+  {
+    "question": "臺灣首座具商業規模的離岸風場，海洋風電設在何處？",
+    "type": "單選",
+    "options": [
+      "彰化",
+      "苗栗",
+      "基隆",
+      "臺南"
+    ],
+    "course": "臺灣海洋科技產業現況與未來",
+    "answer": "苗栗",
+    "source": "course_answer_page",
+    "source_review": {
+      "answer": "苗栗",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/04/ee_351.html",
+          "title": "「臺灣海洋科技產業現況與未來」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-07T08:19:54.519Z"
+    }
+  },
+  {
+    "question": "臺灣2025年預估離岸風電的總量可達10.5GW。",
+    "type": "是非",
+    "options": [
+      "正確",
+      "錯誤"
+    ],
+    "course": "臺灣海洋科技產業現況與未來",
+    "answer": "錯誤",
+    "source": "course_answer_page",
+    "source_review": {
+      "answer": "錯誤",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/04/ee_351.html",
+          "title": "「臺灣海洋科技產業現況與未來」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-07T08:19:54.526Z"
+    }
+  },
+  {
+    "question": "依海洋牧場規劃，澎湖海上箱網養殖示範區養殖的是哪一種魚種？",
+    "type": "單選",
+    "options": [
+      "天和珍鱺",
+      "條石鯛",
+      "鱗鰭叫姑魚",
+      "斑石鯛"
+    ],
+    "course": "臺灣海洋科技產業現況與未來",
+    "answer": "天和珍鱺",
+    "source": "course_answer_page",
+    "source_review": {
+      "answer": "天和珍鱺",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/04/ee_351.html",
+          "title": "「臺灣海洋科技產業現況與未來」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-07T08:19:55.185Z"
+    }
+  },
+  {
+    "question": "未來十年臺灣期望可以發展浮動式風電機場，往深海移動，減輕環境的影響。",
+    "type": "是非",
+    "options": [
+      "正確",
+      "錯誤"
+    ],
+    "course": "臺灣海洋科技產業現況與未來",
+    "answer": "正確",
+    "source": "course_answer_page",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/04/ee_351.html",
+          "title": "「臺灣海洋科技產業現況與未來」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-07T08:19:55.733Z"
+    }
+  },
+  {
+    "question": "推動海洋牧場，建置哪一類型的養殖系統可以提高離岸風機海域之經濟產出並提高漁民收入？",
+    "type": "單選",
+    "options": [
+      "PTAM",
+      "IMTA",
+      "AMIP",
+      "TIPA"
+    ],
+    "course": "臺灣海洋科技產業現況與未來",
+    "answer": "IMTA",
+    "source": "course_answer_page",
+    "source_review": {
+      "answer": "IMTA",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/04/ee_351.html",
+          "title": "「臺灣海洋科技產業現況與未來」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-07T08:19:57.302Z"
+    }
+  },
+  {
+    "question": "2020年台電將完成離岸風力發電第一期計畫的風場設立，請問場址是設在哪裡？",
+    "type": "單選",
+    "options": [
+      "苗栗",
+      "屏東",
+      "高雄",
+      "彰化"
+    ],
+    "course": "臺灣海洋科技產業現況與未來",
+    "answer": "彰化",
+    "source": "course_answer_page",
+    "source_review": {
+      "answer": "彰化",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/04/ee_351.html",
+          "title": "「臺灣海洋科技產業現況與未來」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-07T08:19:58.131Z"
+    }
+  },
+  {
+    "question": "2020年離岸風電世代技術的發電量已達15MW。",
+    "type": "是非",
+    "options": [
+      "正確",
+      "錯誤"
+    ],
+    "course": "臺灣海洋科技產業現況與未來",
+    "answer": "錯誤",
+    "source": "course_answer_page",
+    "source_review": {
+      "answer": "錯誤",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/04/ee_351.html",
+          "title": "「臺灣海洋科技產業現況與未來」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-07T08:19:58.853Z"
+    }
+  },
+  {
+    "question": "離岸風力發電之基座設置藻網可提供海藻附著生長，形成的海藻森林會產生「聚魚」效果，提供漁民收入。",
+    "type": "是非",
+    "options": [
+      "正確",
+      "錯誤"
+    ],
+    "course": "臺灣海洋科技產業現況與未來",
+    "answer": "正確",
+    "source": "course_answer_page",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/04/ee_351.html",
+          "title": "「臺灣海洋科技產業現況與未來」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-07T08:19:59.497Z"
+    }
+  },
+  {
+    "question": "臺灣海洋產業結構年平均GDP的比例，其中佔比第一是哪一項目？",
+    "type": "單選",
+    "options": [
+      "漁業",
+      "海洋旅遊",
+      "海洋運輸",
+      "海洋建築"
+    ],
+    "course": "臺灣海洋科技產業現況與未來",
+    "answer": "海洋運輸",
+    "source": "course_answer_page",
+    "source_review": {
+      "answer": "海洋運輸",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/04/ee_351.html",
+          "title": "「臺灣海洋科技產業現況與未來」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-07T08:19:59.505Z"
+    }
+  },
+  {
+    "question": "日本近畿大學擁有哪一種非常成功的養殖技術，值得臺灣學習？",
+    "type": "單選",
+    "options": [
+      "海洋魚介類繁養殖技術",
+      "牡蠣繁養殖技術",
+      "鮪類海上箱網繁養殖技術",
+      "斑石鯛海上箱網繁養殖技術"
+    ],
+    "course": "臺灣海洋科技產業現況與未來",
+    "answer": "鮪類海上箱網繁養殖技術",
+    "source": "course_answer_page",
+    "source_review": {
+      "answer": "鮪類海上箱網繁養殖技術",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/04/ee_351.html",
+          "title": "「臺灣海洋科技產業現況與未來」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-07T08:20:00.248Z"
+    }
+  },
+  {
+    "question": "臺灣能源供給是以進口能源為主，比例高達95%已上。",
+    "type": "是非",
+    "options": [
+      "正確",
+      "錯誤"
+    ],
+    "course": "臺灣海洋科技產業現況與未來",
+    "answer": "正確",
+    "source": "course_answer_page",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/04/ee_351.html",
+          "title": "「臺灣海洋科技產業現況與未來」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-07T08:20:00.813Z"
+    }
+  },
+  {
+    "question": "發展風電，臺灣需要哪些關鍵人才？",
+    "type": "單選",
+    "options": [
+      "環境調查人才",
+      "焊接人才",
+      "公共關係談判人才",
+      "海事工程人才",
+      "以上皆是"
+    ],
+    "course": "臺灣海洋科技產業現況與未來",
+    "answer": "以上皆是",
+    "source": "course_answer_page",
+    "source_review": {
+      "answer": "以上皆是",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/04/ee_351.html",
+          "title": "「臺灣海洋科技產業現況與未來」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-07T08:20:01.410Z"
+    }
+  },
+  {
+    "question": "美國海洋產業結構年平均GDP的比例，其中佔比第一是哪一項目？",
+    "type": "單選",
+    "options": [
+      "運輸",
+      "旅遊娛樂",
+      "礦產",
+      "船舶建造與維修"
+    ],
+    "course": "臺灣海洋科技產業現況與未來",
+    "answer": "旅遊娛樂",
+    "source": "course_answer_page",
+    "source_review": {
+      "answer": "旅遊娛樂",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/04/ee_351.html",
+          "title": "「臺灣海洋科技產業現況與未來」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-07T08:20:02.450Z"
+    }
+  },
+  {
+    "question": "2018年臺灣發電結構以哪一種能源為最大宗？",
+    "type": "單選",
+    "options": [
+      "核能",
+      "太陽能",
+      "燃氣",
+      "燃煤"
+    ],
+    "course": "臺灣海洋科技產業現況與未來",
+    "answer": "燃煤",
+    "source": "course_answer_page",
+    "source_review": {
+      "answer": "燃煤",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/04/ee_351.html",
+          "title": "「臺灣海洋科技產業現況與未來」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-07T08:20:03.381Z"
+    }
   }
 ]

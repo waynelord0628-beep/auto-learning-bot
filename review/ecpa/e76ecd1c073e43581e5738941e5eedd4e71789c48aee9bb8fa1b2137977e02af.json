@@ -27,13 +27,31 @@
     ],
     "type": "是非",
     "course": "臺灣海洋科技產業現況與未來",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-28T15:43:15.014Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-14T08:20:05.700Z",
+    "verification_status": "source_supported",
+    "service_failures": 0,
+    "source_review": {
+      "answer": "錯誤",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/04/ee_351.html",
+          "title": "「臺灣海洋科技產業現況與未來」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-07T08:19:53.178Z"
+    },
+    "resolved_answer": "錯誤"
   },
   {
     "id": "f8c51c03d7eb4feda7aff5b8858210c297fe68cfdc8865bae2c503dbbc7bf13c",
@@ -46,13 +64,27 @@
     ],
     "type": "單選",
     "course": "臺灣海洋科技產業現況與未來",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
     "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-28T15:43:15.015Z",
-    "review_state": "awaiting_candidate"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "16",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/04/ee_351.html",
+          "title": "「臺灣海洋科技產業現況與未來」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-07T08:19:53.856Z"
+    },
+    "resolved_answer": "16",
+    "verification_status": "source_supported"
   },
   {
     "id": "0a1e4d1e23da2455c78fb7b28b5b0dbcfca9354255adff292a426a4d3daa6e39",
@@ -65,13 +97,27 @@
     ],
     "type": "單選",
     "course": "臺灣海洋科技產業現況與未來",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
     "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-28T15:43:15.016Z",
-    "review_state": "awaiting_candidate"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "苗栗",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/04/ee_351.html",
+          "title": "「臺灣海洋科技產業現況與未來」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-07T08:19:54.519Z"
+    },
+    "resolved_answer": "苗栗",
+    "verification_status": "source_supported"
   },
   {
     "id": "124f4fdd0285e7596479e51a692376ce21d5edaf9c9362f87c179db8e533f9dc",
@@ -82,13 +128,27 @@
     ],
     "type": "是非",
     "course": "臺灣海洋科技產業現況與未來",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-28T15:43:15.018Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "錯誤",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/04/ee_351.html",
+          "title": "「臺灣海洋科技產業現況與未來」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-07T08:19:54.526Z"
+    },
+    "resolved_answer": "錯誤",
+    "verification_status": "source_supported"
   },
   {
     "id": "3a54793ab01d9d17ea60a458555ce1f68b1589e09e612d863758299ed610129e",
@@ -120,13 +180,27 @@
     ],
     "type": "單選",
     "course": "臺灣海洋科技產業現況與未來",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
     "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-28T15:43:15.019Z",
-    "review_state": "awaiting_candidate"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "天和珍鱺",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/04/ee_351.html",
+          "title": "「臺灣海洋科技產業現況與未來」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-07T08:19:55.185Z"
+    },
+    "resolved_answer": "天和珍鱺",
+    "verification_status": "source_supported"
   },
   {
     "id": "eb7d603cfdaf8f8c46e93cfc43e43a33d5f5f5200cfadae3509d5a0efcec20af",
@@ -137,13 +211,27 @@
     ],
     "type": "是非",
     "course": "臺灣海洋科技產業現況與未來",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-28T15:43:15.020Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/04/ee_351.html",
+          "title": "「臺灣海洋科技產業現況與未來」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-07T08:19:55.733Z"
+    },
+    "resolved_answer": "正確",
+    "verification_status": "source_supported"
   },
   {
     "id": "5c2d059c865d6505682689b8f8890cfae61aa4a149c7740cc9e9f5a7e511de01",
@@ -156,13 +244,27 @@
     ],
     "type": "單選",
     "course": "臺灣海洋科技產業現況與未來",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
     "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-28T15:43:15.021Z",
-    "review_state": "awaiting_candidate"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "IMTA",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/04/ee_351.html",
+          "title": "「臺灣海洋科技產業現況與未來」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-07T08:19:57.302Z"
+    },
+    "resolved_answer": "IMTA",
+    "verification_status": "source_supported"
   },
   {
     "id": "6da0baa16d80c18680e341f1356946d5fc92e7f0fbe55c98f55544cc73253d34",
@@ -175,13 +277,27 @@
     ],
     "type": "單選",
     "course": "臺灣海洋科技產業現況與未來",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
     "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-28T15:43:15.022Z",
-    "review_state": "awaiting_candidate"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "彰化",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/04/ee_351.html",
+          "title": "「臺灣海洋科技產業現況與未來」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-07T08:19:58.131Z"
+    },
+    "resolved_answer": "彰化",
+    "verification_status": "source_supported"
   },
   {
     "id": "bd23214502d31e46e261974edb2bfa2f370ba81904911472216c3adcb8047c1b",
@@ -211,13 +327,27 @@
     ],
     "type": "是非",
     "course": "臺灣海洋科技產業現況與未來",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "錯誤",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-28T15:44:00.678Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "錯誤",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/04/ee_351.html",
+          "title": "「臺灣海洋科技產業現況與未來」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-07T08:19:58.853Z"
+    },
+    "resolved_answer": "錯誤",
+    "verification_status": "source_supported"
   },
   {
     "id": "c72d5a1192459091b09e0abab815aeb901be4964ed08c3c99d0fa85d11092eb7",
@@ -228,13 +358,27 @@
     ],
     "type": "是非",
     "course": "臺灣海洋科技產業現況與未來",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-28T15:44:00.680Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/04/ee_351.html",
+          "title": "「臺灣海洋科技產業現況與未來」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-07T08:19:59.497Z"
+    },
+    "resolved_answer": "正確",
+    "verification_status": "source_supported"
   },
   {
     "id": "30e723bfa0fda635edef4a3752695f4a121ac7a607c17959bce038b05473f49b",
@@ -266,13 +410,27 @@
     ],
     "type": "單選",
     "course": "臺灣海洋科技產業現況與未來",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "海洋運輸",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-28T15:44:35.304Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "海洋運輸",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/04/ee_351.html",
+          "title": "「臺灣海洋科技產業現況與未來」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-07T08:19:59.505Z"
+    },
+    "resolved_answer": "海洋運輸",
+    "verification_status": "source_supported"
   },
   {
     "id": "0bcf0b983a2a449426b054c7c411b1af2eb3da114d87884f3c3d16460db796ee",
@@ -285,13 +443,27 @@
     ],
     "type": "單選",
     "course": "臺灣海洋科技產業現況與未來",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "鮪類海上箱網繁養殖技術",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-28T15:44:35.305Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "鮪類海上箱網繁養殖技術",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/04/ee_351.html",
+          "title": "「臺灣海洋科技產業現況與未來」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-07T08:20:00.248Z"
+    },
+    "resolved_answer": "鮪類海上箱網繁養殖技術",
+    "verification_status": "source_supported"
   },
   {
     "id": "a84e9297b4f5f328017333156cc2e312409704c4bba38b67d8180aea1e75ff2c",
@@ -302,13 +474,27 @@
     ],
     "type": "是非",
     "course": "臺灣海洋科技產業現況與未來",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-28T15:44:35.306Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/04/ee_351.html",
+          "title": "「臺灣海洋科技產業現況與未來」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-07T08:20:00.813Z"
+    },
+    "resolved_answer": "正確",
+    "verification_status": "source_supported"
   },
   {
     "id": "99a0422278167d3f27eaad29d3b4f7e2a97ae6770bed4f932c03cfae1ba1a652",
@@ -322,13 +508,27 @@
     ],
     "type": "單選",
     "course": "臺灣海洋科技產業現況與未來",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "以上皆是",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-29T06:00:52.767Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "以上皆是",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/04/ee_351.html",
+          "title": "「臺灣海洋科技產業現況與未來」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-07T08:20:01.410Z"
+    },
+    "resolved_answer": "以上皆是",
+    "verification_status": "source_supported"
   },
   {
     "id": "ca28e289c468c97ffa7eec5d151fb7e1d0e9edd920507b483c3b14ae3953cb62",
@@ -341,13 +541,27 @@
     ],
     "type": "單選",
     "course": "臺灣海洋科技產業現況與未來",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "運輸",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-29T06:00:52.770Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "旅遊娛樂",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/04/ee_351.html",
+          "title": "「臺灣海洋科技產業現況與未來」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-07T08:20:02.450Z"
+    },
+    "resolved_answer": "旅遊娛樂",
+    "verification_status": "source_supported"
   },
   {
     "id": "3980457b208d29a6c5f4b1e97140e9a72208692e57db5cbc4f016242942cd7ed",
@@ -360,12 +574,26 @@
     ],
     "type": "單選",
     "course": "臺灣海洋科技產業現況與未來",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "燃煤",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-29T06:01:20.165Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "燃煤",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/04/ee_351.html",
+          "title": "「臺灣海洋科技產業現況與未來」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-07T08:20:03.381Z"
+    },
+    "resolved_answer": "燃煤",
+    "verification_status": "source_supported"
   }
 ]
