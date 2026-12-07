@@ -1,0 +1,192 @@
+[
+  {
+    "id": "2c95b38e801fbbddcb7d3502785be8dd58257c420a077f3829949319b18b2da0",
+    "question": "當企業準備將內部文件上傳至 ChatGPT Project，以下哪一項做法最符合資訊安全原則？",
+    "options": [
+      "為了提高 AI 的理解能力，應盡可能上傳所有原始資料。",
+      "上傳前先確認資料是否適合提供給 AI，並對敏感資訊及個人資料進行去識別化處理。",
+      "只要建立了專案，所有上傳的資料就不會有外洩風險。",
+      "將客戶姓名與個人資料完整保留，才能確保 AI 正確理解內容。"
+    ],
+    "type": "單選",
+    "course": "AI Agent 零基礎打造個人工作流",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "上傳前先確認資料是否適合提供給 AI，並對敏感資訊及個人資料進行去識別化處理。",
+    "source": "ai_unverified",
+    "created_at": "2026-12-07T07:20:02.511Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "346afd82169217dca5f62cdb2e557bdebedcfb470a972f589f5fec604ef263fc",
+    "question": "企業使用 AI 管理儀表板追蹤員工與部門的使用情況，最適合的管理做法是什麼？",
+    "options": [
+      "只要發現員工使用率低，就立即取消該部門的 AI 使用權限。",
+      "透過使用趨勢了解各部門的採用情況，並據此規劃教育訓練與導入改善措施。",
+      "將所有員工的私人對話內容公開，確保管理資訊完全透明。",
+      "只要每週登入人數增加，就可以認定 AI 導入已經創造實際商業價值。"
+    ],
+    "type": "單選",
+    "course": "AI Agent 零基礎打造個人工作流",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "透過使用趨勢了解各部門的採用情況，並據此規劃教育訓練與導入改善措施。",
+    "source": "ai_unverified",
+    "created_at": "2026-12-07T07:20:02.514Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "2260884281e7310f8e6c9bc713c8e00243a7981c85f4a26bd564b49a8d96a9d6",
+    "question": "當 AI 在分析 Excel 報表時，發現部分數據缺漏或資料內容不完整，哪一種做法最符合課程所強調的高階推理原則？",
+    "options": [
+      "根據現有資料推測缺漏數值，直接完成報表。",
+      "忽略缺漏資料，優先產出完整的分析結論。",
+      "停止所有分析工作，要求使用者重新整理全部資料後再開始。",
+      "識別資料缺口，評估是否需要補充資料或進一步查證，並在必要時說明假設與限制。"
+    ],
+    "type": "單選",
+    "course": "AI Agent 零基礎打造個人工作流",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "識別資料缺口，評估是否需要補充資料或進一步查證，並在必要時說明假設與限制。",
+    "source": "ai_unverified",
+    "created_at": "2026-12-07T07:20:02.515Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "48e9361d7962036b69ef55489cfb52e2ed10e280bc159c6b41ad295c24e62c50",
+    "question": "下列哪一種工作流程設計，最符合本課程所提倡的人機協作方式？",
+    "options": [
+      "每個步驟都由員工手動處理，以確保完全掌控。",
+      "將所有資料分析與最終決策都交由 AI 自動完成。",
+      "讓員工在每個步驟自行複製資料到不同工具，再逐一確認。",
+      "由系統處理資料蒐集、整理與分析，讓人員專注於判斷與決策。"
+    ],
+    "type": "單選",
+    "course": "AI Agent 零基礎打造個人工作流",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "由系統處理資料蒐集、整理與分析，讓人員專注於判斷與決策。",
+    "source": "ai_unverified",
+    "created_at": "2026-12-07T07:20:02.516Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "6db4d9355b9421be278b37cee0a6f57ed91846af5044f5471be81d9c547a2871",
+    "question": "在設計企業的 AI 協作工作流程時，下列哪一項做法最能提升工作效率與成果品質？",
+    "options": [
+      "將所有任務交給同一個 AI，不必區分任務類型。",
+      "只要 AI 能產出結果，就不需要確認內容的正確性。",
+      "依據任務需求選擇適合的 AI 專家，明確安排工作順序，並在關鍵步驟確認成果。",
+      "優先選擇功能最多的 AI 工具，不必考慮企業原有的工作環境。"
+    ],
+    "type": "單選",
+    "course": "AI Agent 零基礎打造個人工作流",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "依據任務需求選擇適合的 AI 專家，明確安排工作順序，並在關鍵步驟確認成果。",
+    "source": "ai_unverified",
+    "created_at": "2026-12-07T07:20:02.516Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "ca064afb35e9299fe21d5c49e57bd796651f7d5ccad4cbccc7d1d66c5145c32a",
+    "question": "相較於傳統的 AI 聯網搜尋，AI 瀏覽器的 Agent Mode（代理模式）最主要的差異是什麼？",
+    "options": [
+      "能夠搜尋更多網頁，並提供更完整的資訊。",
+      "能夠直接操作網頁、填寫資料及點擊按鈕，協助完成實際任務。",
+      "能夠自動儲存所有網站的密碼，減少登入時間。",
+      "能夠完全取代使用者，不需要任何人工確認。"
+    ],
+    "type": "單選",
+    "course": "AI Agent 零基礎打造個人工作流",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "能夠直接操作網頁、填寫資料及點擊按鈕，協助完成實際任務。",
+    "source": "ai_unverified",
+    "created_at": "2026-12-07T07:20:02.517Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "c33b1b735943f3145e9ccfb0720b618ea2cd2ebd83c17d8fa778a7d25b48b9b4",
+    "question": "使用 AI 生成圖片時，如果希望產出符合企業品牌需求的視覺素材，下列哪一種做法最適當？",
+    "options": [
+      "只輸入「幫我生成一張好看的圖片」，不需要提供其他條件。",
+      "每次生成都完全接受第一個結果，不進行任何調整。",
+      "明確描述主體、風格、顏色、背景與使用需求，並根據結果持續調整提示詞。",
+      "將品牌標誌與品牌色彩完全排除，以確保圖片具有一致性。"
+    ],
+    "type": "單選",
+    "course": "AI Agent 零基礎打造個人工作流",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "明確描述主體、風格、顏色、背景與使用需求，並根據結果持續調整提示詞。",
+    "source": "ai_unverified",
+    "created_at": "2026-12-07T07:20:02.518Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "adf50a7c1d5ab50cef04937664cc23d5d9408b66d207e7c4a86bc75b75350b9a",
+    "question": "本課程提到，AI Agent 與一般以文字對話為主的 AI 使用方式，最大的差異是什麼？",
+    "options": [
+      "AI Agent 能夠提供更長、更詳細的文字回覆。",
+      "AI Agent 能夠整合外部工具，將使用者的需求轉化為實際行動。",
+      "AI Agent 只能處理企業內部的資料。",
+      "AI Agent 不需要使用者提供任何指令，就能自動完成所有工作。"
+    ],
+    "type": "單選",
+    "course": "AI Agent 零基礎打造個人工作流",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "AI Agent 能夠整合外部工具，將使用者的需求轉化為實際行動。",
+    "source": "ai_unverified",
+    "created_at": "2026-12-07T07:20:02.518Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "9de86e3bce8f5371684367f6b701cd0585421052f9055ea53829954a66575c95",
+    "question": "在使用 AI 的過程中，Memory（記憶）的主要價值是什麼？",
+    "options": [
+      "讓 AI 自動查詢所有網路資料，確保資訊正確。",
+      "讓 AI 記住使用者的偏好與習慣，提升跨對話的一致性。",
+      "讓 AI 永遠不會忘記任何對話內容。",
+      "讓 AI 自動判斷所有工作任務的優先順序。"
+    ],
+    "type": "單選",
+    "course": "AI Agent 零基礎打造個人工作流",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "讓 AI 記住使用者的偏好與習慣，提升跨對話的一致性。",
+    "source": "ai_unverified",
+    "created_at": "2026-12-07T07:20:02.519Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "d34d8d3999dbbf26f5cbaf1fd3bb291b27c732cc81e038f1ddc2e6f4c7331dbb",
+    "question": "為了讓 AI 深入研究產出的市場調查報告更符合企業需求，下列哪一種提示詞（Prompt）設計方式最適當？",
+    "options": [
+      "只輸入研究主題，讓 AI 自行決定所有研究方向與分析範圍。",
+      "提供角色、背景、任務與限制，明確說明研究需求及應納入的資料範圍。",
+      "盡可能縮短提示詞，不提供背景資訊，以避免影響 AI 的分析結果。",
+      "要求 AI 直接提供最終結論，不必說明研究依據或資料來源。"
+    ],
+    "type": "單選",
+    "course": "AI Agent 零基礎打造個人工作流",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "提供角色、背景、任務與限制，明確說明研究需求及應納入的資料範圍。",
+    "source": "ai_unverified",
+    "created_at": "2026-12-07T07:20:02.520Z",
+    "review_state": "candidate_ready"
+  }
+]
