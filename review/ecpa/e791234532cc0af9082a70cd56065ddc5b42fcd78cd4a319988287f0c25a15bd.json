@@ -349,10 +349,11 @@
     "source": "ai_unverified",
     "created_at": "2026-10-05T04:07:47.221Z",
     "review_state": "candidate_ready",
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "verify_policy": "course_first_v2",
-    "verify_after": "2026-10-27T08:41:55.162Z",
-    "verification_status": "insufficient_sources"
+    "verify_after": "2026-12-14T10:20:59.857Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   },
   {
     "id": "2cf6b663d4bcdbd8d598dcfe646fb7ddb419acdc7ccc327c95d49879229c3a21",
