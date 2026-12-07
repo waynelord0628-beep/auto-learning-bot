@@ -80,13 +80,31 @@
     ],
     "type": "單選",
     "course": "兒少保護親屬安置-115年",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "美國",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-03T19:34:47.508Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-14T15:20:52.657Z",
+    "verification_status": "source_supported",
+    "service_failures": 0,
+    "source_review": {
+      "answer": "美國",
+      "sources": [
+        {
+          "url": "https://www.rodiyer.idv.tw/2026/04/115_26.html",
+          "title": "【解答】兒少保護親屬安置-115年 - 拉里拉雜"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-07T15:20:44.719Z"
+    },
+    "resolved_answer": "美國"
   },
   {
     "id": "b569aa650ab66f404e52942c1ec7bf0826422da39021c04bd63875d2259b9a6a",
@@ -99,13 +117,27 @@
     ],
     "type": "單選",
     "course": "兒少保護親屬安置-115年",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "1 個月內，避免超過 2 個月",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-03T19:34:47.509Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "1 個月內，避免超過 2 個月",
+      "sources": [
+        {
+          "url": "https://www.rodiyer.idv.tw/2026/04/115_26.html",
+          "title": "【解答】兒少保護親屬安置-115年 - 拉里拉雜"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-07T15:20:45.625Z"
+    },
+    "resolved_answer": "1 個月內，避免超過 2 個月",
+    "verification_status": "source_supported"
   },
   {
     "id": "b5074f398778c454c57188b25b5d0608967fca62794e2aa5a8597d9c12f92c67",
@@ -116,13 +148,27 @@
     ],
     "type": "是非",
     "course": "兒少保護親屬安置-115年",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-03T19:34:47.510Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://www.rodiyer.idv.tw/2026/04/115_26.html",
+          "title": "【解答】兒少保護親屬安置-115年 - 拉里拉雜"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-07T15:20:46.411Z"
+    },
+    "resolved_answer": "正確",
+    "verification_status": "source_supported"
   },
   {
     "id": "a029f86cad482632288aa53762417352f975adad0e06408f1bd835a2eafb7d39",
@@ -133,13 +179,27 @@
     ],
     "type": "是非",
     "course": "兒少保護親屬安置-115年",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-03T19:34:47.510Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "錯誤",
+      "sources": [
+        {
+          "url": "https://www.rodiyer.idv.tw/2026/04/115_26.html",
+          "title": "【解答】兒少保護親屬安置-115年 - 拉里拉雜"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-07T15:20:46.445Z"
+    },
+    "resolved_answer": "錯誤",
+    "verification_status": "source_supported"
   },
   {
     "id": "3fb7a5b53f29ad183102c4014e4b0355ef5bb5febb93c067eef5085e97552631",
@@ -152,13 +212,27 @@
     ],
     "type": "單選",
     "course": "兒少保護親屬安置-115年",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "儘量考量兒少的意願、年齡與身心狀況，並提供替代參與方式（如書信、視訊）",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-03T19:34:47.511Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "儘量考量兒少的意願、年齡與身心狀況，並提供替代參與方式（如書信、視訊）",
+      "sources": [
+        {
+          "url": "https://www.rodiyer.idv.tw/2026/04/115_26.html",
+          "title": "【解答】兒少保護親屬安置-115年 - 拉里拉雜"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-07T15:20:47.182Z"
+    },
+    "resolved_answer": "儘量考量兒少的意願、年齡與身心狀況，並提供替代參與方式（如書信、視訊）",
+    "verification_status": "source_supported"
   },
   {
     "id": "9cb756ddaf2bbe7ab1447f32248f154f45ad37cf9d7d9ed4a9fbd78a61d642c8",
@@ -171,13 +245,27 @@
     ],
     "type": "單選",
     "course": "兒少保護親屬安置-115年",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "親屬的經濟狀況",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-03T19:34:47.512Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "親屬的經濟狀況",
+      "sources": [
+        {
+          "url": "https://www.rodiyer.idv.tw/2026/04/115_26.html",
+          "title": "【解答】兒少保護親屬安置-115年 - 拉里拉雜"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-07T15:20:48.092Z"
+    },
+    "resolved_answer": "親屬的經濟狀況",
+    "verification_status": "source_supported"
   },
   {
     "id": "aaab0e23a6e7b11d134f17d83c053693cde1b1343f96194339213594b60a7294",
@@ -190,13 +278,27 @@
     ],
     "type": "單選",
     "course": "兒少保護親屬安置-115年",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "幫助兒少建立長期穩定的依附關係，減少因家外安置造成的創傷影響",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-03T19:34:47.513Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "幫助兒少建立長期穩定的依附關係，減少因家外安置造成的創傷影響",
+      "sources": [
+        {
+          "url": "https://www.rodiyer.idv.tw/2026/04/115_26.html",
+          "title": "【解答】兒少保護親屬安置-115年 - 拉里拉雜"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-07T15:20:48.949Z"
+    },
+    "resolved_answer": "幫助兒少建立長期穩定的依附關係，減少因家外安置造成的創傷影響",
+    "verification_status": "source_supported"
   },
   {
     "id": "d26c938a5d3dcfd5aa0b625c03fdb79861e84e6da712ea6a32b298d6bd6fa436",
@@ -207,12 +309,26 @@
     ],
     "type": "是非",
     "course": "兒少保護親屬安置-115年",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-03T19:34:47.514Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://www.rodiyer.idv.tw/2026/04/115_26.html",
+          "title": "【解答】兒少保護親屬安置-115年 - 拉里拉雜"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-07T15:20:49.748Z"
+    },
+    "resolved_answer": "正確",
+    "verification_status": "source_supported"
   }
 ]

@@ -147174,5 +147174,199 @@
       "model": "gpt-6-luna",
       "checked_at": "2026-12-07T14:20:17.182Z"
     }
+  },
+  {
+    "question": "依據 親屬安置的發展歷程，以下哪個國家最早將「親屬安置」列為法定的家外安置選項？",
+    "type": "單選",
+    "options": [
+      "澳洲",
+      "美國",
+      "法國",
+      "台灣"
+    ],
+    "course": "兒少保護親屬安置-115年",
+    "answer": "美國",
+    "source": "course_answer_page",
+    "source_review": {
+      "answer": "美國",
+      "sources": [
+        {
+          "url": "https://www.rodiyer.idv.tw/2026/04/115_26.html",
+          "title": "【解答】兒少保護親屬安置-115年 - 拉里拉雜"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-07T15:20:44.719Z"
+    }
+  },
+  {
+    "question": "家庭團體決策會議的召開時機 應該在兒少家外安置後多久內？",
+    "type": "單選",
+    "options": [
+      "6 個月內",
+      "3 個月內",
+      "1 個月內，避免超過 2 個月",
+      "只需在發生爭議時召開"
+    ],
+    "course": "兒少保護親屬安置-115年",
+    "answer": "1 個月內，避免超過 2 個月",
+    "source": "course_answer_page",
+    "source_review": {
+      "answer": "1 個月內，避免超過 2 個月",
+      "sources": [
+        {
+          "url": "https://www.rodiyer.idv.tw/2026/04/115_26.html",
+          "title": "【解答】兒少保護親屬安置-115年 - 拉里拉雜"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-07T15:20:45.625Z"
+    }
+  },
+  {
+    "question": "親屬安置 具有血緣與正向穩定依附的優勢，但親屬照顧者不一定具備專業的照顧知能。",
+    "type": "是非",
+    "options": [
+      "正確",
+      "錯誤"
+    ],
+    "course": "兒少保護親屬安置-115年",
+    "answer": "正確",
+    "source": "course_answer_page",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://www.rodiyer.idv.tw/2026/04/115_26.html",
+          "title": "【解答】兒少保護親屬安置-115年 - 拉里拉雜"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-07T15:20:46.411Z"
+    }
+  },
+  {
+    "question": "關係永久性 指的是兒少與照顧者之間的法律關係，確保兒少獲得法定監護權。",
+    "type": "是非",
+    "options": [
+      "正確",
+      "錯誤"
+    ],
+    "course": "兒少保護親屬安置-115年",
+    "answer": "錯誤",
+    "source": "course_answer_page",
+    "source_review": {
+      "answer": "錯誤",
+      "sources": [
+        {
+          "url": "https://www.rodiyer.idv.tw/2026/04/115_26.html",
+          "title": "【解答】兒少保護親屬安置-115年 - 拉里拉雜"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-07T15:20:46.445Z"
+    }
+  },
+  {
+    "question": "在家庭團體決策會議中，如何確保兒少的參與權？",
+    "type": "單選",
+    "options": [
+      "讓兒少強制出席，無論其意願如何",
+      "儘量考量兒少的意願、年齡與身心狀況，並提供替代參與方式（如書信、視訊）",
+      "讓社工人員完全代為決定，不讓兒少參與會議",
+      "只讓年滿 18 歲的兒少參與，未滿 18 歲的兒少不能發表意見"
+    ],
+    "course": "兒少保護親屬安置-115年",
+    "answer": "儘量考量兒少的意願、年齡與身心狀況，並提供替代參與方式（如書信、視訊）",
+    "source": "course_answer_page",
+    "source_review": {
+      "answer": "儘量考量兒少的意願、年齡與身心狀況，並提供替代參與方式（如書信、視訊）",
+      "sources": [
+        {
+          "url": "https://www.rodiyer.idv.tw/2026/04/115_26.html",
+          "title": "【解答】兒少保護親屬安置-115年 - 拉里拉雜"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-07T15:20:47.182Z"
+    }
+  },
+  {
+    "question": "下列哪一項不是 親屬安置的優先考量因素？",
+    "type": "單選",
+    "options": [
+      "兒少與親屬的血緣關係",
+      "親屬的經濟狀況",
+      "親屬與兒少的穩定依附關係",
+      "親屬是否具備照顧兒少的能力"
+    ],
+    "course": "兒少保護親屬安置-115年",
+    "answer": "親屬的經濟狀況",
+    "source": "course_answer_page",
+    "source_review": {
+      "answer": "親屬的經濟狀況",
+      "sources": [
+        {
+          "url": "https://www.rodiyer.idv.tw/2026/04/115_26.html",
+          "title": "【解答】兒少保護親屬安置-115年 - 拉里拉雜"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-07T15:20:48.092Z"
+    }
+  },
+  {
+    "question": "以下哪一項是關係永久性的重要性？",
+    "type": "單選",
+    "options": [
+      "確保兒少擁有法律監護權",
+      "幫助兒少建立長期穩定的依附關係，減少因家外安置造成的創傷影響",
+      "讓兒少維持原有的物理環境，例如學校和社區",
+      "使兒少不需要與原生家庭維持任何聯繫"
+    ],
+    "course": "兒少保護親屬安置-115年",
+    "answer": "幫助兒少建立長期穩定的依附關係，減少因家外安置造成的創傷影響",
+    "source": "course_answer_page",
+    "source_review": {
+      "answer": "幫助兒少建立長期穩定的依附關係，減少因家外安置造成的創傷影響",
+      "sources": [
+        {
+          "url": "https://www.rodiyer.idv.tw/2026/04/115_26.html",
+          "title": "【解答】兒少保護親屬安置-115年 - 拉里拉雜"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-07T15:20:48.949Z"
+    }
+  },
+  {
+    "question": "關於兒少安置費用、醫療及相關補助費用，是由個案戶籍地主管機關支付，其中安置費用支付標準是依照兒少安置所在地主管機關收費標準支付等作業指引。",
+    "type": "是非",
+    "options": [
+      "正確",
+      "錯誤"
+    ],
+    "course": "兒少保護親屬安置-115年",
+    "answer": "正確",
+    "source": "course_answer_page",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://www.rodiyer.idv.tw/2026/04/115_26.html",
+          "title": "【解答】兒少保護親屬安置-115年 - 拉里拉雜"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-07T15:20:49.748Z"
+    }
   }
 ]
