@@ -147103,5 +147103,28 @@
       "model": "gpt-6-luna",
       "checked_at": "2026-12-07T08:20:41.742Z"
     }
+  },
+  {
+    "question": "孫爺爺名下擁有不少不動產，為了讓其在養護中心獲得較良好的照顧，他的監護人可直接處分孫爺爺的不動產用於其看護費。",
+    "type": "是非",
+    "options": [
+      "正確",
+      "錯誤"
+    ],
+    "course": "成年監護及輔助宣告職務執行",
+    "answer": "錯誤",
+    "source": "official_source_reviewed",
+    "source_review": {
+      "answer": "錯誤",
+      "sources": [
+        {
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=B0000001&sid=HH3iM2",
+          "quote": "監護人對於受監護人之財產，非為受監護人之利益，不得使用、代為或同意處分。"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-07T11:21:28.304Z"
+    }
   }
 ]

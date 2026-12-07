@@ -774,17 +774,31 @@
     ],
     "type": "是非",
     "course": "成年監護及輔助宣告職務執行",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "錯誤",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-10-05T04:09:10.427Z",
-    "review_state": "candidate_ready",
-    "verify_attempts": 1,
+    "review_state": "source_reviewed",
+    "verify_attempts": 2,
     "verify_policy": "course_first_v2",
-    "verify_after": "2026-10-27T03:12:03.600Z",
-    "verification_status": "insufficient_sources"
+    "verify_after": "2026-12-14T11:21:31.032Z",
+    "verification_status": "source_supported",
+    "service_failures": 0,
+    "source_review": {
+      "answer": "錯誤",
+      "sources": [
+        {
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=B0000001&sid=HH3iM2",
+          "quote": "監護人對於受監護人之財產，非為受監護人之利益，不得使用、代為或同意處分。"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-07T11:21:28.304Z"
+    },
+    "resolved_answer": "錯誤"
   },
   {
     "id": "ead9a8da4d81d8c9cb3ce6c1edb67fc4921314fef43814af3fd2ad2250ee6e95",
