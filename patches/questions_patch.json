@@ -147126,5 +147126,28 @@
       "model": "gpt-6-luna",
       "checked_at": "2026-12-07T11:21:28.304Z"
     }
+  },
+  {
+    "question": "根據家事事件法第178條第1項，輔助宣告之裁定，於裁定送達1週後開始發生效力。",
+    "type": "是非",
+    "options": [
+      "正確",
+      "錯誤"
+    ],
+    "course": "成年監護及輔助宣告職務執行",
+    "answer": "錯誤",
+    "source": "official_source_reviewed",
+    "source_review": {
+      "answer": "錯誤",
+      "sources": [
+        {
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=B0010048",
+          "quote": "輔助宣告之裁定，於裁定送達或當庭告知受輔助宣告之人時發生效力"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-07T13:21:09.065Z"
+    }
   }
 ]
