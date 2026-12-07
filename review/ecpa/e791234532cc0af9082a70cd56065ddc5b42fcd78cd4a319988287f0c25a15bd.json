@@ -1069,13 +1069,31 @@
     ],
     "type": "單選",
     "course": "成年監護及輔助宣告職務執行",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "輔助宣告",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-03T17:21:28.490Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-14T14:20:43.478Z",
+    "verification_status": "source_supported",
+    "service_failures": 0,
+    "source_review": {
+      "answer": "輔助宣告",
+      "sources": [
+        {
+          "url": "https://www.judicial.gov.tw/tw/cp-1654-2745-fc7a8-1.html",
+          "quote": "因精神障礙或其他心智缺陷，致其為意思表示或受意思表示，或辨識其意思表示效果之能力，顯有不足者，法院得依聲請人之聲請，為輔助之宣告"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-07T14:20:17.182Z"
+    },
+    "resolved_answer": "輔助宣告"
   },
   {
     "id": "c66b45756adde7b1d4acef58d5c5afac1711ed359ded76c0663abd9e4c23f2f6",

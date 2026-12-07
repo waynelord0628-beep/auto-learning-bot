@@ -147149,5 +147149,30 @@
       "model": "gpt-6-luna",
       "checked_at": "2026-12-07T13:21:09.065Z"
     }
+  },
+  {
+    "question": "一個患有嚴重亞斯伯格症及智能障礙的20歲男子，雖可表達意思，但表達力非常弱，容易被騙去簽署本票，或將存摺、提款卡交給第三人，為避免其能力顯有不足導致被人利用，可建議其家屬向法院聲請什麼？",
+    "type": "單選",
+    "options": [
+      "監護宣告",
+      "輔助宣告",
+      "身心障礙證明",
+      "長照補助"
+    ],
+    "course": "成年監護及輔助宣告職務執行",
+    "answer": "輔助宣告",
+    "source": "official_source_reviewed",
+    "source_review": {
+      "answer": "輔助宣告",
+      "sources": [
+        {
+          "url": "https://www.judicial.gov.tw/tw/cp-1654-2745-fc7a8-1.html",
+          "quote": "因精神障礙或其他心智缺陷，致其為意思表示或受意思表示，或辨識其意思表示效果之能力，顯有不足者，法院得依聲請人之聲請，為輔助之宣告"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-07T14:20:17.182Z"
+    }
   }
 ]
