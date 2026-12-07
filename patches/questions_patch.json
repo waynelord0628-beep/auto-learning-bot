@@ -146618,5 +146618,28 @@
       "model": null,
       "checked_at": "2026-12-07T01:20:44.059Z"
     }
+  },
+  {
+    "question": "International Convention on the Elimination of All Forms of Racial Discrimination,是否指消除一切形式種族歧視國際公約？",
+    "type": "是非",
+    "options": [
+      "正確",
+      "錯誤"
+    ],
+    "course": "消除一切形式種族歧視國際公約(ICERD)法院裁判分析",
+    "answer": "正確",
+    "source": "official_source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://www.immigration.gov.tw/5385/5388/7178/254174/cp_news",
+          "quote": "「聯合國消除一切形式種族歧視國際公約」 （International Convention on the Elimination of All Forms of Racial Discrimination，以下簡稱ICERD）"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-07T02:20:32.541Z"
+    }
   }
 ]
