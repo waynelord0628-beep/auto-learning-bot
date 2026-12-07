@@ -188,5 +188,43 @@
     "source": "ai_unverified",
     "created_at": "2026-12-07T05:29:37.054Z",
     "review_state": "candidate_ready"
+  },
+  {
+    "id": "6f3dc1ca54f125dd95e66a5e768f453ae3636ea15db84a6fe1e7c61057462a6d",
+    "question": "政府數位轉型（digital transformation）的場域不包含下列何者？",
+    "options": [
+      "數位民主",
+      "數位建設",
+      "數位網絡",
+      "數位社會"
+    ],
+    "type": "單選",
+    "course": "智慧政府與數位服務（基礎訓練）",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "數位網絡",
+    "source": "ai_unverified",
+    "created_at": "2026-12-07T05:30:15.465Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "c565a4cc55d5e66b5fcfda57a0e35f02548b76a330c9e8663f145b971ab93d2f",
+    "question": "OECD發布「國民數位福祉」（digital well-being）指標，關心數位機會與數位風險，以下何者不是數位風險的內容？",
+    "options": [
+      "使用網際網路的機會",
+      "兒童遭受網路霸凌",
+      "工作時間以外對工作的擔憂",
+      "缺乏取得數位政府服務的技能"
+    ],
+    "type": "單選",
+    "course": "智慧政府與數位服務（基礎訓練）",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "使用網際網路的機會",
+    "source": "ai_unverified",
+    "created_at": "2026-12-07T05:30:15.466Z",
+    "review_state": "candidate_ready"
   }
 ]
