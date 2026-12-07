@@ -264,5 +264,100 @@
     "source": "ai_unverified",
     "created_at": "2026-12-07T07:21:25.242Z",
     "review_state": "awaiting_candidate"
+  },
+  {
+    "id": "b3b1f8a73815737b3acecac571ff7406380975b914bc29bf8e89fa4ec4cfa1bc",
+    "question": "在導入 AI 瀏覽器協助日常工作時，下列哪一項做法最符合課程所強調的操作原則？",
+    "options": [
+      "將所有工作交由 AI 自動完成，不需要檢查執行結果。",
+      "只要 AI 能夠操作網頁，就不必再確認資料是否正確。",
+      "明確說明任務需求與限制，適當設定權限，並在重要操作或最終決策前由使用者確認。",
+      "為了讓 AI 發揮最大效能，應無條件開放所有帳戶與個人資料的存取權限。"
+    ],
+    "type": "單選",
+    "course": "AI Agent 零基礎打造個人工作流",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "明確說明任務需求與限制，適當設定權限，並在重要操作或最終決策前由使用者確認。",
+    "source": "ai_unverified",
+    "created_at": "2026-12-07T07:59:06.377Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "62da31a57da63d4d21bcffcb6c8e77513350c727367749dfc1a611324c6da872",
+    "question": "當企業希望運用 ChatGPT Apps 提升工作效率時，下列哪一種做法最符合本課程的核心概念？",
+    "options": [
+      "先讓 AI 產生所有工作內容，再由人工逐一複製到不同的應用程式。",
+      "盡可能減少外部工具的使用，避免不同系統之間產生資料差異。",
+      "將 ChatGPT 與相關應用程式連結，透過自然語言指令調用適合的工具完成任務。",
+      "將所有工作流程改成由人工操作，以確保每個步驟都能被掌控。"
+    ],
+    "type": "單選",
+    "course": "AI Agent 零基礎打造個人工作流",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "將 ChatGPT 與相關應用程式連結，透過自然語言指令調用適合的工具完成任務。",
+    "source": "ai_unverified",
+    "created_at": "2026-12-07T07:59:06.380Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "4770c95d4853bdc3d6a341858e2d995166f38712b9772fcbe701b58c6a7dbfd8",
+    "question": "當 AI Agent 具備新增、修改及刪除本機檔案的能力時，最重要的安全做法是什麼？",
+    "options": [
+      "只要使用自然語言下指令，就不需要擔心檔案操作錯誤。",
+      "先要求 AI 列出預計執行的操作，確認清單正確後再授權執行。",
+      "為了提高效率，應直接授權 AI 執行所有檔案操作。",
+      "將所有檔案交給 AI 自行判斷，完成後再檢查是否有遺失。"
+    ],
+    "type": "單選",
+    "course": "AI Agent 零基礎打造個人工作流",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "先要求 AI 列出預計執行的操作，確認清單正確後再授權執行。",
+    "source": "ai_unverified",
+    "created_at": "2026-12-07T07:59:06.381Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "9a9885a3a7e930f215cf040497b311a68f2069298c062ee7316500cce0574ab5",
+    "question": "MCP（Model Context Protocol）與 Agent Skills 的主要差異為何？",
+    "options": [
+      "MCP 負責提供標準作業流程，Agent Skills 負責連接外部資料庫與 API。",
+      "MCP 與 Agent Skills 的功能完全相同，企業只需要選擇其中一種。",
+      "MCP 主要用於生成文字，Agent Skills 主要用於生成圖片。",
+      "MCP 主要提供 AI 連接外部工具與系統的能力，Agent Skills 則提供完成任務的方法、知識與流程指引。"
+    ],
+    "type": "單選",
+    "course": "AI Agent 零基礎打造個人工作流",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "MCP 主要提供 AI 連接外部工具與系統的能力，Agent Skills 則提供完成任務的方法、知識與流程指引。",
+    "source": "ai_unverified",
+    "created_at": "2026-12-07T07:59:06.381Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "c2be1d372ed0f43c95dee2a74dee1b8f06414d8d99beb25e0550727d5c98d723",
+    "question": "使用自訂 GPT（Custom GPT）的主要目的是什麼？",
+    "options": [
+      "讓 AI 自動取代公司所有員工的工作。",
+      "將特定任務的規則、指令與專業需求預先設定，減少重複下指令的時間。",
+      "讓每個 GPT 都能自動存取公司所有內部資料。",
+      "讓 AI 不需要任何人工檢查就能完成所有工作。"
+    ],
+    "type": "單選",
+    "course": "AI Agent 零基礎打造個人工作流",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "將特定任務的規則、指令與專業需求預先設定，減少重複下指令的時間。",
+    "source": "ai_unverified",
+    "created_at": "2026-12-07T07:59:06.382Z",
+    "review_state": "candidate_ready"
   }
 ]
