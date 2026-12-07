@@ -1,0 +1,185 @@
+[
+  {
+    "id": "3df4793d5bf48e5820200a56de88cf696aea810c9b623141f16581f0e03b2143",
+    "question": "國家標準CNS 29134第一條（適用範圍）規定，本標準適用對象包含公司、政府及非營利組織，但排除供應端與系統開發商，僅限業主組織適用。",
+    "options": [
+      "正確",
+      "錯誤"
+    ],
+    "type": "是非",
+    "course": "資料保護驗測機制培訓通識課程",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "錯誤",
+    "source": "ai_unverified",
+    "created_at": "2026-12-07T03:30:13.669Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "1da72363ea74252c6a7379d63a302efd39138ce297a6eed138d703a79aaa81a5",
+    "question": "下列何者非資訊安全「CIA」三要素之一 ？",
+    "options": [
+      "保密性",
+      "可用性",
+      "存取性",
+      "完整性"
+    ],
+    "type": "單選",
+    "course": "資料保護驗測機制培訓通識課程",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "存取性",
+    "source": "ai_unverified",
+    "created_at": "2026-12-07T03:30:13.675Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "d4464fd235e5438f33f1b3a0a0758c18d38b3bf3b557c549d25c5067a6d2db93",
+    "question": "安全資料共享應遵循最小化原則，包含「角色設定權限」、「僅保留必要欄位」與「設計保存期限」。",
+    "options": [
+      "正確",
+      "錯誤"
+    ],
+    "type": "是非",
+    "course": "資料保護驗測機制培訓通識課程",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "正確",
+    "source": "ai_unverified",
+    "created_at": "2026-12-07T03:30:13.676Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "6541cc3d8139d2355cb96376a3f8eb9977bdec2d47dbcd590e183b28a1352c63",
+    "question": "Profiling（剖繪）主要是指什麼？",
+    "options": [
+      "人工分析履歷資料",
+      "利用個資進行自動分析或預測個人特徵與行為",
+      "建立紙本客戶名冊",
+      "備份資料庫",
+      "成本分析"
+    ],
+    "type": "單選",
+    "course": "資料保護驗測機制培訓通識課程",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "利用個資進行自動分析或預測個人特徵與行為",
+    "source": "ai_unverified",
+    "created_at": "2026-12-07T03:30:13.677Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "e40c09c7174c17721a44d686f986d53e516b7ddd20a4b513cac182aa2da9f2e5",
+    "question": "PII處理的行為者分類中僅分為當事人、控制者、第三方等分類。",
+    "options": [
+      "正確",
+      "錯誤"
+    ],
+    "type": "是非",
+    "course": "資料保護驗測機制培訓通識課程",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "錯誤",
+    "source": "ai_unverified",
+    "created_at": "2026-12-07T03:30:13.677Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "0a84276671630774f5c44a153a303ad649ef64d6a2d558772b0848a7171d8b0a",
+    "question": "依據 GDPR 第35條規定，下列何種資料處理情境應辦理資料保護影響評估（DPIA）？",
+    "options": [
+      "企業或機構在公開場所進行大規模且系統性的監視（例如：全城路口AI智慧車牌與人臉監控系統）",
+      "單一醫師的診所為其病患處理日常醫療與病歷紀錄",
+      "公司人力資源部門（HR）發送內部員工的月度薪資單與紀錄出勤時間",
+      "一般實體零售店家為了發放折價券，記錄顧客購買金額與發送會員電子郵件"
+    ],
+    "type": "單選",
+    "course": "資料保護驗測機制培訓通識課程",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "企業或機構在公開場所進行大規模且系統性的監視（例如：全城路口AI智慧車牌與人臉監控系統）",
+    "source": "ai_unverified",
+    "created_at": "2026-12-07T03:30:13.678Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "cb88e1f6fc89541c141b4c140152c5fb7639768102fcb0b61d4d90ec07e327c4",
+    "question": "新的PETs中「差分隱私」是系統在不影響整體統計的情況下加入「隨機雜訊」，進行隱私保護的策略。",
+    "options": [
+      "正確",
+      "錯誤"
+    ],
+    "type": "是非",
+    "course": "資料保護驗測機制培訓通識課程",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "正確",
+    "source": "ai_unverified",
+    "created_at": "2026-12-07T03:30:13.679Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "d8997c105053aa6d89370bf99b88450c47867916a18376cd62fa71c2296ebc97",
+    "question": "下列何者非資料生命週期管理之主要階段？",
+    "options": [
+      "產生與蒐集",
+      "資料銷毀",
+      "資料儲存",
+      "資料修正",
+      "整合交換",
+      "保留與封存"
+    ],
+    "type": "單選",
+    "course": "資料保護驗測機制培訓通識課程",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "資料修正",
+    "source": "ai_unverified",
+    "created_at": "2026-12-07T03:30:13.680Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "8ca70770db54e62d538101e1c71c333cb8c8c2f80cc6db50ce9cd51559cc561c",
+    "question": "ISO/IEC 27701的整體目標為「隱私保護計畫與組織風險管理架構一致，並持續改善與優化」。",
+    "options": [
+      "正確",
+      "錯誤"
+    ],
+    "type": "是非",
+    "course": "資料保護驗測機制培訓通識課程",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "正確",
+    "source": "ai_unverified",
+    "created_at": "2026-12-07T03:30:13.681Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "0ea505597c8a23a09f42177773afd60fa81979eab13b78959edde7db99fd118f",
+    "question": "GDPR（General Data Protection Regulation）「未包含」哪一個核心概念？",
+    "options": [
+      "保護資料主體",
+      "風險管理與透明度",
+      "強制執行與罰則",
+      "全球資料強制在地化儲存"
+    ],
+    "type": "單選",
+    "course": "資料保護驗測機制培訓通識課程",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "全球資料強制在地化儲存",
+    "source": "ai_unverified",
+    "created_at": "2026-12-07T03:30:13.682Z",
+    "review_state": "candidate_ready"
+  }
+]
