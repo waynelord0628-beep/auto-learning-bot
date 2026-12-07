@@ -123,17 +123,31 @@
     ],
     "type": "是非",
     "course": "成年監護及輔助宣告職務執行",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-09-21T18:05:14.721Z",
-    "review_state": "candidate_ready",
-    "verify_attempts": 2,
+    "review_state": "source_reviewed",
+    "verify_attempts": 3,
     "verify_policy": "course_first_v2",
-    "verify_after": "2026-11-27T08:20:42.400Z",
-    "verification_status": "insufficient_sources"
+    "verify_after": "2026-12-14T08:20:54.675Z",
+    "verification_status": "source_supported",
+    "service_failures": 0,
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=B0010048",
+          "quote": "鑑定應有精神科專科醫師或具精神科經驗之醫師參與並出具書面報告。"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-07T08:20:41.742Z"
+    },
+    "resolved_answer": "正確"
   },
   {
     "id": "8443652c99474c846ec2d0d162981e9a1f8deeed395a31e2200272afcc1c640c",

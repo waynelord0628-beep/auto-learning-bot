@@ -147080,5 +147080,28 @@
       "model": null,
       "checked_at": "2026-12-07T08:20:03.381Z"
     }
+  },
+  {
+    "question": "鑑定應受監護宣告之人時，應有精神科專科醫師或具精神科經驗之醫師參與並出具書面報告。",
+    "type": "是非",
+    "options": [
+      "正確",
+      "錯誤"
+    ],
+    "course": "成年監護及輔助宣告職務執行",
+    "answer": "正確",
+    "source": "official_source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=B0010048",
+          "quote": "鑑定應有精神科專科醫師或具精神科經驗之醫師參與並出具書面報告。"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-07T08:20:41.742Z"
+    }
   }
 ]
