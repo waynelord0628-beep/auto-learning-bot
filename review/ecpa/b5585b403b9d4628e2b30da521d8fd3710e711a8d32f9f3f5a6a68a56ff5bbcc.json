@@ -176,5 +176,77 @@
     "source": "ai_unverified",
     "created_at": "2026-12-07T04:52:07.062Z",
     "review_state": "candidate_ready"
+  },
+  {
+    "id": "9aae0e238a2223b5d7417e3aec3d9e58b6a75a8a2108a196431ffc837fdf3d71",
+    "question": "採樣作業完畢後，應將現場挖出之棄土回填夯實；?未能完全回填，則應以細砂或細砂及皂土交替灌滿所有鑽孔，並保持工地之清潔及整齊。",
+    "options": [
+      "正確",
+      "錯誤"
+    ],
+    "type": "是非",
+    "course": "土壤與地下水污染整治",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "正確",
+    "source": "ai_unverified",
+    "created_at": "2026-12-07T04:52:45.874Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "b9ed8a46360483778e46f4e23347109fa944a1bb135b0ef8e1c234d7762fb502",
+    "question": "環境場址評估程序分為兩階段：E1527第一階段、E1903第二階段。下列哪些項目是屬於E1903第二階段？",
+    "options": [
+      "對現勘、採樣與檢測結果，解析土壤及地下水潛在污染的原因",
+      "蒐集場址及周遭土地之行政紀錄",
+      "針對可能潛在之污染做細部採樣分析",
+      "進行相關人員訪談"
+    ],
+    "type": "多選",
+    "course": "土壤與地下水污染整治",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": null,
+    "source": "ai_unverified",
+    "created_at": "2026-12-07T04:52:45.877Z",
+    "review_state": "awaiting_multiselect_support"
+  },
+  {
+    "id": "8530223964f2cfbe602d3bd6b5a78c2be784559322128c13d7c2b4a2f7131c88",
+    "question": "有關透過環境檢驗和環境鑑識進行場址調查評估，下列說明何者正確？",
+    "options": [
+      "環境檢驗需運用數種儀器檢驗之資料結果判別",
+      "環境檢驗藉由交叉比對各種環境檢驗方法，運用數種儀器檢驗之資料結果作為環境鑑識之判別基準",
+      "污染場址具有眾多未知變數影響數值檢測結果",
+      "環境鑑識的依據是當前法規對單一化合物訂定之管制標準值"
+    ],
+    "type": "單選",
+    "course": "土壤與地下水污染整治",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": null,
+    "source": "ai_unverified",
+    "created_at": "2026-12-07T04:52:45.878Z",
+    "review_state": "awaiting_candidate"
+  },
+  {
+    "id": "3c0b3d0606ab1687820ad60dc5b500882e9391f6deef4eef92a887f91258a76a",
+    "question": "環境檢驗藉由交叉比對各種環境檢驗方法，運用數種儀器檢驗之資料結果作為環境鑑識之判別基準。",
+    "options": [
+      "正確",
+      "錯誤"
+    ],
+    "type": "是非",
+    "course": "土壤與地下水污染整治",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "正確",
+    "source": "ai_unverified",
+    "created_at": "2026-12-07T04:52:45.879Z",
+    "review_state": "candidate_ready"
   }
 ]
