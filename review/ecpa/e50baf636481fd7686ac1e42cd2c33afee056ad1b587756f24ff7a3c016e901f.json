@@ -412,17 +412,31 @@
     ],
     "type": "單選",
     "course": "消除一切形式種族歧視國際公約(ICERD)法院裁判分析",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "1976年",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-09-28T17:49:06.373Z",
-    "review_state": "candidate_ready",
-    "verify_attempts": 1,
+    "review_state": "source_reviewed",
+    "verify_attempts": 2,
     "verify_policy": "course_first_v2",
-    "verify_after": "2026-10-27T08:41:55.537Z",
-    "verification_status": "insufficient_sources"
+    "verify_after": "2026-12-14T05:20:51.929Z",
+    "verification_status": "source_supported",
+    "service_failures": 0,
+    "source_review": {
+      "answer": "1966年",
+      "sources": [
+        {
+          "url": "https://www.immigration.gov.tw/5385/5388/7178/254174/",
+          "quote": "我國則於1966年3月31日簽署，1970年11月14日批准，1970年12月10日存放，並自1971年1月9日起對我國生效。"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-07T05:20:49.501Z"
+    },
+    "resolved_answer": "1966年"
   },
   {
     "id": "1874ea5c8a78f972dbbb84659c6fe92c5b6fce6b2c40a536e519dfd2acc2811d",
