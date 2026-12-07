@@ -188,5 +188,81 @@
     "source": "ai_unverified",
     "created_at": "2026-12-07T07:20:02.520Z",
     "review_state": "candidate_ready"
+  },
+  {
+    "id": "2bdf249e0dac61631177f72aab47b1a99100fe80c9498b19868c866c779802ae",
+    "question": "當使用 AI 時，若希望減少工作與私人生活的資訊混淆，最適合採取哪一種做法？",
+    "options": [
+      "將所有對話集中在同一個專案，方便 AI 取得完整資訊。",
+      "利用 Projects（專案）功能，依照工作主題與個人生活分別建立獨立空間。",
+      "每次開啟 AI 時，都重新描述所有工作與生活背景。",
+      "刪除所有過往對話，避免 AI 受到先前資訊影響。"
+    ],
+    "type": "單選",
+    "course": "AI Agent 零基礎打造個人工作流",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": null,
+    "source": "ai_unverified",
+    "created_at": "2026-12-07T07:21:25.240Z",
+    "review_state": "awaiting_candidate"
+  },
+  {
+    "id": "65632a5709823d985590329c74eeb41a6f933ce158e318bc222478976d0da388",
+    "question": "企業運用 Agent Skills 建立標準化工作流程時，下列哪一種做法最適當？",
+    "options": [
+      "將任務的執行步驟、品質標準與檢查機制預先定義清楚，讓 AI 依照規範執行並檢查成果。",
+      "只要提供明確的任務目標，就不需要另外定義品質標準。",
+      "讓 AI 每次自行決定執行流程，以避免受到既有規範限制。",
+      "將所有工作流程集中在單一 AI 工具中，避免不同平台之間產生差異。"
+    ],
+    "type": "單選",
+    "course": "AI Agent 零基礎打造個人工作流",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": null,
+    "source": "ai_unverified",
+    "created_at": "2026-12-07T07:21:25.241Z",
+    "review_state": "awaiting_candidate"
+  },
+  {
+    "id": "8bda40342d6287a1baeb7d0704319b7519979f371f2cc96fec4648972bfd833b",
+    "question": "當企業要評估一項工作是否適合交由 AI 協助時，最符合本課程核心觀念的做法是什麼？",
+    "options": [
+      "只要能使用 AI，就應該全面交給 AI 處理。",
+      "先分析實際工作任務，再判斷哪些環節適合 AI、哪些需要人員判斷。",
+      "優先導入最新、功能最多的 AI 工具。",
+      "讓每位員工自行決定工具，不需要統一工作流程。"
+    ],
+    "type": "單選",
+    "course": "AI Agent 零基礎打造個人工作流",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": null,
+    "source": "ai_unverified",
+    "created_at": "2026-12-07T07:21:25.241Z",
+    "review_state": "awaiting_candidate"
+  },
+  {
+    "id": "12fa17c553d7b0c679e48d54fb6a38858c9ddc0aeb93aaab3355dff62d51cd11",
+    "question": "在企業工作流程中，什麼是「資料孤島」所造成的主要問題？",
+    "options": [
+      "AI 工具的運算速度不足，無法快速產出結果。",
+      "資料分散在不同軟體中，導致人員需要反覆下載、複製及貼上資料。",
+      "企業使用的軟體數量太少，無法滿足工作需求。",
+      "AI 無法理解企業內部使用的專業術語。"
+    ],
+    "type": "單選",
+    "course": "AI Agent 零基礎打造個人工作流",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": null,
+    "source": "ai_unverified",
+    "created_at": "2026-12-07T07:21:25.242Z",
+    "review_state": "awaiting_candidate"
   }
 ]
