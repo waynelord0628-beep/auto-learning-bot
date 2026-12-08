@@ -218,5 +218,41 @@
     "source": "ai_unverified",
     "created_at": "2026-12-08T05:49:30.154Z",
     "review_state": "candidate_ready"
+  },
+  {
+    "id": "dd4d0c7f264d3f45f3940f1dbb16eea48a822630e99a538f6c240d07f9c15bfd",
+    "question": "「榮邦計畫 」只是針對邦交國。",
+    "options": [
+      "正確",
+      "錯誤"
+    ],
+    "type": "是非",
+    "course": "國際外交發展趨勢",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "錯誤",
+    "source": "ai_unverified",
+    "created_at": "2026-12-08T05:56:00.756Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "367094ecdad286c2e785642488966b469702ba1a11bb25427f56dab8ef2a1711",
+    "question": "「總合外交」下的經濟外交的新架構，以下哪個是對的？",
+    "options": [
+      "從「固邦」到「榮邦」",
+      "從「固邦」到「拓邦」",
+      "從「拓邦」到「固邦」",
+      "從「榮邦」到「固邦」"
+    ],
+    "type": "單選",
+    "course": "國際外交發展趨勢",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "從「固邦」到「榮邦」",
+    "source": "ai_unverified",
+    "created_at": "2026-12-08T05:56:00.757Z",
+    "review_state": "candidate_ready"
   }
 ]
