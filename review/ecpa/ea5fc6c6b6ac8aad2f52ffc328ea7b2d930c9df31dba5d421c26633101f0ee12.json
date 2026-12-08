@@ -544,7 +544,12 @@
     "candidate_answer": "內部稽核員應具備客觀性與公平性，且稽核結果應向相關管理階層報告",
     "source": "ai_unverified",
     "created_at": "2026-12-08T08:51:57.276Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-15T13:20:29.161Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   },
   {
     "id": "8f74c74036230c6873dc2ae5a30f8ad21812c3921220784cafc11986ce159e41",
