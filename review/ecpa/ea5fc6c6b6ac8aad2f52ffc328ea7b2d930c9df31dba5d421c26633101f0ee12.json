@@ -328,7 +328,12 @@
     "candidate_answer": "將已取代的文件標示為「作廢」，並管制其存取或使用，以防止誤用",
     "source": "ai_unverified",
     "created_at": "2026-12-03T09:27:43.985Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-15T09:21:34.817Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   },
   {
     "id": "9fec41e42d2d7886452c13decc1b0acc6014b491c79a6d5b8e14c51ce266a60c",
