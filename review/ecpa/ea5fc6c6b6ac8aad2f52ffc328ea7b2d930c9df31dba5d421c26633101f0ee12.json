@@ -376,7 +376,12 @@
     "candidate_answer": "ISO/IEC 27001 提供 ISMS 要求事項，定義「做什麼 (What)」與「為何做 (Why)」；ISO/IEC 27002 則闡述「如何做 (How)」",
     "source": "ai_unverified",
     "created_at": "2026-12-03T09:27:43.987Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-15T10:20:54.170Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   },
   {
     "id": "b93731d42f5c8b839e6f5c21da0c81f9ff23bf8de7fad0d369499caabd8232ea",
