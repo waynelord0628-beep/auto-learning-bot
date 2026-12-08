@@ -188,5 +188,62 @@
     "source": "ai_unverified",
     "created_at": "2026-12-08T08:41:21.057Z",
     "review_state": "candidate_ready"
+  },
+  {
+    "id": "65d76832d35aef5e813c6624f0ef3015d69ce9e9f3a7b386ce9a198c4c3529ab",
+    "question": "關於行政機關於受理陳情案件時，下列何者程序為正確？",
+    "options": [
+      "非屬受理機關權責須轉送其他機關，副本應抄送陳情人知悉",
+      "人民之陳情如未附真實姓名者，受理機關應不予受理",
+      "依法得提起訴願之案件，受理陳情機關應代轉受理訴願機關",
+      "人民如以口頭方式為陳情者，不予受理"
+    ],
+    "type": "單選",
+    "course": "民眾陳情案件解析",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": null,
+    "source": "ai_unverified",
+    "created_at": "2026-12-08T08:41:57.966Z",
+    "review_state": "awaiting_candidate"
+  },
+  {
+    "id": "c7a42496120a720a2c771261cfa8058ffcbac0e57123adc6e21b4e3735da50a0",
+    "question": "受理後處理人民陳情案實體處理階段，下列何種程序為錯誤？",
+    "options": [
+      "視需要以電話或書面洽詢案情",
+      "屬於檢舉性質案件，陳情內容及個資應保密",
+      "發現資料不全或有疑義，通知陳情人補陳",
+      "均須辦理會勘或面談釐清案情"
+    ],
+    "type": "單選",
+    "course": "民眾陳情案件解析",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": null,
+    "source": "ai_unverified",
+    "created_at": "2026-12-08T08:41:57.966Z",
+    "review_state": "awaiting_candidate"
+  },
+  {
+    "id": "a4e07b8a919f1f607397bf79b8a24b4fd8d0044a2d0f0699147b85df25993850",
+    "question": "民眾常透過1999專線通報路不平案件，該訴求屬於陳情哪項範疇？",
+    "options": [
+      "行政興革之建議",
+      "行政法令之查詢",
+      "行政違失之舉發",
+      "行政權益之維護"
+    ],
+    "type": "單選",
+    "course": "民眾陳情案件解析",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": null,
+    "source": "ai_unverified",
+    "created_at": "2026-12-08T08:41:57.967Z",
+    "review_state": "awaiting_candidate"
   }
 ]
