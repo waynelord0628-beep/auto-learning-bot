@@ -16,7 +16,12 @@
     "candidate_answer": "組織應定義並套用風險評鑑過程及風險準則，並保留相關文件化資訊；可使用程序書、制度文件或其他適當形式承載",
     "source": "ai_unverified",
     "created_at": "2026-12-03T09:27:04.712Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-15T04:21:04.703Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   },
   {
     "id": "4c50de3392232a795aa456523f0892b2ea4acc576c3f482ce23cde3264ed31a5",
