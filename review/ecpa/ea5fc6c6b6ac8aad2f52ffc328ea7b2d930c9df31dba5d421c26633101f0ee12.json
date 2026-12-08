@@ -40,7 +40,12 @@
     "candidate_answer": "與持續改善機會及任何對 ISMS 變更需要的相關決策",
     "source": "ai_unverified",
     "created_at": "2026-12-03T09:27:04.735Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-15T04:21:31.213Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   },
   {
     "id": "59ce907aeb141e4563a040ebbe3e8ec4a6a2a420b99b98b789e777b872316c64",
