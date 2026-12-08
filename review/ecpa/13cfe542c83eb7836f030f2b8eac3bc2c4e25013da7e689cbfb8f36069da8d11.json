@@ -264,5 +264,24 @@
     "source": "ai_unverified",
     "created_at": "2026-12-08T05:43:08.469Z",
     "review_state": "awaiting_candidate"
+  },
+  {
+    "id": "5a80294ff3b5d2680a06fe9d2bf891d919fdbdcff008f05d30e905cfb59e406b",
+    "question": "我國公共債務法規定之中央政府公共債務，包括下列何項規範？",
+    "options": [
+      "每年舉債下限",
+      "每年還本下限",
+      "累積未償債務餘額下限",
+      "每年還本上限"
+    ],
+    "type": "單選",
+    "course": "預算與經費執行",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "每年還本上限",
+    "source": "ai_unverified",
+    "created_at": "2026-12-08T05:51:28.736Z",
+    "review_state": "candidate_ready"
   }
 ]
