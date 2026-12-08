@@ -22,5 +22,195 @@
     "verify_after": "2026-11-27T01:35:56.838Z",
     "verification_status": "service_error",
     "service_failures": 1
+  },
+  {
+    "id": "136f465b8d59c097b032a21e6a6237061ca1776200a5da13d233a31b2080ccba",
+    "question": "信件最後問候對方的方式，與收信者熟識的情形下，要使用何種表達方式?",
+    "options": [
+      "Yours sincerely,",
+      "Yours respectfully,",
+      "Best regards,",
+      "Cheers,"
+    ],
+    "type": "單選",
+    "course": "公務實用英語（職務篇）-公務書信",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "Best regards,",
+    "source": "ai_unverified",
+    "created_at": "2026-12-08T06:32:59.338Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "f18fa13caa79dde0bfecca703ccc315889b49af8facb6d013e3b34cf4a6fabb4",
+    "question": "下列哪種主旨的寫法容易被當成垃圾郵件?",
+    "options": [
+      "Hello, my new friend",
+      "Event Invitation for Director Liu",
+      "Meeting Appointment: December 15th, 10:30 a.m.",
+      "Smart City Mayors’ Summit on May 8th"
+    ],
+    "type": "單選",
+    "course": "公務實用英語（職務篇）-公務書信",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "Hello, my new friend",
+    "source": "ai_unverified",
+    "created_at": "2026-12-08T06:32:59.339Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "be4ae3d11e2ebb5c594a039a00223d3df6a13be481434bf14de7f457bc56a0cd",
+    "question": "以下書信目的寫法最不適切?",
+    "options": [
+      "I am writing to inform you that we will participate in the annual modern art exhibition this December.",
+      "I am writing to tell you that we will have a trip to New Zealand next year.",
+      "I am writing about the meeting appointment on July 20 th, 10 a.m.",
+      "I want to have a meeting."
+    ],
+    "type": "單選",
+    "course": "公務實用英語（職務篇）-公務書信",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "I want to have a meeting.",
+    "source": "ai_unverified",
+    "created_at": "2026-12-08T06:32:59.340Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "ebdd8a5a8895f57cda08a531f8daf689bb950590835894e62c086388b20fab45",
+    "question": "關於信件招呼語的使用，如果知道女性收信人的婚姻狀況，確認對方未婚，要用?",
+    "options": [
+      "Miss",
+      "Mrs.",
+      "Mr.",
+      "Madam"
+    ],
+    "type": "單選",
+    "course": "公務實用英語（職務篇）-公務書信",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "Miss",
+    "source": "ai_unverified",
+    "created_at": "2026-12-08T06:32:59.340Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "313658268a964ac0b35101cb46ebacf4a17d700805a0db0301d30d5a8a5059e4",
+    "question": "「目的」係敘明寫信用意，如提出邀請、資訊告知、洽詢業務等，何者非正確用法?",
+    "options": [
+      "Thank you for your assistance.",
+      "I am writing in reference to……",
+      "I am writing about……",
+      "I am writing regarding ……"
+    ],
+    "type": "單選",
+    "course": "公務實用英語（職務篇）-公務書信",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "Thank you for your assistance.",
+    "source": "ai_unverified",
+    "created_at": "2026-12-08T06:32:59.341Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "b7e62f5c7f651525616234deeb526f1a6ad127f9d2807c54311f0d859df92e98",
+    "question": "信件最後問候對方的方式，如果信件一開頭有指明給特定人，但並不熟識的表達方式為何?",
+    "options": [
+      "Best wishes,",
+      "Yours sincerely,",
+      "Best regards,",
+      "Best,"
+    ],
+    "type": "單選",
+    "course": "公務實用英語（職務篇）-公務書信",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "Yours sincerely,",
+    "source": "ai_unverified",
+    "created_at": "2026-12-08T06:32:59.342Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "ea9f1818890cd3393b08ab646743a0f952330c058b554a841e4509c7c6ede42e",
+    "question": "收信愉快的英語表達方式為何?",
+    "options": [
+      "I hope you enjoy your vacation.",
+      "Have a nice weekend.",
+      "I hope this email finds you well.",
+      "I hope this card finds you in better health."
+    ],
+    "type": "單選",
+    "course": "公務實用英語（職務篇）-公務書信",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "I hope this email finds you well.",
+    "source": "ai_unverified",
+    "created_at": "2026-12-08T06:32:59.342Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "8d3c636fc7ede5ac9978ae5ae91d01cf1eb161d9eebdb05b7175871b3edbe8e7",
+    "question": "信件結尾期待對方回覆，下列何者較不合適?",
+    "options": [
+      "I look forward to your reply.",
+      "I look forward to hearing from you.",
+      "I look forward to hearing from you as soon as possible.",
+      "I am looking forward to hearing from you at your earliest convenience."
+    ],
+    "type": "單選",
+    "course": "公務實用英語（職務篇）-公務書信",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "I look forward to hearing from you as soon as possible.",
+    "source": "ai_unverified",
+    "created_at": "2026-12-08T06:32:59.343Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "7691b0c70c634c22e45a3d65a5209825f328f6fe6ba9432176a46007f80ed70f",
+    "question": "信件結尾期待對方回覆，下列何者較為適切?",
+    "options": [
+      "I look forward to your reply asap.",
+      "I hope you will reply my email tomorrow.",
+      "I look forward to hearing from you by next Monday.",
+      "I look forward to your reply."
+    ],
+    "type": "單選",
+    "course": "公務實用英語（職務篇）-公務書信",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "I look forward to hearing from you by next Monday.",
+    "source": "ai_unverified",
+    "created_at": "2026-12-08T06:32:59.343Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "79d586e74612d78d608da2eb60f39feaac3476428c175e5f7fddef75ba115ed0",
+    "question": "信件開頭招呼語的使用，如不認識對方，可使用?",
+    "options": [
+      "Hello there",
+      "Dear friend",
+      "My dear fellows",
+      "Dear Sir or Madam"
+    ],
+    "type": "單選",
+    "course": "公務實用英語（職務篇）-公務書信",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "Dear Sir or Madam",
+    "source": "ai_unverified",
+    "created_at": "2026-12-08T06:32:59.344Z",
+    "review_state": "candidate_ready"
   }
 ]
