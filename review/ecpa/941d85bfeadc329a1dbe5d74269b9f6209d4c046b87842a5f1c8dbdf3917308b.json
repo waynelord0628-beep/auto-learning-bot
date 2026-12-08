@@ -212,5 +212,43 @@
     "source": "ai_unverified",
     "created_at": "2026-12-08T06:32:59.344Z",
     "review_state": "candidate_ready"
+  },
+  {
+    "id": "c9fbc1daf0fe15464eb5a6a372fdac88c57c54d71fd21dcca5b01a79da0d08af",
+    "question": "以下何者為表達感激的方式?",
+    "options": [
+      "I know nothing about…..",
+      "I would be grateful if……",
+      "I apologize for……",
+      "I am writing to enquire……"
+    ],
+    "type": "單選",
+    "course": "公務實用英語（職務篇）-公務書信",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "I would be grateful if……",
+    "source": "ai_unverified",
+    "created_at": "2026-12-08T06:33:45.321Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "1e8f73de0e036e6d65939276fe01c31770aedab86bd5d8b997d280c8bec12608",
+    "question": "關於信件招呼語的使用，如果不知道女性收信人的婚姻狀況，要用?",
+    "options": [
+      "Miss",
+      "Mrs.",
+      "Ms.",
+      "Mr."
+    ],
+    "type": "單選",
+    "course": "公務實用英語（職務篇）-公務書信",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "Ms.",
+    "source": "ai_unverified",
+    "created_at": "2026-12-08T06:33:45.322Z",
+    "review_state": "candidate_ready"
   }
 ]
