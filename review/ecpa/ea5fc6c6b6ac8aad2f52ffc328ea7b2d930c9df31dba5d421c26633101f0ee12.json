@@ -400,7 +400,12 @@
     "candidate_answer": "導入新型自動化防護工具（如 SOAR 或新一代雲端架構），在降低人力負擔的同時提升防禦敏捷度，即屬於資安機會的範例",
     "source": "ai_unverified",
     "created_at": "2026-12-03T09:27:43.990Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-15T10:21:23.418Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   },
   {
     "id": "fbde2516d4302d02cd7074ef2aee270a15f04c12e8a1bd8278216b3ba6acb078",
