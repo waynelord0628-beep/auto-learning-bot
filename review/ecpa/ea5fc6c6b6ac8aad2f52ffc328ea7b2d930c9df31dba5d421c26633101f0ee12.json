@@ -496,7 +496,12 @@
     "candidate_answer": "完整性 (Integrity)",
     "source": "ai_unverified",
     "created_at": "2026-12-03T09:28:21.535Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-15T12:20:47.481Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   },
   {
     "id": "a340195495c32c1a6250aefbc6a2436a5247041a747aa3467602842b466bca42",
