@@ -304,7 +304,12 @@
     "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-03T09:27:43.982Z",
-    "review_state": "awaiting_candidate"
+    "review_state": "awaiting_candidate",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-15T09:20:59.908Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   },
   {
     "id": "84684c2f747bb4c1454460734f2182effedf38fd57018b57d4b748ce696753ae",
