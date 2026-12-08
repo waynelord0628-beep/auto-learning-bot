@@ -352,7 +352,12 @@
     "candidate_answer": "所有資安目標必須以固定的 5W1H 英文縮寫對應，且不得使用其他形式呈現",
     "source": "ai_unverified",
     "created_at": "2026-12-03T09:27:43.986Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-15T10:20:27.488Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   },
   {
     "id": "730c680c1191a82d11e66938c40dc678337bd43e53051ac3265d87198ab042c0",
