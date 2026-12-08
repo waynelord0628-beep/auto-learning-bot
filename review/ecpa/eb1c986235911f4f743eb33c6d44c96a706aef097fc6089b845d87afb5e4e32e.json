@@ -1,0 +1,97 @@
+[
+  {
+    "id": "2ddf412f988ecc5e371dec10c0c26fb8c70df6c9bd26c5060975e2db4e00cc19",
+    "question": "使用者在享受生成式 AI 帶來的便利時，必須同時思考潛在風險與對策，使用者可以依照哪四個原則選擇平台？",
+    "options": [
+      "速度、免費、多功能、高智慧。",
+      "記憶、理解、學習、推理。",
+      "隱私、公平與包容、安全與保障、透明度與控制。",
+      "準確度、即時性、多樣性、專業性。"
+    ],
+    "type": "單選",
+    "course": "AI風險與負責任使用",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "隱私、公平與包容、安全與保障、透明度與控制。",
+    "source": "ai_unverified",
+    "created_at": "2026-12-08T03:13:58.222Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "4756e35c6f95df25fb0ff060338d21ab1a49d66836f10ff88d4916c527054031",
+    "question": "根據 2023 年 GPT-4 技術報告的量化數據，ChatGPT 對內容生成工作帶來了哪些具體的影響？",
+    "options": [
+      "生產力提昇 19.8%，工作品質提昇 37%。",
+      "生產力提昇 37%（工時減少 37％），工作品質提昇 19.8%。",
+      "企業用 AI 撰寫報告節省 19.8% 時間。",
+      "生產力與工作品質提昇皆超過 50%。"
+    ],
+    "type": "單選",
+    "course": "AI風險與負責任使用",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "生產力提昇 19.8%，工作品質提昇 37%。",
+    "source": "ai_unverified",
+    "created_at": "2026-12-08T03:13:58.242Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "bc6f835d8dbd45df1e78328b6542f875cde1f970173d2303e0e4971d5d54c5bc",
+    "question": "大型語言模型 (LLM，Large Language Model) 是生成式 AI（Generative AI）的核心技術之一，它的專門功能是什麼？",
+    "options": [
+      "模仿人類的規劃、推理與對話等能力。",
+      "專門負責創作產生新的內容，例如畫圖、做影片。",
+      "專門「讀懂文字 → 生成文字」。",
+      "扮演掃地機器人，規劃最優化路線。"
+    ],
+    "type": "單選",
+    "course": "AI風險與負責任使用",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "專門「讀懂文字 → 生成文字」。",
+    "source": "ai_unverified",
+    "created_at": "2026-12-08T03:13:58.244Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "88232ce91333d0fd2a472138bd48f8f230fd49714b109d00fc4450c58f923da3",
+    "question": "根據資料所述，生成式 AI（LLM）的運作原理最接近下列哪種說法，也是導致其產生「幻覺」的原因？",
+    "options": [
+      "透過理解力，對輸入的文字進行意義分析並提供完美的知識。",
+      "是一種猜字遊戲，根據機率最高的選項來預測和接續內容。",
+      "依靠系統偵測，能夠自動過濾所有訓練資料中的偏見與錯誤。",
+      "具有超高的聰明度，能夠處理 95% 的人類工作。"
+    ],
+    "type": "單選",
+    "course": "AI風險與負責任使用",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "是一種猜字遊戲，根據機率最高的選項來預測和接續內容。",
+    "source": "ai_unverified",
+    "created_at": "2026-12-08T03:13:58.245Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "f643af76a84e3d24066a83ff23af46da8d3f74846b6ba310d239383cd1b8e00b",
+    "question": "根據公務人員使用生成式 AI 的指導原則，關於機敏文件的處理方式，下列何者正確？",
+    "options": [
+      "機敏文件應使用生成式 AI 輔助撰寫，以提升效率。",
+      "機敏文件可使用生成式 AI 撰寫，但必須標註 AI 生成出處。",
+      "機敏文件應由公務人員親自撰寫，禁止使用生成式 AI。",
+      "公務人員可使用生成式 AI 產生機敏文件，但事後必須找專家確認。"
+    ],
+    "type": "單選",
+    "course": "AI風險與負責任使用",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "機敏文件應由公務人員親自撰寫，禁止使用生成式 AI。",
+    "source": "ai_unverified",
+    "created_at": "2026-12-08T03:13:58.246Z",
+    "review_state": "candidate_ready"
+  }
+]
