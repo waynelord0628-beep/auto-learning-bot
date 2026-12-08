@@ -640,6 +640,11 @@
     "candidate_answer": "管理階層審查紀錄及相關決議，並可搭配資源核准、績效指標或訪談紀錄交叉驗證",
     "source": "ai_unverified",
     "created_at": "2026-12-08T08:51:57.284Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-15T15:20:33.960Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   }
 ]
