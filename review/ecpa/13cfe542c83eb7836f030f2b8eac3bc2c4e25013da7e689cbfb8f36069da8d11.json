@@ -188,5 +188,43 @@
     "source": "ai_unverified",
     "created_at": "2026-12-08T05:42:00.547Z",
     "review_state": "candidate_ready"
+  },
+  {
+    "id": "9bf7e9c3639cfa71c930469d0bb12f274d91c178fddc936b17885dbe31aa7491",
+    "question": "總預算依階段分類，下列何者不屬於此分類？",
+    "options": [
+      "概算",
+      "預算案",
+      "分配預算",
+      "特別預算"
+    ],
+    "type": "單選",
+    "course": "預算與經費執行",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "特別預算",
+    "source": "ai_unverified",
+    "created_at": "2026-12-08T05:42:39.204Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "ae6f414a92216ad0ba4859b4c4ba53529640057e803a27d9b414e318d75eb5cf",
+    "question": "○○部編列預算辦理政策宣導，下列敘述何者正確？",
+    "options": [
+      "得置入性行銷",
+      "應置入性行銷",
+      "得標示廣告",
+      "應標示廣告"
+    ],
+    "type": "單選",
+    "course": "預算與經費執行",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "應標示廣告",
+    "source": "ai_unverified",
+    "created_at": "2026-12-08T05:42:39.206Z",
+    "review_state": "candidate_ready"
   }
 ]
