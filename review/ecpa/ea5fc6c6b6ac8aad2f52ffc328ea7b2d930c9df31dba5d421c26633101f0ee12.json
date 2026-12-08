@@ -568,7 +568,12 @@
     "candidate_answer": "風險處理計畫 (RTP)、實際執行證據、適用性聲明書 (SoA)",
     "source": "ai_unverified",
     "created_at": "2026-12-08T08:51:57.278Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-15T13:20:45.984Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   },
   {
     "id": "5369ed170e64b36fac68676b443c303c3821c0e15668b9c6d675bc0567b09cee",
