@@ -476,5 +476,100 @@
     "source": "ai_unverified",
     "created_at": "2026-12-03T09:28:21.538Z",
     "review_state": "candidate_ready"
+  },
+  {
+    "id": "9943205d2d5e2b65e7c20dc303dd2a5edd019b403301309df5a164a8ac11517e",
+    "question": "依據第 9.2 節「內部稽核」的要求，下列關於內部稽核之敘述何者完全符合標準？",
+    "options": [
+      "內部稽核員應具備客觀性與公平性，且稽核結果應向相關管理階層報告",
+      "為節省成本，各部門主管應直接負責稽核自己部門設計的控制措施",
+      "內部稽核只需口頭詢問，不需建立任何稽核計畫或留下紀錄",
+      "內部稽核的唯一目的在於找出同仁疏失並進行考績懲處"
+    ],
+    "type": "單選",
+    "course": "ISO/IEC 27001導入與控制措施概要",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "內部稽核員應具備客觀性與公平性，且稽核結果應向相關管理階層報告",
+    "source": "ai_unverified",
+    "created_at": "2026-12-08T08:51:57.276Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "8f74c74036230c6873dc2ae5a30f8ad21812c3921220784cafc11986ce159e41",
+    "question": "稽核員在查核「第 8.3 節資安風險處理」的落實情況時，主要是藉由哪三者的相互比對，以確認其一致性與符合性？",
+    "options": [
+      "預算清單、採購發票、廠商收據",
+      "風險處理計畫 (RTP)、實際執行證據、適用性聲明書 (SoA)",
+      "組織全景分析表、員工履歷表、差勤表",
+      "外部威脅情報、防毒軟體清單、伺服器規格書"
+    ],
+    "type": "單選",
+    "course": "ISO/IEC 27001導入與控制措施概要",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "風險處理計畫 (RTP)、實際執行證據、適用性聲明書 (SoA)",
+    "source": "ai_unverified",
+    "created_at": "2026-12-08T08:51:57.278Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "5369ed170e64b36fac68676b443c303c3821c0e15668b9c6d675bc0567b09cee",
+    "question": "當內部伺服器需要與外部第三方服務（如 Google OAuth）進行身分認證時，若直接在防火牆對外開放連線會面臨動態 IP 變動問題；使用「正向代理 (Forward Proxy)」的解決方案具備何種特性？",
+    "options": [
+      "以單一安全出口收攏外連流量，並在 Proxy 上設定特定網域名稱 (FQDN) 白名單集中控管",
+      "讓各台內部主機各自設定定時撥接以更換 IP",
+      "將伺服器直接放置於公網 DMZ 區而不透過任何代理",
+      "強制關閉所有對外驗證功能，改以紙本審核代替"
+    ],
+    "type": "單選",
+    "course": "ISO/IEC 27001導入與控制措施概要",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "以單一安全出口收攏外連流量，並在 Proxy 上設定特定網域名稱 (FQDN) 白名單集中控管",
+    "source": "ai_unverified",
+    "created_at": "2026-12-08T08:51:57.280Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "6495e325e776bd0f8759365a7497f585d25c71c31261bd59880d29c85545a7c5",
+    "question": "在落實 ISO/IEC 27001「4.1 瞭解組織及其全景」時，下列何者屬於機關面臨的「內部議題 (Internal Issues)」？",
+    "options": [
+      "《資通安全管理法》與《個人資料保護法》之法規遵循",
+      "來自敵對國家的持續性威脅 (APT)",
+      "公眾對電子化服務高可用性的期望",
+      "內部年度預算限制與難以更新的舊有系統 (Legacy System)"
+    ],
+    "type": "單選",
+    "course": "ISO/IEC 27001導入與控制措施概要",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "內部年度預算限制與難以更新的舊有系統 (Legacy System)",
+    "source": "ai_unverified",
+    "created_at": "2026-12-08T08:51:57.284Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "a750c81b5cbb7311e5fc4f8cfb2b06085b5fe59cf96dec4e4bfa94023a6939cc",
+    "question": "在 ISO/IEC 27001:2022 第 5.1 節「領導與承諾」的查核中，下列何者是可用來佐證最高管理階層履行領導承諾的客觀證據範例？",
+    "options": [
+      "基層工程師的日常系統操作日誌",
+      "未經核准且與 ISMS 無關的私人備忘錄",
+      "管理階層審查紀錄及相關決議，並可搭配資源核准、績效指標或訪談紀錄交叉驗證",
+      "未經管理階層審閱的外部新聞剪報"
+    ],
+    "type": "單選",
+    "course": "ISO/IEC 27001導入與控制措施概要",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "管理階層審查紀錄及相關決議，並可搭配資源核准、績效指標或訪談紀錄交叉驗證",
+    "source": "ai_unverified",
+    "created_at": "2026-12-08T08:51:57.284Z",
+    "review_state": "candidate_ready"
   }
 ]
