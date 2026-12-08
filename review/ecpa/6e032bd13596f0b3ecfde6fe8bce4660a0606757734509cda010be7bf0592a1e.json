@@ -182,5 +182,41 @@
     "source": "ai_unverified",
     "created_at": "2026-12-08T05:48:57.024Z",
     "review_state": "candidate_ready"
+  },
+  {
+    "id": "6b54b89e0129e3a47c4758573bed2569dc97df34a4cfb9c903650ec96bf60917",
+    "question": "1971年聯合國大會第2758號決議有提到臺灣？",
+    "options": [
+      "正確",
+      "錯誤"
+    ],
+    "type": "是非",
+    "course": "國際外交發展趨勢",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "錯誤",
+    "source": "ai_unverified",
+    "created_at": "2026-12-08T05:49:30.153Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "21387f0954cb008a79a9650ed8f8e9e757b8d19a7cf438a204992cc83ec479b6",
+    "question": "臺灣爭取參與「跨太平洋夥伴全面進步協定」，它的英文簡稱是？",
+    "options": [
+      "CPTPP",
+      "TPP",
+      "RCEP",
+      "APP"
+    ],
+    "type": "單選",
+    "course": "國際外交發展趨勢",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "CPTPP",
+    "source": "ai_unverified",
+    "created_at": "2026-12-08T05:49:30.154Z",
+    "review_state": "candidate_ready"
   }
 ]
