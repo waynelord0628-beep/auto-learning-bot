@@ -282,7 +282,12 @@
     "candidate_answer": "使用 Secret Manager 或 Key Vault 集中管理並定期輪換",
     "source": "ai_unverified",
     "created_at": "2026-12-03T09:11:30.722Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-16T13:21:42.868Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   },
   {
     "id": "bf14d385148b269595c54d03f2fc899a11182e0f7aa2094beda1c82f57cb3354",
