@@ -147368,5 +147368,30 @@
       "model": null,
       "checked_at": "2026-12-07T15:20:49.748Z"
     }
+  },
+  {
+    "question": "我國疾管署公告的實驗室生物風險管理規範及實施指引，目前為第幾版？",
+    "type": "單選",
+    "options": [
+      "第一版",
+      "第二版",
+      "第三版",
+      "以上皆非"
+    ],
+    "course": "實驗室導入生物風險管理系統經驗分享",
+    "answer": "第二版",
+    "source": "official_source_reviewed",
+    "source_review": {
+      "answer": "第二版",
+      "sources": [
+        {
+          "url": "https://www.cdc.gov.tw/Category/Page/K2bESYdqwb3y0a0YTkIVSg",
+          "quote": "實驗室生物風險管理規範及實施指引(第二版)111.01.27.pdf"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-09T03:21:19.840Z"
+    }
   }
 ]

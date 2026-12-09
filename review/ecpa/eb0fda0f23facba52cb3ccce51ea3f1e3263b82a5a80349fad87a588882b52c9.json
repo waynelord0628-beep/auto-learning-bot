@@ -218,13 +218,31 @@
     ],
     "type": "單選",
     "course": "實驗室導入生物風險管理系統經驗分享",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "第三版",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-13T07:59:41.171Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-16T03:21:23.188Z",
+    "verification_status": "source_supported",
+    "service_failures": 0,
+    "source_review": {
+      "answer": "第二版",
+      "sources": [
+        {
+          "url": "https://www.cdc.gov.tw/Category/Page/K2bESYdqwb3y0a0YTkIVSg",
+          "quote": "實驗室生物風險管理規範及實施指引(第二版)111.01.27.pdf"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-09T03:21:19.840Z"
+    },
+    "resolved_answer": "第二版"
   },
   {
     "id": "a8fc0cb0556a485d89a80e74956e8a74f13a028361c5287af6c524f2687a48f9",
