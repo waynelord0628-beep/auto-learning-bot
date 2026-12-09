@@ -147842,5 +147842,30 @@
       "model": "gpt-6-luna",
       "checked_at": "2026-12-09T10:20:07.906Z"
     }
+  },
+  {
+    "question": "某機關全面採用 SaaS 郵件服務後，資安人員認為所有安全責任都已交給供應商。依責任共擔模型，哪一項最需要由使用單位持續管理？",
+    "type": "單選",
+    "options": [
+      "雲端機房消防設備",
+      "SaaS 底層虛擬化平台",
+      "使用者帳號、資料與存取權限",
+      "供應商硬體設備汰換"
+    ],
+    "course": "雲端技術與安全應用",
+    "answer": "使用者帳號、資料與存取權限",
+    "source": "official_source_reviewed",
+    "source_review": {
+      "answer": "使用者帳號、資料與存取權限",
+      "sources": [
+        {
+          "url": "https://learn.microsoft.com/en-us/azure/security/fundamentals/shared-responsibility",
+          "quote": "Accounts - You're responsible for managing user accounts, including creating, managing, and removing user access."
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-09T11:20:02.864Z"
+    }
   }
 ]

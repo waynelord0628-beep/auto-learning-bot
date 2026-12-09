@@ -95,13 +95,31 @@
     ],
     "type": "單選",
     "course": "雲端技術與安全應用",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "使用者帳號、資料與存取權限",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-03T09:10:40.976Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-16T11:20:16.136Z",
+    "verification_status": "source_supported",
+    "service_failures": 0,
+    "source_review": {
+      "answer": "使用者帳號、資料與存取權限",
+      "sources": [
+        {
+          "url": "https://learn.microsoft.com/en-us/azure/security/fundamentals/shared-responsibility",
+          "quote": "Accounts - You're responsible for managing user accounts, including creating, managing, and removing user access."
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-09T11:20:02.864Z"
+    },
+    "resolved_answer": "使用者帳號、資料與存取權限"
   },
   {
     "id": "d1f318df010919b0785ee9686ecc0693dda7419ef7af7a842fe2de441ca47704",
