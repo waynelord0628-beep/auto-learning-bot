@@ -10,13 +10,31 @@
     ],
     "type": "單選",
     "course": "AI風險與負責任使用",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "隱私、公平與包容、安全與保障、透明度與控制。",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-08T03:13:58.222Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-16T09:20:22.870Z",
+    "verification_status": "source_supported",
+    "service_failures": 0,
+    "source_review": {
+      "answer": "隱私、公平與包容、安全與保障、透明度與控制。",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2026/02/aiee_27.html",
+          "title": "「AI風險與負責任使用」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-09T09:20:18.342Z"
+    },
+    "resolved_answer": "隱私、公平與包容、安全與保障、透明度與控制。"
   },
   {
     "id": "4756e35c6f95df25fb0ff060338d21ab1a49d66836f10ff88d4916c527054031",
@@ -29,13 +47,27 @@
     ],
     "type": "單選",
     "course": "AI風險與負責任使用",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "生產力提昇 19.8%，工作品質提昇 37%。",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-08T03:13:58.242Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "生產力提昇 37%（工時減少 37％），工作品質提昇 19.8%。",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2026/02/aiee_27.html",
+          "title": "「AI風險與負責任使用」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-09T09:20:18.932Z"
+    },
+    "resolved_answer": "生產力提昇 37%（工時減少 37％），工作品質提昇 19.8%。",
+    "verification_status": "source_supported"
   },
   {
     "id": "bc6f835d8dbd45df1e78328b6542f875cde1f970173d2303e0e4971d5d54c5bc",
@@ -48,13 +80,27 @@
     ],
     "type": "單選",
     "course": "AI風險與負責任使用",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "專門「讀懂文字 → 生成文字」。",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-08T03:13:58.244Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "專門「讀懂文字 → 生成文字」。",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2026/02/aiee_27.html",
+          "title": "「AI風險與負責任使用」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-09T09:20:19.510Z"
+    },
+    "resolved_answer": "專門「讀懂文字 → 生成文字」。",
+    "verification_status": "source_supported"
   },
   {
     "id": "88232ce91333d0fd2a472138bd48f8f230fd49714b109d00fc4450c58f923da3",
@@ -67,13 +113,27 @@
     ],
     "type": "單選",
     "course": "AI風險與負責任使用",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "是一種猜字遊戲，根據機率最高的選項來預測和接續內容。",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-08T03:13:58.245Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "是一種猜字遊戲，根據機率最高的選項來預測和接續內容。",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2026/02/aiee_27.html",
+          "title": "「AI風險與負責任使用」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-09T09:20:20.177Z"
+    },
+    "resolved_answer": "是一種猜字遊戲，根據機率最高的選項來預測和接續內容。",
+    "verification_status": "source_supported"
   },
   {
     "id": "f643af76a84e3d24066a83ff23af46da8d3f74846b6ba310d239383cd1b8e00b",
@@ -86,12 +146,26 @@
     ],
     "type": "單選",
     "course": "AI風險與負責任使用",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "機敏文件應由公務人員親自撰寫，禁止使用生成式 AI。",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-08T03:13:58.246Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "機敏文件應由公務人員親自撰寫，禁止使用生成式 AI。",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2026/02/aiee_27.html",
+          "title": "「AI風險與負責任使用」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-09T09:20:21.030Z"
+    },
+    "resolved_answer": "機敏文件應由公務人員親自撰寫，禁止使用生成式 AI。",
+    "verification_status": "source_supported"
   }
 ]
