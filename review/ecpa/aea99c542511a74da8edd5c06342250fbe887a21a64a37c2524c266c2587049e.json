@@ -188,5 +188,81 @@
     "source": "ai_unverified",
     "created_at": "2026-12-09T05:48:50.124Z",
     "review_state": "candidate_ready"
+  },
+  {
+    "id": "8a4ebe9c9e55695df47dc9c9da19dfd65cc71b4b7039070bd8cf13e8c14ca254",
+    "question": "聯合國訂定的「國際移民日」是每年的哪一天？",
+    "options": [
+      "1月1日",
+      "6月18日",
+      "10月10日",
+      "12月18日"
+    ],
+    "type": "單選",
+    "course": "多元族群與文化發展",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "12月18日",
+    "source": "ai_unverified",
+    "created_at": "2026-12-09T05:49:16.498Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "b166dfb88c2fed47449a616c21031ac9f51354ec7d199b96e9ab35ea4dabc576",
+    "question": "多元文化素養係指下列何者？",
+    "options": [
+      "僅指語言溝通能力",
+      "包含多元文化認知、情意與技能",
+      "著重於單一主流文化的深入理解",
+      "強調經濟能力的提升"
+    ],
+    "type": "單選",
+    "course": "多元族群與文化發展",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "包含多元文化認知、情意與技能",
+    "source": "ai_unverified",
+    "created_at": "2026-12-09T05:49:16.499Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "7bdca4d3cc0544adef35e16ee9e32dfa880c4748646fcb1386c7c7bd650d8493",
+    "question": "檢視語言課程的多元文化觀，宜強調下列何者？",
+    "options": [
+      "應揚棄方言，統一使用標準官方語言",
+      "應翻轉語言位階，肯定母語價值，培養多語人才",
+      "應鼓勵學習正統英語，避免地方口音",
+      "學習外語應以取代母語為目標"
+    ],
+    "type": "單選",
+    "course": "多元族群與文化發展",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "應翻轉語言位階，肯定母語價值，培養多語人才",
+    "source": "ai_unverified",
+    "created_at": "2026-12-09T05:49:16.499Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "71b2ee198b643200c80d1d2f68229626c69fb5234652752e094ef057d96fc4c0",
+    "question": "下列何者是國際移民的類型？",
+    "options": [
+      "經濟性移民",
+      "宗教朝聖移民",
+      "文化交流移民",
+      "學術研究移民"
+    ],
+    "type": "單選",
+    "course": "多元族群與文化發展",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "經濟性移民",
+    "source": "ai_unverified",
+    "created_at": "2026-12-09T05:49:16.500Z",
+    "review_state": "candidate_ready"
   }
 ]
