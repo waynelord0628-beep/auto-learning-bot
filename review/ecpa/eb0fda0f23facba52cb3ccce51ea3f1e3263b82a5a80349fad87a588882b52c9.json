@@ -309,7 +309,12 @@
     "candidate_answer": "副院長",
     "source": "ai_unverified",
     "created_at": "2026-11-13T08:00:21.157Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-16T04:20:45.765Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   },
   {
     "id": "f00ba8d164bd69bf120716912de4f18989c741b9f79c9a3467f238e3ee61aece",
