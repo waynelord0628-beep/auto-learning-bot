@@ -285,7 +285,12 @@
     "candidate_answer": "以上皆相關",
     "source": "ai_unverified",
     "created_at": "2026-11-13T08:00:21.157Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-16T04:20:25.985Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   },
   {
     "id": "a761a341e5842c5a897c83ac5fb1ca085b4ce16356c615bc24c3d4b23c0fe1d9",
