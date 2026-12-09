@@ -64,7 +64,12 @@
     "candidate_answer": "structure",
     "source": "ai_unverified",
     "created_at": "2026-11-13T07:59:41.169Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-16T00:21:08.421Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   },
   {
     "id": "5a8ff0acca3706be861c9061e1e7e3662c3a6d50e69094eb2cdfbe59d5322723",
