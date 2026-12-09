@@ -10,13 +10,31 @@
     ],
     "type": "單選",
     "course": "雲端技術與安全應用",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "雲端設定錯誤",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-03T09:10:40.973Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-16T10:20:19.775Z",
+    "verification_status": "source_supported",
+    "service_failures": 0,
+    "source_review": {
+      "answer": "雲端設定錯誤",
+      "sources": [
+        {
+          "url": "https://material.nics.nat.gov.tw/material/high-availability/public-cloud-security-compliance-faq/",
+          "quote": "雲端平臺也可能因設定錯誤導致漏洞，例如未加密的儲存空間、或過度開放的網路端點。"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-09T10:20:07.906Z"
+    },
+    "resolved_answer": "雲端設定錯誤"
   },
   {
     "id": "fa3a895e0ae088521fe8d329b086f72bc03a88a9dcd54d080b5d3a2534b674b4",

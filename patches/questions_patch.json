@@ -147817,5 +147817,30 @@
       "model": null,
       "checked_at": "2026-12-09T09:20:49.265Z"
     }
+  },
+  {
+    "question": "管理員為方便遠端維運，將雲端 VM 的 RDP 3389 允許來源設為 0.0.0.0/0。這最符合哪一類雲端風險？",
+    "type": "單選",
+    "options": [
+      "軟體供應鏈攻擊",
+      "雲端設定錯誤",
+      "資料分類錯誤",
+      "憑證生命週期管理"
+    ],
+    "course": "雲端技術與安全應用",
+    "answer": "雲端設定錯誤",
+    "source": "official_source_reviewed",
+    "source_review": {
+      "answer": "雲端設定錯誤",
+      "sources": [
+        {
+          "url": "https://material.nics.nat.gov.tw/material/high-availability/public-cloud-security-compliance-faq/",
+          "quote": "雲端平臺也可能因設定錯誤導致漏洞，例如未加密的儲存空間、或過度開放的網路端點。"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-09T10:20:07.906Z"
+    }
   }
 ]
