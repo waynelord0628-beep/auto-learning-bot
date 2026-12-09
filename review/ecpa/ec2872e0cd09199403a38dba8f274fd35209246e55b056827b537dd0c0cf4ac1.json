@@ -306,7 +306,12 @@
     "candidate_answer": "可能利用既有信任關係橫向移動至另一環境",
     "source": "ai_unverified",
     "created_at": "2026-12-03T09:11:30.724Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-16T15:20:29.131Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   },
   {
     "id": "14ba29fd93d35fa22f9ab4f6e086d138188820e4c039af9f8aa8bb35715fa223",
