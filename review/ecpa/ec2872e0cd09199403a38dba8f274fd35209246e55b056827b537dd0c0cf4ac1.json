@@ -138,7 +138,12 @@
     "candidate_answer": "採用 Immutable Backup 或 WORM",
     "source": "ai_unverified",
     "created_at": "2026-12-03T09:10:40.976Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-16T11:20:41.030Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   },
   {
     "id": "c9ff99239f1a4aa045e3fd5a3bd3b214e882084ca0b7e809f669d0e7176aebbc",
