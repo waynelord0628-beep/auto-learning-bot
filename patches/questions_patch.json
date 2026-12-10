@@ -148213,5 +148213,230 @@
       "model": "gpt-6-luna",
       "checked_at": "2026-12-10T03:20:02.100Z"
     }
+  },
+  {
+    "question": "下列不是個資法第六條所列特種個人資料？",
+    "type": "單選",
+    "options": [
+      "病歷",
+      "性生活",
+      "健康檢查",
+      "護照號碼"
+    ],
+    "course": "懂資安法規制度以提升公務人員資安免疫力",
+    "answer": "護照號碼",
+    "source": "course_answer_page",
+    "source_review": {
+      "answer": "護照號碼",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2025/03/ee_637.html",
+          "title": "「懂資安法規制度以提升公務人員資安免疫力」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-10T05:20:25.435Z"
+    }
+  },
+  {
+    "question": "下列何者非公務機關發生個人資料事件時之通報方式？",
+    "type": "單選",
+    "options": [
+      "電話",
+      "直接網頁公告通報",
+      "簡訊",
+      "電子郵件"
+    ],
+    "course": "懂資安法規制度以提升公務人員資安免疫力",
+    "answer": "直接網頁公告通報",
+    "source": "course_answer_page",
+    "source_review": {
+      "answer": "直接網頁公告通報",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2025/03/ee_637.html",
+          "title": "「懂資安法規制度以提升公務人員資安免疫力」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-10T05:20:26.009Z"
+    }
+  },
+  {
+    "question": "資安管理法所規範資安事件(外部)通報步驟，於資安事件等級3、4級發生後，應於幾小時內復原或完成損害管制？",
+    "type": "單選",
+    "options": [
+      "72小時",
+      "36小時",
+      "18小時",
+      "9小時"
+    ],
+    "course": "懂資安法規制度以提升公務人員資安免疫力",
+    "answer": "36小時",
+    "source": "course_answer_page",
+    "source_review": {
+      "answer": "36小時",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2025/03/ee_637.html",
+          "title": "「懂資安法規制度以提升公務人員資安免疫力」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-10T05:20:26.827Z"
+    }
+  },
+  {
+    "question": "下列何者是關鍵基礎設施的資安保護核心？",
+    "type": "單選",
+    "options": [
+      "資料(或秘密)",
+      "核心系統",
+      "核心場域",
+      "以上皆是"
+    ],
+    "course": "懂資安法規制度以提升公務人員資安免疫力",
+    "answer": "資料(或秘密)",
+    "source": "course_answer_page",
+    "source_review": {
+      "answer": "資料(或秘密)",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2025/03/ee_637.html",
+          "title": "「懂資安法規制度以提升公務人員資安免疫力」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-10T05:20:27.457Z"
+    }
+  },
+  {
+    "question": "資通安全責任等級分級辦法將機關構分成幾級？",
+    "type": "單選",
+    "options": [
+      "五級",
+      "四級",
+      "三級",
+      "二級"
+    ],
+    "course": "懂資安法規制度以提升公務人員資安免疫力",
+    "answer": "五級",
+    "source": "course_answer_page",
+    "source_review": {
+      "answer": "五級",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2025/03/ee_637.html",
+          "title": "「懂資安法規制度以提升公務人員資安免疫力」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-10T05:20:28.768Z"
+    }
+  },
+  {
+    "question": "下列何者非資安進階持續性威脅（Advanced Persistent Threat，簡稱 APT）？",
+    "type": "單選",
+    "options": [
+      "特定攻擊目標",
+      "長期攻擊目標",
+      "廣泛攻擊目標",
+      "目的性攻擊"
+    ],
+    "course": "懂資安法規制度以提升公務人員資安免疫力",
+    "answer": "廣泛攻擊目標",
+    "source": "course_answer_page",
+    "source_review": {
+      "answer": "廣泛攻擊目標",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2025/03/ee_637.html",
+          "title": "「懂資安法規制度以提升公務人員資安免疫力」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-10T05:20:29.490Z"
+    }
+  },
+  {
+    "question": "何者不是資通安全管理法規定資通系統建置或服務委外之前注意事項？",
+    "type": "單選",
+    "options": [
+      "受託者應通過第三方驗證",
+      "受託者應配置之資安專業人員",
+      "受託者能執行複委託",
+      "受託業務涉及國家機密者，相關執行人員應接受適任性查核"
+    ],
+    "course": "懂資安法規制度以提升公務人員資安免疫力",
+    "answer": "受託者能執行複委託",
+    "source": "course_answer_page",
+    "source_review": {
+      "answer": "受託者能執行複委託",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2025/03/ee_637.html",
+          "title": "「懂資安法規制度以提升公務人員資安免疫力」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-10T05:20:30.219Z"
+    }
+  },
+  {
+    "question": "刑法第361條入侵公務機關之電腦或其相關設備加重其刑1/2之立法理由為何？",
+    "type": "單選",
+    "options": [
+      "有危及國家安全之虞",
+      "公務機關較為重要",
+      "嚇阻駭客",
+      "強化公務機關資訊安全防護"
+    ],
+    "course": "懂資安法規制度以提升公務人員資安免疫力",
+    "answer": "有危及國家安全之虞",
+    "source": "course_answer_page",
+    "source_review": {
+      "answer": "有危及國家安全之虞",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2025/03/ee_637.html",
+          "title": "「懂資安法規制度以提升公務人員資安免疫力」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-10T05:20:30.944Z"
+    }
+  },
+  {
+    "question": "醫院掛號系統(若醫院認定為核心系統)在上午無法正常運作，下午即恢復正常運作，請問可能為幾級資安事件？",
+    "type": "單選",
+    "options": [
+      "0-1級",
+      "1-2級",
+      "2-3級",
+      "3-4級"
+    ],
+    "course": "懂資安法規制度以提升公務人員資安免疫力",
+    "answer": "2-3級",
+    "source": "course_answer_page",
+    "source_review": {
+      "answer": "2-3級",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2025/03/ee_637.html",
+          "title": "「懂資安法規制度以提升公務人員資安免疫力」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-10T05:20:31.575Z"
+    }
   }
 ]

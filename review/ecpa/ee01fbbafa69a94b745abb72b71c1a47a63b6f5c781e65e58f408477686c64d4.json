@@ -10,13 +10,31 @@
     ],
     "type": "單選",
     "course": "懂資安法規制度以提升公務人員資安免疫力",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "護照號碼",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-07T02:12:35.143Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-17T05:20:33.934Z",
+    "verification_status": "source_supported",
+    "service_failures": 0,
+    "source_review": {
+      "answer": "護照號碼",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2025/03/ee_637.html",
+          "title": "「懂資安法規制度以提升公務人員資安免疫力」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-10T05:20:25.435Z"
+    },
+    "resolved_answer": "護照號碼"
   },
   {
     "id": "dc46d936ebd33657989358b7e3ba71396926a864607972320c88d4657b3af40d",
@@ -29,13 +47,27 @@
     ],
     "type": "單選",
     "course": "懂資安法規制度以提升公務人員資安免疫力",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "簡訊",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-07T02:12:35.144Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "直接網頁公告通報",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2025/03/ee_637.html",
+          "title": "「懂資安法規制度以提升公務人員資安免疫力」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-10T05:20:26.009Z"
+    },
+    "resolved_answer": "直接網頁公告通報",
+    "verification_status": "source_supported"
   },
   {
     "id": "40a1cde19d5bae1fafa8c01d6962cb1e9e517eab11a09db4a78fe8e85c5a3d45",
@@ -48,13 +80,27 @@
     ],
     "type": "單選",
     "course": "懂資安法規制度以提升公務人員資安免疫力",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "72小時",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-07T02:12:35.148Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "36小時",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2025/03/ee_637.html",
+          "title": "「懂資安法規制度以提升公務人員資安免疫力」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-10T05:20:26.827Z"
+    },
+    "resolved_answer": "36小時",
+    "verification_status": "source_supported"
   },
   {
     "id": "a1e11c181a633313b7f2af5b4ee867b33d7fbaa3c284dd3f1b0df431ebe17ae1",
@@ -67,13 +113,27 @@
     ],
     "type": "單選",
     "course": "懂資安法規制度以提升公務人員資安免疫力",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "以上皆是",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-07T02:12:35.151Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "資料(或秘密)",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2025/03/ee_637.html",
+          "title": "「懂資安法規制度以提升公務人員資安免疫力」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-10T05:20:27.457Z"
+    },
+    "resolved_answer": "資料(或秘密)",
+    "verification_status": "source_supported"
   },
   {
     "id": "087c32811b45b5562eab9917831911e4bf5ce4555e0d4b451a3cf45c89007c9b",
@@ -105,13 +165,27 @@
     ],
     "type": "單選",
     "course": "懂資安法規制度以提升公務人員資安免疫力",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "五級",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-07T02:12:35.161Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "五級",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2025/03/ee_637.html",
+          "title": "「懂資安法規制度以提升公務人員資安免疫力」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-10T05:20:28.768Z"
+    },
+    "resolved_answer": "五級",
+    "verification_status": "source_supported"
   },
   {
     "id": "24a7d7da0792e2447a5c1077538f0e5596f05de369d79ca02d18b4d6d0fea6b6",
@@ -124,13 +198,27 @@
     ],
     "type": "單選",
     "course": "懂資安法規制度以提升公務人員資安免疫力",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "廣泛攻擊目標",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-07T02:12:35.161Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "廣泛攻擊目標",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2025/03/ee_637.html",
+          "title": "「懂資安法規制度以提升公務人員資安免疫力」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-10T05:20:29.490Z"
+    },
+    "resolved_answer": "廣泛攻擊目標",
+    "verification_status": "source_supported"
   },
   {
     "id": "52913be934affe5060770d695479fb75b58c23612c4229629e3997491bc5114b",
@@ -143,13 +231,27 @@
     ],
     "type": "單選",
     "course": "懂資安法規制度以提升公務人員資安免疫力",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "受託者能執行複委託",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-07T02:12:35.162Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "受託者能執行複委託",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2025/03/ee_637.html",
+          "title": "「懂資安法規制度以提升公務人員資安免疫力」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-10T05:20:30.219Z"
+    },
+    "resolved_answer": "受託者能執行複委託",
+    "verification_status": "source_supported"
   },
   {
     "id": "f0ffa4a917be2c6865c3e918e9c6d8649789659f09163941d384ecd7a9170e37",
@@ -162,13 +264,27 @@
     ],
     "type": "單選",
     "course": "懂資安法規制度以提升公務人員資安免疫力",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "有危及國家安全之虞",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-07T02:12:35.163Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "有危及國家安全之虞",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2025/03/ee_637.html",
+          "title": "「懂資安法規制度以提升公務人員資安免疫力」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-10T05:20:30.944Z"
+    },
+    "resolved_answer": "有危及國家安全之虞",
+    "verification_status": "source_supported"
   },
   {
     "id": "0536882ac181729fcb3d04fd52b1283d338e5c7a98b9fc028e997e224de909e0",
@@ -181,12 +297,26 @@
     ],
     "type": "單選",
     "course": "懂資安法規制度以提升公務人員資安免疫力",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "1-2級",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-07T02:12:35.164Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "2-3級",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2025/03/ee_637.html",
+          "title": "「懂資安法規制度以提升公務人員資安免疫力」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-10T05:20:31.575Z"
+    },
+    "resolved_answer": "2-3級",
+    "verification_status": "source_supported"
   }
 ]
