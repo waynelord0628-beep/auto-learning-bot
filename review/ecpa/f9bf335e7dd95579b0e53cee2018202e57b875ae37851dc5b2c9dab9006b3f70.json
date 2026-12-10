@@ -8,13 +8,35 @@
     ],
     "type": "是非",
     "course": "國際情勢與防衛動員",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "錯誤",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-03T03:56:40.331Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-17T14:20:04.040Z",
+    "verification_status": "source_supported",
+    "service_failures": 0,
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/03/ee_575.html",
+          "title": "「國際情勢與防衛動員」[解答]@e等公務園+e學中心 | PeiGoGo"
+        },
+        {
+          "url": "https://www.peigogo.com/2024/03/ee_575.html",
+          "title": "「國際情勢與防衛動員」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-10T14:19:54.965Z"
+    },
+    "resolved_answer": "正確"
   },
   {
     "id": "6cd191a1ec19edef6ebb5b5ef3bb92b3177d7dc03f0f6f59f414d516f495b24e",
@@ -25,13 +47,27 @@
     ],
     "type": "是非",
     "course": "國際情勢與防衛動員",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-03T03:56:40.332Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/03/ee_575.html",
+          "title": "「國際情勢與防衛動員」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-10T14:19:56.603Z"
+    },
+    "resolved_answer": "正確",
+    "verification_status": "source_supported"
   },
   {
     "id": "c662b40c999536cc96d9d029b17e275929b4f7bc2e780dc6e61629e87d76302b",
@@ -42,13 +78,27 @@
     ],
     "type": "是非",
     "course": "國際情勢與防衛動員",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "錯誤",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-03T03:56:40.333Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/03/ee_575.html",
+          "title": "「國際情勢與防衛動員」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-10T14:19:57.334Z"
+    },
+    "resolved_answer": "正確",
+    "verification_status": "source_supported"
   },
   {
     "id": "08bfe2a7fcc97d202b2ab769f710b6193e40daedc5d80eb6fdc0f123f26697cc",
@@ -61,13 +111,27 @@
     ],
     "type": "單選",
     "course": "國際情勢與防衛動員",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "歐洲糧倉",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-03T03:56:40.333Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "歐洲糧倉",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/03/ee_575.html",
+          "title": "「國際情勢與防衛動員」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-10T14:19:58.021Z"
+    },
+    "resolved_answer": "歐洲糧倉",
+    "verification_status": "source_supported"
   },
   {
     "id": "d7f042cd57f354c9ca9f4931ea9d6e340a0a132f1817132fb1f1a4e8bb01d4ad",
@@ -99,13 +163,27 @@
     ],
     "type": "單選",
     "course": "國際情勢與防衛動員",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "14",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-03T03:56:40.334Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "14",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/03/ee_575.html",
+          "title": "「國際情勢與防衛動員」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-10T14:19:58.805Z"
+    },
+    "resolved_answer": "14",
+    "verification_status": "source_supported"
   },
   {
     "id": "0af326329ae1983f26c6620f35056f9754f51ae98e7640cd6e2bc2d57b27f17f",
@@ -118,13 +196,27 @@
     ],
     "type": "單選",
     "course": "國際情勢與防衛動員",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "橙色革命",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-03T03:56:40.335Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "橙色革命",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/03/ee_575.html",
+          "title": "「國際情勢與防衛動員」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-10T14:19:59.548Z"
+    },
+    "resolved_answer": "橙色革命",
+    "verification_status": "source_supported"
   },
   {
     "id": "518ff9e901aeeb658b21a5bfa010e39e128ea9ac63dd1e3ffa549ad357cfcd0f",
@@ -135,13 +227,27 @@
     ],
     "type": "是非",
     "course": "國際情勢與防衛動員",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "錯誤",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-03T03:56:40.335Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "錯誤",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/03/ee_575.html",
+          "title": "「國際情勢與防衛動員」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-10T14:20:00.375Z"
+    },
+    "resolved_answer": "錯誤",
+    "verification_status": "source_supported"
   },
   {
     "id": "e9ce954fcf574fcf936649b45f6f47676818434aa07ff2f15382be7208289bcd",
@@ -152,13 +258,27 @@
     ],
     "type": "是非",
     "course": "國際情勢與防衛動員",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-03T03:56:40.336Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/03/ee_575.html",
+          "title": "「國際情勢與防衛動員」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-10T14:20:01.142Z"
+    },
+    "resolved_answer": "正確",
+    "verification_status": "source_supported"
   },
   {
     "id": "e1c19d0252dbf78ba0ea574acb85c8ffa03d704dffb6c5f305ad865bfe3d21d8",
@@ -169,12 +289,26 @@
     ],
     "type": "是非",
     "course": "國際情勢與防衛動員",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-03T03:56:40.336Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/03/ee_575.html",
+          "title": "「國際情勢與防衛動員」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-10T14:20:01.768Z"
+    },
+    "resolved_answer": "正確",
+    "verification_status": "source_supported"
   }
 ]
