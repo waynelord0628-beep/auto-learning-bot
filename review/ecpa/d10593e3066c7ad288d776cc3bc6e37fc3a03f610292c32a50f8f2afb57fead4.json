@@ -245,5 +245,43 @@
     "source": "ai_unverified",
     "created_at": "2026-12-10T00:54:17.075Z",
     "review_state": "candidate_ready"
+  },
+  {
+    "id": "6a0966996c3b00f3ac66b00c7ad137897c80fad9f6a945c3afa6091d96bd0996",
+    "question": "下列何種事由不會構成考績決定違法？",
+    "options": [
+      "年終考績考列乙等前未給予當事人陳述意見之機會",
+      "年終考績未由本職單位主管評擬",
+      "考績委員會開會時，主席於議案表決之初參與投票",
+      "考績委員會組成不合法違反性別比例之規定"
+    ],
+    "type": "單選",
+    "course": "公務人員保障制度與實務",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": null,
+    "source": "ai_unverified",
+    "created_at": "2026-12-10T00:54:50.992Z",
+    "review_state": "awaiting_candidate"
+  },
+  {
+    "id": "e92a3f1798a29686201cc08c34d9d497c2e04e7d2701aba7c772eb61073896b3",
+    "question": "關於公務員之加班補償，以下敘述何者錯誤？",
+    "options": [
+      "公務人員經指派於法定辦公時數以外執行職務者為加班，服務機關應給予加班費、補休假",
+      "機關因預算之限制或必要範圍內之業務需要，致無法給予加班費、補休假者，則無庸給予",
+      "各機關對所屬公務人員待命時數之加班補償，亦得訂定換算基準，核給加班費、補休假",
+      "公務人員補休假期限至多為二年"
+    ],
+    "type": "單選",
+    "course": "公務人員保障制度與實務",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": null,
+    "source": "ai_unverified",
+    "created_at": "2026-12-10T00:54:50.993Z",
+    "review_state": "awaiting_candidate"
   }
 ]
