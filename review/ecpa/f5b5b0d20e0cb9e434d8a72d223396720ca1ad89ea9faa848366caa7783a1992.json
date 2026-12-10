@@ -184,7 +184,12 @@
     "candidate_answer": "Two-person Rule",
     "source": "ai_unverified",
     "created_at": "2026-12-04T12:53:24.150Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-17T12:20:00.484Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   },
   {
     "id": "fb834418c41fb8f806e9565295bdecb6414d3a016bd91314437e37e78352f5ed",
