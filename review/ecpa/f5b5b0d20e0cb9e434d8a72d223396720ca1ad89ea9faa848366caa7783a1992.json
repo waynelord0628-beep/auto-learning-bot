@@ -160,7 +160,12 @@
     "candidate_answer": "Breaking down the project.",
     "source": "ai_unverified",
     "created_at": "2026-12-04T12:53:24.150Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-17T11:20:36.253Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   },
   {
     "id": "5689731e4c2d452d4608e82474ed29c896d1fa41da51308c6a4d89c8812659f1",
