@@ -112,7 +112,12 @@
     "candidate_answer": "因為真正重要的是居民的生活與文化",
     "source": "ai_unverified",
     "created_at": "2026-11-26T09:00:29.583Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-17T07:20:34.847Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   },
   {
     "id": "3d883088cf71d633528529765f30d780f2a8ab07e91c6ae859d07b32510b3412",
