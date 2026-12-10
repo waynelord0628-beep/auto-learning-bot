@@ -64,7 +64,12 @@
     "candidate_answer": "教師在旁要求學生練習正確上下樓梯",
     "source": "ai_unverified",
     "created_at": "2026-12-04T18:47:52.988Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-17T00:21:04.515Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   },
   {
     "id": "499bebb2465bd6d7b518d82ff4b9088c3e23842509872136e3b2b8bc862b7941",
