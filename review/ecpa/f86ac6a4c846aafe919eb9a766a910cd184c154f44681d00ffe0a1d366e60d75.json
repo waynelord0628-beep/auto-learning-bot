@@ -10,13 +10,31 @@
     ],
     "type": "單選",
     "course": "社工人員：如何在實務工作中保護自身的安全",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "反向",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-04T00:24:27.941Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-17T13:20:40.273Z",
+    "verification_status": "source_supported",
+    "service_failures": 0,
+    "source_review": {
+      "answer": "反向",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/03/ee_887.html",
+          "title": "「社工人員：如何在實務工作中保護自身的安全」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-10T13:20:21.726Z"
+    },
+    "resolved_answer": "反向"
   },
   {
     "id": "8678556e840c0f9d99d7c735833b7d0d595a46cda8c812698ec483d99f642739",
@@ -27,13 +45,27 @@
     ],
     "type": "是非",
     "course": "社工人員：如何在實務工作中保護自身的安全",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "錯誤",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-04T00:24:27.942Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "錯誤",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/03/ee_887.html",
+          "title": "「社工人員：如何在實務工作中保護自身的安全」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-10T13:20:22.509Z"
+    },
+    "resolved_answer": "錯誤",
+    "verification_status": "source_supported"
   },
   {
     "id": "56dab4d2fa4ba611dd1ac82592253101f7caf7139fdd4209ad7380e9cc143130",
@@ -44,13 +76,27 @@
     ],
     "type": "是非",
     "course": "社工人員：如何在實務工作中保護自身的安全",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-04T00:24:27.943Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/03/ee_887.html",
+          "title": "「社工人員：如何在實務工作中保護自身的安全」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-10T13:20:23.305Z"
+    },
+    "resolved_answer": "正確",
+    "verification_status": "source_supported"
   },
   {
     "id": "bda70a544e687b53abf985a758f1a4e77d982de0c702ec5774af1584d65176a5",
@@ -99,13 +145,27 @@
     ],
     "type": "是非",
     "course": "社工人員：如何在實務工作中保護自身的安全",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "錯誤",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-04T00:24:27.944Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "錯誤",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/03/ee_887.html",
+          "title": "「社工人員：如何在實務工作中保護自身的安全」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-10T13:20:24.010Z"
+    },
+    "resolved_answer": "錯誤",
+    "verification_status": "source_supported"
   },
   {
     "id": "303148f457e758867ebf185d7cb76fe08060efbeeb9a69c477154e714363cfad",
@@ -116,13 +176,27 @@
     ],
     "type": "是非",
     "course": "社工人員：如何在實務工作中保護自身的安全",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-04T00:24:27.944Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/03/ee_887.html",
+          "title": "「社工人員：如何在實務工作中保護自身的安全」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-10T13:20:24.835Z"
+    },
+    "resolved_answer": "正確",
+    "verification_status": "source_supported"
   },
   {
     "id": "0a8c34b0eeae43be3f59c77bbac890852a4782fdba94e78c8662cd5e03d42cda",
@@ -135,13 +209,27 @@
     ],
     "type": "單選",
     "course": "社工人員：如何在實務工作中保護自身的安全",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
     "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-04T00:24:27.946Z",
-    "review_state": "awaiting_candidate"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "在家不服管教的青少年",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/03/ee_887.html",
+          "title": "「社工人員：如何在實務工作中保護自身的安全」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-10T13:20:25.511Z"
+    },
+    "resolved_answer": "在家不服管教的青少年",
+    "verification_status": "source_supported"
   },
   {
     "id": "fa988e2a97760bc377b9b0cd1cd5b63c10b8d3dc64bf82e571c8a3ccbc5ab7aa",
@@ -152,13 +240,27 @@
     ],
     "type": "是非",
     "course": "社工人員：如何在實務工作中保護自身的安全",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-04T00:24:27.946Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/03/ee_887.html",
+          "title": "「社工人員：如何在實務工作中保護自身的安全」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-10T13:20:26.229Z"
+    },
+    "resolved_answer": "正確",
+    "verification_status": "source_supported"
   },
   {
     "id": "0f45393a6241363f2a07c2fd2c595b7e18118351366d08cb6ea404c99e967efe",
@@ -171,13 +273,27 @@
     ],
     "type": "單選",
     "course": "社工人員：如何在實務工作中保護自身的安全",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "目標衝突",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-04T00:24:27.947Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "目標衝突",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/03/ee_887.html",
+          "title": "「社工人員：如何在實務工作中保護自身的安全」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-10T13:20:26.966Z"
+    },
+    "resolved_answer": "目標衝突",
+    "verification_status": "source_supported"
   },
   {
     "id": "b3dce69005e71c59a7d5518a93989e7a44f39cc59ab9bdd87f813a47ff715645",
@@ -188,13 +304,27 @@
     ],
     "type": "是非",
     "course": "社工人員：如何在實務工作中保護自身的安全",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-04T00:25:09.294Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/03/ee_887.html",
+          "title": "「社工人員：如何在實務工作中保護自身的安全」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-10T13:20:27.720Z"
+    },
+    "resolved_answer": "正確",
+    "verification_status": "source_supported"
   },
   {
     "id": "e90a7d45db38362cc6f2c960521c1fbac0033f6487cd0209b741c120f56f8e1d",
@@ -205,13 +335,27 @@
     ],
     "type": "是非",
     "course": "社工人員：如何在實務工作中保護自身的安全",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-04T00:25:09.295Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/03/ee_887.html",
+          "title": "「社工人員：如何在實務工作中保護自身的安全」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-10T13:20:27.743Z"
+    },
+    "resolved_answer": "正確",
+    "verification_status": "source_supported"
   },
   {
     "id": "6b9cc7fe101a32d98e47479d61a98cd80d8e98bbe287eba23157543a96a0397f",
@@ -222,13 +366,27 @@
     ],
     "type": "是非",
     "course": "社工人員：如何在實務工作中保護自身的安全",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-04T00:25:09.296Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/03/ee_887.html",
+          "title": "「社工人員：如何在實務工作中保護自身的安全」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-10T13:20:28.564Z"
+    },
+    "resolved_answer": "正確",
+    "verification_status": "source_supported"
   },
   {
     "id": "88a27f57117fc3fa58c5e3ba7608d412ba06fe0de9815bc7a5c8a60cb59d611c",
@@ -239,13 +397,27 @@
     ],
     "type": "是非",
     "course": "社工人員：如何在實務工作中保護自身的安全",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "錯誤",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-04T00:25:09.296Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "錯誤",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/03/ee_887.html",
+          "title": "「社工人員：如何在實務工作中保護自身的安全」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-10T13:20:29.283Z"
+    },
+    "resolved_answer": "錯誤",
+    "verification_status": "source_supported"
   },
   {
     "id": "5464ef660d961154f7e26d6a9cc4c9f942c8cd91ce9c338dc30abe9ba4559f11",
@@ -258,13 +430,27 @@
     ],
     "type": "單選",
     "course": "社工人員：如何在實務工作中保護自身的安全",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "配合度高",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-04T00:25:09.296Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "配合度高",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/03/ee_887.html",
+          "title": "「社工人員：如何在實務工作中保護自身的安全」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-10T13:20:30.000Z"
+    },
+    "resolved_answer": "配合度高",
+    "verification_status": "source_supported"
   },
   {
     "id": "be93c74f7e7522720b37f132b85dafd872ac5aeebebd22dd8a83f3aa447030ab",
@@ -275,13 +461,27 @@
     ],
     "type": "是非",
     "course": "社工人員：如何在實務工作中保護自身的安全",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "錯誤",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-04T00:25:09.297Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "錯誤",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/03/ee_887.html",
+          "title": "「社工人員：如何在實務工作中保護自身的安全」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-10T13:20:30.655Z"
+    },
+    "resolved_answer": "錯誤",
+    "verification_status": "source_supported"
   },
   {
     "id": "0d9e243aa2c3921b32b635a287a04c53fa8e5f149bfc866b8bcec8f419314e08",
@@ -292,13 +492,27 @@
     ],
     "type": "是非",
     "course": "社工人員：如何在實務工作中保護自身的安全",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "錯誤",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-04T00:25:09.297Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "錯誤",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/03/ee_887.html",
+          "title": "「社工人員：如何在實務工作中保護自身的安全」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-10T13:20:31.623Z"
+    },
+    "resolved_answer": "錯誤",
+    "verification_status": "source_supported"
   },
   {
     "id": "522ed660b65e6ea9ab12ffacf3b902bfc13f0803ba769378f0cc331dadab2283",
@@ -309,13 +523,27 @@
     ],
     "type": "是非",
     "course": "社工人員：如何在實務工作中保護自身的安全",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-04T00:30:36.958Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/03/ee_887.html",
+          "title": "「社工人員：如何在實務工作中保護自身的安全」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-10T13:20:32.403Z"
+    },
+    "resolved_answer": "正確",
+    "verification_status": "source_supported"
   },
   {
     "id": "9a73d558e1356ced9bd392ac7fb5681d8f4778558defd47dacdc771a39b7de93",
@@ -328,13 +556,27 @@
     ],
     "type": "單選",
     "course": "社工人員：如何在實務工作中保護自身的安全",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "目標衝突",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-04T00:30:36.959Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "目標衝突",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/03/ee_887.html",
+          "title": "「社工人員：如何在實務工作中保護自身的安全」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-10T13:20:33.237Z"
+    },
+    "resolved_answer": "目標衝突",
+    "verification_status": "source_supported"
   },
   {
     "id": "b57040e74f3d39c0e4de858cc7e1894e726f98408b93688926190dbdcf68c884",
@@ -345,13 +587,27 @@
     ],
     "type": "是非",
     "course": "社工人員：如何在實務工作中保護自身的安全",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-04T00:30:36.960Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/03/ee_887.html",
+          "title": "「社工人員：如何在實務工作中保護自身的安全」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-10T13:20:34.051Z"
+    },
+    "resolved_answer": "正確",
+    "verification_status": "source_supported"
   },
   {
     "id": "93928d3e5fe228ff8ca7feec8e9baf4ec37d674c709b65f1305fc6da174a45f3",
@@ -364,13 +620,27 @@
     ],
     "type": "單選",
     "course": "社工人員：如何在實務工作中保護自身的安全",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "沒因外在因素受傷的社工屬於少數。",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-04T00:30:36.961Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "沒因外在因素受傷的社工屬於少數。",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/03/ee_887.html",
+          "title": "「社工人員：如何在實務工作中保護自身的安全」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-10T13:20:34.998Z"
+    },
+    "resolved_answer": "沒因外在因素受傷的社工屬於少數。",
+    "verification_status": "source_supported"
   },
   {
     "id": "78ec09c7b2ead4888140a2d0ca1e8c3b3474eb9db44f7676d5b5be365ba4b5f7",
@@ -383,13 +653,27 @@
     ],
     "type": "單選",
     "course": "社工人員：如何在實務工作中保護自身的安全",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "否認",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-04T00:30:36.961Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "否認",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/03/ee_887.html",
+          "title": "「社工人員：如何在實務工作中保護自身的安全」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-10T13:20:35.793Z"
+    },
+    "resolved_answer": "否認",
+    "verification_status": "source_supported"
   },
   {
     "id": "b7e8056f002cf3d07f497e6d14f3c2a4769caf147eed87f62d4f2ff863647171",
@@ -400,13 +684,27 @@
     ],
     "type": "是非",
     "course": "社工人員：如何在實務工作中保護自身的安全",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-04T00:30:36.966Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/03/ee_887.html",
+          "title": "「社工人員：如何在實務工作中保護自身的安全」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-10T13:20:36.576Z"
+    },
+    "resolved_answer": "正確",
+    "verification_status": "source_supported"
   },
   {
     "id": "0d54adc75023c91aa30b4b125c43eddff0d3af7c8a4655b9ca203419af2470ea",
@@ -417,13 +715,27 @@
     ],
     "type": "是非",
     "course": "社工人員：如何在實務工作中保護自身的安全",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-04T00:30:36.969Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/03/ee_887.html",
+          "title": "「社工人員：如何在實務工作中保護自身的安全」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-10T13:20:37.283Z"
+    },
+    "resolved_answer": "正確",
+    "verification_status": "source_supported"
   },
   {
     "id": "8fda4cfcc429c853474f16be3991f78b9134528d41b29293232fe44785011be6",
@@ -436,12 +748,26 @@
     ],
     "type": "單選",
     "course": "社工人員：如何在實務工作中保護自身的安全",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "趨避衝突",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-04T00:30:36.970Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "趨避衝突",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/03/ee_887.html",
+          "title": "「社工人員：如何在實務工作中保護自身的安全」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-10T13:20:37.918Z"
+    },
+    "resolved_answer": "趨避衝突",
+    "verification_status": "source_supported"
   }
 ]
