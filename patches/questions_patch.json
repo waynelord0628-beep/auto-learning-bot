@@ -148188,5 +148188,30 @@
       "model": null,
       "checked_at": "2026-12-09T15:21:23.033Z"
     }
+  },
+  {
+    "question": "教保違法事件未及時通報，依據幼照法、教保條例、兒少法相關條文處罰鍰多少錢？",
+    "type": "單選",
+    "options": [
+      "6千元以上3萬元以下罰鍰",
+      "6千元以上6萬元以下罰鍰",
+      "3萬元以上15萬元以下罰鍰",
+      "6萬元以上60萬元以下罰鍰"
+    ],
+    "course": "[教保專業]正向管教的「知」與「支」研習",
+    "answer": "3萬元以上15萬元以下罰鍰",
+    "source": "official_source_reviewed",
+    "source_review": {
+      "answer": "3萬元以上15萬元以下罰鍰",
+      "sources": [
+        {
+          "url": "https://edu.law.moe.gov.tw/LawContent.aspx?id=GL001625&kw=",
+          "quote": "教保服務人員違反第十五條規定，未依規定通報者，處新臺幣三萬元以上十五萬元以下罰鍰。"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-10T03:20:02.100Z"
+    }
   }
 ]
