@@ -11,13 +11,31 @@
     ],
     "type": "單選",
     "course": "海洋保育觀念與實務",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "以上皆是",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-25T22:36:13.389Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-17T13:20:02.153Z",
+    "verification_status": "source_supported",
+    "service_failures": 0,
+    "source_review": {
+      "answer": "以上皆是",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/02/ee_59.html",
+          "title": "「海洋保育觀念與實務」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-10T13:19:51.928Z"
+    },
+    "resolved_answer": "以上皆是"
   },
   {
     "id": "eb457af4c362821ed162beb70ba9a5e55b457e819c74999668268807b387bab0",
@@ -30,13 +48,27 @@
     ],
     "type": "單選",
     "course": "海洋保育觀念與實務",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "氣候變遷",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-25T22:36:13.390Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "人類獵捕",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/02/ee_59.html",
+          "title": "「海洋保育觀念與實務」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-10T13:19:52.731Z"
+    },
+    "resolved_answer": "人類獵捕",
+    "verification_status": "source_supported"
   },
   {
     "id": "e2c4701526e0be44dba207caf54bfe2cf3bf7e7e151076d7e63b2a29f513e0d5",
@@ -47,13 +79,27 @@
     ],
     "type": "是非",
     "course": "海洋保育觀念與實務",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-25T22:36:13.392Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/02/ee_59.html",
+          "title": "「海洋保育觀念與實務」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-10T13:19:52.774Z"
+    },
+    "resolved_answer": "正確",
+    "verification_status": "source_supported"
   },
   {
     "id": "51800bbf918dcc6ccee7283e7f43097520cf3766621e6afdbb41d1bba62a2f18",
@@ -66,13 +112,27 @@
     ],
     "type": "單選",
     "course": "海洋保育觀念與實務",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "食性複雜",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-25T22:36:13.393Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "食性複雜",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/02/ee_59.html",
+          "title": "「海洋保育觀念與實務」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-10T13:19:53.452Z"
+    },
+    "resolved_answer": "食性複雜",
+    "verification_status": "source_supported"
   },
   {
     "id": "42cd9cacd253f6f430518ff8c545ca60f43040a9ff4c2f096990ccca66a0d19c",
@@ -83,13 +143,27 @@
     ],
     "type": "是非",
     "course": "海洋保育觀念與實務",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "錯誤",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-25T22:36:13.394Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "錯誤",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/02/ee_59.html",
+          "title": "「海洋保育觀念與實務」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-10T13:19:54.169Z"
+    },
+    "resolved_answer": "錯誤",
+    "verification_status": "source_supported"
   },
   {
     "id": "5ebbac8d6b2e334d8e79588e96af1e621e73de590bb6250314949c0b07a79450",
@@ -100,13 +174,27 @@
     ],
     "type": "是非",
     "course": "海洋保育觀念與實務",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-25T22:36:13.395Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/02/ee_59.html",
+          "title": "「海洋保育觀念與實務」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-10T13:19:54.949Z"
+    },
+    "resolved_answer": "正確",
+    "verification_status": "source_supported"
   },
   {
     "id": "e1563291f465e11d6acfe8c6f586c79c9917f0a3f22e93293cbd49e4c4d1e4af",
@@ -120,13 +208,27 @@
     ],
     "type": "單選",
     "course": "海洋保育觀念與實務",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "以上皆是",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-25T22:36:13.396Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "以上皆是",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/02/ee_59.html",
+          "title": "「海洋保育觀念與實務」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-10T13:19:55.653Z"
+    },
+    "resolved_answer": "以上皆是",
+    "verification_status": "source_supported"
   },
   {
     "id": "02b452cd6bb3079c31c2d79d85dd3589f297984d5da6459f8315b019795c31e8",
@@ -179,13 +281,27 @@
     ],
     "type": "單選",
     "course": "海洋保育觀念與實務",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "以上皆是",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-25T22:36:13.401Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "以上皆是",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/02/ee_59.html",
+          "title": "「海洋保育觀念與實務」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-10T13:19:56.398Z"
+    },
+    "resolved_answer": "以上皆是",
+    "verification_status": "source_supported"
   },
   {
     "id": "df94159070aa0c6ef843c60744093eccba99c6981764508951895735010e04b6",
@@ -215,13 +331,27 @@
     ],
     "type": "是非",
     "course": "海洋保育觀念與實務",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-25T22:36:55.559Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/02/ee_59.html",
+          "title": "「海洋保育觀念與實務」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-10T13:19:57.138Z"
+    },
+    "resolved_answer": "正確",
+    "verification_status": "source_supported"
   },
   {
     "id": "7c57d4fd9e45c5472e0c31210d136dd74ddcb4c0b7f5151c78d5b0f144cb073f",
@@ -232,13 +362,27 @@
     ],
     "type": "是非",
     "course": "海洋保育觀念與實務",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "錯誤",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-25T22:36:55.559Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "錯誤",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/02/ee_59.html",
+          "title": "「海洋保育觀念與實務」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-10T13:19:57.815Z"
+    },
+    "resolved_answer": "錯誤",
+    "verification_status": "source_supported"
   },
   {
     "id": "d87dc55a4274ab2a5994a597f2c53342ae2b974f51c64d062c5bb5ece3c67b90",
@@ -252,13 +396,27 @@
     ],
     "type": "單選",
     "course": "海洋保育觀念與實務",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "以上皆是",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-25T22:36:55.560Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "以上皆是",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/02/ee_59.html",
+          "title": "「海洋保育觀念與實務」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-10T13:19:58.489Z"
+    },
+    "resolved_answer": "以上皆是",
+    "verification_status": "source_supported"
   },
   {
     "id": "39dc5520d87c3985d917f2a0542371dddeed4c936538fd1178415a49ad7512db",
@@ -289,13 +447,27 @@
     ],
     "type": "是非",
     "course": "海洋保育觀念與實務",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-25T22:36:55.562Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/02/ee_59.html",
+          "title": "「海洋保育觀念與實務」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-10T13:19:59.307Z"
+    },
+    "resolved_answer": "正確",
+    "verification_status": "source_supported"
   },
   {
     "id": "f56398e83d3072580532cc943b852a92c3857a0948072d7afad22e01e38dd61a",
@@ -365,12 +537,26 @@
     ],
     "type": "是非",
     "course": "海洋保育觀念與實務",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-26T15:37:48.829Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/02/ee_59.html",
+          "title": "「海洋保育觀念與實務」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-10T13:19:59.890Z"
+    },
+    "resolved_answer": "正確",
+    "verification_status": "source_supported"
   }
 ]
