@@ -22,5 +22,176 @@
     "verify_after": "2026-12-11T06:20:25.240Z",
     "verification_status": "insufficient_sources",
     "service_failures": 0
+  },
+  {
+    "id": "3ce727e93bb8b33e69e1c986c6bad0bddbfc96b83e12392aaaf29881e8cb5dde",
+    "question": "Who is the head of state in Taiwan?&nbsp;",
+    "options": [
+      "The Premier",
+      "The President",
+      "The Principal",
+      "The Queen"
+    ],
+    "type": "單選",
+    "course": "公務實用英語-政府體制介紹",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "The President",
+    "source": "ai_unverified",
+    "created_at": "2026-12-10T05:18:59.456Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "6c87e40a7a18ad3a42056a9c5f39a2daf0f5df999c3b5b42a4bcb8719a7dc76c",
+    "question": "How is the President elected in Taiwan at present?&nbsp;",
+    "options": [
+      "Directly by citizens",
+      "Indirectly through the Electoral College",
+      "Directly by the Legislative Yuan",
+      "Indirectly by the Executive Yuan"
+    ],
+    "type": "單選",
+    "course": "公務實用英語-政府體制介紹",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "Directly by citizens",
+    "source": "ai_unverified",
+    "created_at": "2026-12-10T05:18:59.459Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "d8e81cd94b19b44dc05f28ef7ef8cf623f4a25c00cdc0d9ebeea66d6c603754d",
+    "question": "Who is the head of government in Taiwan?",
+    "options": [
+      "The Premier",
+      "The King",
+      "The Principal",
+      "The Queen"
+    ],
+    "type": "單選",
+    "course": "公務實用英語-政府體制介紹",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "The Premier",
+    "source": "ai_unverified",
+    "created_at": "2026-12-10T05:18:59.461Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "523f1a2a8ab74b1b4982f349d4d148383ce621c7bfc1f834f1e8d1241577b855",
+    "question": "How is the Premier appointed in Taiwan?&nbsp;",
+    "options": [
+      "By the President",
+      "By the legislators",
+      "By the Justices",
+      "By the citizens"
+    ],
+    "type": "單選",
+    "course": "公務實用英語-政府體制介紹",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "By the President",
+    "source": "ai_unverified",
+    "created_at": "2026-12-10T05:18:59.462Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "119808373f036f510c7d20cc7be1ee7f408d156735f12c46eb8643ca055be665",
+    "question": "How many seats are there currently in Taiwan’s Legislative Yuan?&nbsp;",
+    "options": [
+      "110",
+      "113",
+      "225",
+      "164"
+    ],
+    "type": "單選",
+    "course": "公務實用英語-政府體制介紹",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "113",
+    "source": "ai_unverified",
+    "created_at": "2026-12-10T05:18:59.463Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "74d581ef7cf31bec257e89348185ce74faf6be9ee723ce961fc37b38a1c3b2fe",
+    "question": "What is the limit on the presidential term of office in Taiwan?",
+    "options": [
+      "A minimum of two consecutive four-year terms",
+      "A minimum of three consecutive two-year terms",
+      "A maximum of two consecutive four-year terms",
+      "No limit"
+    ],
+    "type": "單選",
+    "course": "公務實用英語-政府體制介紹",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "A maximum of two consecutive four-year terms",
+    "source": "ai_unverified",
+    "created_at": "2026-12-10T05:18:59.463Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "7aef2b1d2f2ded9b046a9419408f26a0d01a9df5570b239b71c03f108b2ecc7c",
+    "question": "Which one does not belong to the powers of the President in Taiwan?",
+    "options": [
+      "Promulgate laws",
+      "Grant amnesties",
+      "Declare a war",
+      "Amend the Constitution"
+    ],
+    "type": "單選",
+    "course": "公務實用英語-政府體制介紹",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "Amend the Constitution",
+    "source": "ai_unverified",
+    "created_at": "2026-12-10T05:18:59.463Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "1214706b3ac73db96f29c50065b6e7c73cee926311beadf8100c0fa83324697a",
+    "question": "Which is the best description of Taiwan’s current political system?",
+    "options": [
+      "Democracy",
+      "Monarchy",
+      "Authoritarian regime",
+      "Totalitarian regime"
+    ],
+    "type": "單選",
+    "course": "公務實用英語-政府體制介紹",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "Democracy",
+    "source": "ai_unverified",
+    "created_at": "2026-12-10T05:18:59.464Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "19d3332df33b42397bf36132fa88a0d2fadb2d70654784e33d8bca152547d875",
+    "question": "Which one does not belong to the powers of the Legislative Yuan in Taiwan?&nbsp;",
+    "options": [
+      "Summon members of the Executive Yuan for questions",
+      "Propose to impeach the President",
+      "Make laws and approve national budget",
+      "Interpret the Constitution"
+    ],
+    "type": "單選",
+    "course": "公務實用英語-政府體制介紹",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "Interpret the Constitution",
+    "source": "ai_unverified",
+    "created_at": "2026-12-10T05:18:59.464Z",
+    "review_state": "candidate_ready"
   }
 ]
