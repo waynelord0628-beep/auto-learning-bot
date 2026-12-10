@@ -232,6 +232,11 @@
     "candidate_answer": "因為地方知識需要持續累積，並依照不同目的進行觀察與理解",
     "source": "ai_unverified",
     "created_at": "2026-11-26T09:00:29.585Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-17T09:20:43.580Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   }
 ]
