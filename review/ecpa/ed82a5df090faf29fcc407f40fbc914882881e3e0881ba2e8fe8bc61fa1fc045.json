@@ -283,6 +283,11 @@
     "candidate_answer": "以上皆是",
     "source": "ai_unverified",
     "created_at": "2026-12-04T18:49:08.761Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-17T05:20:07.878Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   }
 ]
