@@ -40,7 +40,12 @@
     "candidate_answer": "另依其他規定處理",
     "source": "ai_unverified",
     "created_at": "2026-12-04T18:47:52.987Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 0,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-10T00:35:45.250Z",
+    "verification_status": "service_error",
+    "service_failures": 1
   },
   {
     "id": "074a31a1d47137ec0df8ac3e8cd94368ab960ca154d38f9013566610543af510",
