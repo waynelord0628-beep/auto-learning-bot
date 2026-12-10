@@ -184,7 +184,12 @@
     "candidate_answer": "把地方文化轉成可被理解與參與的體驗",
     "source": "ai_unverified",
     "created_at": "2026-11-26T09:00:29.585Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-17T08:20:20.936Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   },
   {
     "id": "9347a49b048a380ff33fbee4d965f8b442cff1f7ec063b4f9328402ce519a48f",
