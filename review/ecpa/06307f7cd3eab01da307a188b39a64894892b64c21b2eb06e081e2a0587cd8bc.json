@@ -64,7 +64,12 @@
     "candidate_answer": "一見面就勾肩搭背",
     "source": "ai_unverified",
     "created_at": "2026-12-04T15:06:18.995Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-18T14:20:16.806Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   },
   {
     "id": "27025472799f5e7ca36a65f3a7533ee47abefccd09d9f52b84e7415bbf791a1a",
