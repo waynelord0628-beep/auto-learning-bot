@@ -40,7 +40,12 @@
     "candidate_answer": "擅自進入私人庭院",
     "source": "ai_unverified",
     "created_at": "2026-12-04T15:06:18.984Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-18T14:20:01.377Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   },
   {
     "id": "9c48a635ef77120806edc1eab124d4db3698f33c28745e39c8924c85cbbc3736",
