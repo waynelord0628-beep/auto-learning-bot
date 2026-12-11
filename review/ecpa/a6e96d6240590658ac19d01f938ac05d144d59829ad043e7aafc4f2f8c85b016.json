@@ -349,5 +349,62 @@
     "source": "ai_unverified",
     "created_at": "2026-12-03T09:24:10.282Z",
     "review_state": "candidate_ready"
+  },
+  {
+    "id": "6670d9f692d3f487477d6b0ca18481e2eb9d79167ae71608c0d17495d4409432",
+    "question": "受託業務包括客製化資通系統開發時，依課程內容，受託者應提供下列何者？",
+    "options": [
+      "公司年度營收證明",
+      "資通系統安全性檢測證明",
+      "全體員工財產清冊",
+      "公司所有客戶名單"
+    ],
+    "type": "單選",
+    "course": "資訊服務採購及資安風險管理",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "資通系統安全性檢測證明",
+    "source": "ai_unverified",
+    "created_at": "2026-12-11T06:29:10.065Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "ad5c2d507734ab28b0325a564b256eccddc89bcac2c510dd941807a9ebc09123",
+    "question": "機關辦理資訊服務採購評選時，下列何者屬於資安相關評選項目？",
+    "options": [
+      "投標廠商提供的回饋內容",
+      "廠商資安政策、資安人力配置及相關驗證等資安作為",
+      "廠商的信用評等",
+      "廠商辦公室裝潢風格"
+    ],
+    "type": "單選",
+    "course": "資訊服務採購及資安風險管理",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "廠商資安政策、資安人力配置及相關驗證等資安作為",
+    "source": "ai_unverified",
+    "created_at": "2026-12-11T06:29:10.072Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "0366a19c815d7d5fc7f7c22dc94c63d32fa8c0494e7593ab6934734253fcdb52",
+    "question": "下列何者不屬於課程所列「一般計畫成本總費用」的組成項目？",
+    "options": [
+      "直接薪資",
+      "股票投資收益",
+      "財物費用",
+      "物價調整費"
+    ],
+    "type": "單選",
+    "course": "資訊服務採購及資安風險管理",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "股票投資收益",
+    "source": "ai_unverified",
+    "created_at": "2026-12-11T06:29:10.076Z",
+    "review_state": "candidate_ready"
   }
 ]
