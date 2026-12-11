@@ -587,5 +587,24 @@
     "source": "ai_unverified",
     "created_at": "2026-12-03T09:23:37.849Z",
     "review_state": "candidate_ready"
+  },
+  {
+    "id": "50b37c2f57d256818e667c6a553a8f467ff13547b0035675a08175648f1627d4",
+    "question": "根據資通安全管理法，下列何者「不屬於」公務機關的納管對象？",
+    "options": [
+      "中央機關",
+      "地方機關",
+      "軍事及情報機關",
+      "公法人"
+    ],
+    "type": "單選",
+    "course": "資安事件通報與應變概要",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "公法人",
+    "source": "ai_unverified",
+    "created_at": "2026-12-11T05:15:41.371Z",
+    "review_state": "candidate_ready"
   }
 ]
