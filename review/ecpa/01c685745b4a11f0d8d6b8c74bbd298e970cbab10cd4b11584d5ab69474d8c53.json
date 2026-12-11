@@ -80,7 +80,12 @@
     "candidate_answer": "正確",
     "source": "ai_unverified",
     "created_at": "2026-11-16T11:41:06.897Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-18T08:20:39.650Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   },
   {
     "id": "15dd230cb17e60de95001c6663ffe598ed638d151a0d3e1191b1b252350d729c",
