@@ -136,7 +136,12 @@
     "candidate_answer": "即使不喜歡，也尊重其發聲權利",
     "source": "ai_unverified",
     "created_at": "2026-12-04T15:06:19.042Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-18T15:20:25.035Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   },
   {
     "id": "9c8c7915b20cf9c0681518bbf2d3fda7614275252f49f47f87a1c1fef6ac7535",
