@@ -1,0 +1,382 @@
+[
+  {
+    "id": "40ce2f3955b203bc5f94368a2ed6b94cf89b6a56b43ae689476cdd5810e3d293",
+    "question": "同事想取消一段條列的編號，就把前面的數字一個個刪掉，結果縮排還留著、版面怪怪的。正確的取消方式是什麼 ？",
+    "options": [
+      "改按旁邊的項目符號按鈕",
+      "用空白鍵把文字推回左邊",
+      "刪掉數字後在每段按一次 Enter",
+      "選取那些段落，再按一次編號清單按鈕"
+    ],
+    "type": "單選",
+    "course": "MODA ODF應用工具：Writer文書處理",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "選取那些段落，再按一次編號清單按鈕",
+    "source": "ai_unverified",
+    "created_at": "2026-12-11T08:21:04.073Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "57132a7e4bc219f51c6c70bac3e0eaffe31b8660a10ed056d96e364592274394",
+    "question": "新版的「分散對齊」和原本的「兩端對齊」，差別在哪裡 ？",
+    "options": [
+      "分散對齊只對齊左邊，兩端對齊只對齊右邊",
+      "分散對齊只能用在表格裡的文字",
+      "兩端對齊會連最後一行也拉滿，分散對齊不會",
+      "分散對齊連最後一行也左右撐滿，兩端對齊不會"
+    ],
+    "type": "單選",
+    "course": "MODA ODF應用工具：Writer文書處理",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "兩端對齊會連最後一行也拉滿，分散對齊不會",
+    "source": "ai_unverified",
+    "created_at": "2026-12-11T08:21:04.074Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "7ca9dd1fce32bc0553cf774ba869715ae699e4697171316d23c0949e66588e28",
+    "question": "工具列上「項目符號」與「編號清單」兩個按鈕，差別是什麼 ？",
+    "options": [
+      "項目符號會自動排順序，編號清單不會",
+      "兩個功能相同，只是圖示不一樣",
+      "編號清單只能使用阿拉伯數字編號",
+      "項目符號是圓點方塊沒有順序，編號清單會自己排順序"
+    ],
+    "type": "單選",
+    "course": "MODA ODF應用工具：Writer文書處理",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "項目符號是圓點方塊沒有順序，編號清單會自己排順序",
+    "source": "ai_unverified",
+    "created_at": "2026-12-11T08:21:04.074Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "9b67f58214ecec3c9bd06c940df489adb7650b7c7a4734e9d2d725eddbfc8634",
+    "question": "在「格式」→「段落」的「定位點」頁籤，於位置欄輸入公分數之後，還要做哪一步，這個定位點才會真的加進去 ？",
+    "options": [
+      "按「新增」",
+      "直接按「確定」",
+      "按「全部刪除」",
+      "先選填入字元"
+    ],
+    "type": "單選",
+    "course": "MODA ODF應用工具：Writer文書處理",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "按「新增」",
+    "source": "ai_unverified",
+    "created_at": "2026-12-11T08:21:04.075Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "721bd3aa243eac481b96b4aa30283391d0ce025ab66f7d6c85e6db24b751c75d",
+    "question": "排合約的立約人欄位時，要把甲方與乙方排成上下兩行的「雙行寫入」，應在哪裡設定 ？",
+    "options": [
+      "「格式」→「字元」→「亞洲語言版面配置」頁籤",
+      "「格式」→「段落」→「對齊」頁籤",
+      "「格式」→「欄」，欄數填二",
+      "「插入」→「欄位」→「更多欄位」"
+    ],
+    "type": "單選",
+    "course": "MODA ODF應用工具：Writer文書處理",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "「格式」→「欄」，欄數填二",
+    "source": "ai_unverified",
+    "created_at": "2026-12-11T08:21:04.075Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "fb100f17ba8b74aaf2455b44ceb2ed79921714c5a1dc1375a0c665e478ca8b35",
+    "question": "單據上的金額要顯示成國字大寫，課程中有教的做法是什麼 ？",
+    "options": [
+      "在「表格」→「數字格式」的格式代碼欄輸入一段語法",
+      "在「格式」→「字元」換一套大寫字型",
+      "把阿拉伯數字刪掉，自己改打成國字",
+      "在「數字格式」裡勾選千位分隔符"
+    ],
+    "type": "單選",
+    "course": "MODA ODF應用工具：Writer文書處理",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "在「表格」→「數字格式」的格式代碼欄輸入一段語法",
+    "source": "ai_unverified",
+    "created_at": "2026-12-11T08:21:04.076Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "33b385b56db32f6e5d17141b671431d88a6e903db9f7358f84d4b983a5693bfb",
+    "question": "用「插入」→「目次與索引」做好目錄後，內容又改了、頁碼也跟著變，要怎麼讓目錄同步 ？",
+    "options": [
+      "把目錄刪掉，重新手動打一次",
+      "按 F2 讓系統重新計算一次",
+      "把每個章節重新套用標題樣式",
+      "在目錄上按右鍵，選「更新索引」"
+    ],
+    "type": "單選",
+    "course": "MODA ODF應用工具：Writer文書處理",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "在目錄上按右鍵，選「更新索引」",
+    "source": "ai_unverified",
+    "created_at": "2026-12-11T08:21:04.076Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "d76ebed29a7ae03cade572f8c18c362293f0cf26d4095f546e1ec9440d0e9607",
+    "question": "插入頁碼有兩條路。如果想同時設定頁碼的位置、對齊方式和頁碼格式，應該走哪一條 ？",
+    "options": [
+      "點頁尾浮出來的「插入頁碼」按鈕",
+      "從「插入」選單點「頁碼」，在精靈裡設定",
+      "在頁尾直接打數字，再按置中對齊",
+      "從「格式」選單點「段落」再選頁碼"
+    ],
+    "type": "單選",
+    "course": "MODA ODF應用工具：Writer文書處理",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "從「插入」選單點「頁碼」，在精靈裡設定",
+    "source": "ai_unverified",
+    "created_at": "2026-12-11T08:21:04.077Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "06a4b8e3bd21218fd5594a21dd041a461983986d6623fe980139467896989e52",
+    "question": "ODF 指的是開放文件格式。依影片說明，政府公文交換指定使用的 Writer 文字文件，副檔名是哪一個 ？",
+    "options": [
+      ".ods",
+      ".odt",
+      ".odp",
+      ".docx"
+    ],
+    "type": "單選",
+    "course": "MODA ODF應用工具：Writer文書處理",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": ".odt",
+    "source": "ai_unverified",
+    "created_at": "2026-12-11T08:21:04.077Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "10ca47795eeea00e30a8bb3fc413389d6494d995828a8a0b935454fa2da4db31",
+    "question": "用「插入多張圖片」開啟選檔視窗後，想挑選「不相鄰」的幾張照片，應該怎麼點 ？",
+    "options": [
+      "按住 Shift 鍵一張一張點",
+      "按住 Ctrl 鍵一張一張點",
+      "按住 Alt 鍵一張一張點",
+      "不按任何鍵直接一張一張點"
+    ],
+    "type": "單選",
+    "course": "MODA ODF應用工具：Writer文書處理",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "按住 Ctrl 鍵一張一張點",
+    "source": "ai_unverified",
+    "created_at": "2026-12-11T08:21:04.078Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "67d5b602b1c422503bcaaee60455bfbbb6db2c7ffb88fe8f7e16c6fcda78e52a",
+    "question": "要在 Writer 表格裡加總一欄數字，影片教的做法是先按哪一個鍵開啟公式列，再點 Fx 選總和 ？",
+    "options": [
+      "F5",
+      "F9",
+      "F2",
+      "F11"
+    ],
+    "type": "單選",
+    "course": "MODA ODF應用工具：Writer文書處理",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "F2",
+    "source": "ai_unverified",
+    "created_at": "2026-12-11T08:21:04.079Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "5f6fb9faf9cb1cfdba42f215eca316d48f86ce3f8b3cec7cc22ec2969981d310",
+    "question": "在「格式」→「段落」設定換頁時，「隔斷符」與「帶頁面樣式」分別負責什麼 ？",
+    "options": [
+      "隔斷符讓內容從新的一頁開始，帶頁面樣式決定新頁是直向或橫向",
+      "隔斷符決定新頁是直向或橫向，帶頁面樣式讓內容從新的一頁開始",
+      "隔斷符決定頁碼的格式，帶頁面樣式決定整份文件的字型",
+      "兩者都只負責換頁，任選其中一個勾選即可"
+    ],
+    "type": "單選",
+    "course": "MODA ODF應用工具：Writer文書處理",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "隔斷符讓內容從新的一頁開始，帶頁面樣式決定新頁是直向或橫向",
+    "source": "ai_unverified",
+    "created_at": "2026-12-11T08:21:04.079Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "7e4bcea098e6f12c292cc35118a851282019b158f53ce5715555c22dd10ea585",
+    "question": "使用工具列上的「拓製格式設定」（格式刷）時，如果要把同一個格式連續套用到好幾段，應該怎麼按 ？",
+    "options": [
+      "按住 Shift 再單擊按鈕",
+      "單擊按鈕一次",
+      "雙擊按鈕",
+      "在按鈕上按滑鼠右鍵"
+    ],
+    "type": "單選",
+    "course": "MODA ODF應用工具：Writer文書處理",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "雙擊按鈕",
+    "source": "ai_unverified",
+    "created_at": "2026-12-11T08:21:04.080Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "833b168a4dfbde566f1273a5cd9100acd6ce4c12f210c938392b599c8223eea9",
+    "question": "尺規左邊有上下兩個三角形控制點，拖曳「下面那個」三角形，會影響什麼 ？",
+    "options": [
+      "只有段落的第一行",
+      "段落的右邊界",
+      "整段每一行的左邊位置",
+      "定位點停留的位置"
+    ],
+    "type": "單選",
+    "course": "MODA ODF應用工具：Writer文書處理",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "整段每一行的左邊位置",
+    "source": "ai_unverified",
+    "created_at": "2026-12-11T08:21:04.085Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "c26f43f34de2345978eb243c8e19aa55fc0ce43de5b6203db75b05b2fc81d5ed",
+    "question": "用「格式」→「欄」把整份文件分成兩欄時，勾選「自動調整寬度」有什麼作用 ？",
+    "options": [
+      "自動在兩欄之間加上分隔線",
+      "兩欄的寬度由系統平均分配",
+      "只讓選取的段落分欄",
+      "自動把標題排除在分欄之外"
+    ],
+    "type": "單選",
+    "course": "MODA ODF應用工具：Writer文書處理",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "兩欄的寬度由系統平均分配",
+    "source": "ai_unverified",
+    "created_at": "2026-12-11T08:21:04.094Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "9760b28312393441b7839bafdd419ecd3433946e18a1ea8a63574acea71b06cf",
+    "question": "用合併郵件精靈把名單填進通知單樣板，下列哪一個步驟描述正確 ？",
+    "options": [
+      "第一頁選建立新文件，第二頁文件類型選電子郵件",
+      "第三頁一定要勾選插入地址區塊才能繼續",
+      "第一頁選使用目前的文件，第二頁文件類型選信紙",
+      "第四頁要把稱謂重新輸入一次才能按完成"
+    ],
+    "type": "單選",
+    "course": "MODA ODF應用工具：Writer文書處理",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "第一頁選使用目前的文件，第二頁文件類型選信紙",
+    "source": "ai_unverified",
+    "created_at": "2026-12-11T08:21:04.095Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "81d1d71acfe17948b96d11089aa152b8c2b8a11ef43277490e1dcf40e3856f93",
+    "question": "要建立一個「三階層編號」的清單樣式，應該在樣式面板的哪裡新增 ？",
+    "options": [
+      "在段落樣式那一頁的空白處按右鍵新增",
+      "切到清單樣式，在面板空白處按右鍵新增",
+      "從「表格」選單的數字格式裡新增",
+      "在字元樣式那一頁的空白處按右鍵新增"
+    ],
+    "type": "單選",
+    "course": "MODA ODF應用工具：Writer文書處理",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "切到清單樣式，在面板空白處按右鍵新增",
+    "source": "ai_unverified",
+    "created_at": "2026-12-11T08:21:04.096Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "f044e907ca345ef28f26136abe44caf8b58e758ccc84b8559ff338f4078af439",
+    "question": "你在擬一份左邊是項目、右邊是說明的公文，右邊說明是用空白鍵推齊的。同事把字級改大之後，右邊位置全部跑掉。要讓右邊穩定對齊，應該怎麼做 ？",
+    "options": [
+      "在尺規上設定定位點，再用 Tab 鍵讓文字跳到定位點",
+      "在右側文字前面多補幾個空白，重新推齊",
+      "把整段改成兩端對齊，讓右邊自動切齊",
+      "請同事把字級改回原本的大小"
+    ],
+    "type": "單選",
+    "course": "MODA ODF應用工具：Writer文書處理",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "在尺規上設定定位點，再用 Tab 鍵讓文字跳到定位點",
+    "source": "ai_unverified",
+    "created_at": "2026-12-11T08:21:04.097Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "dcbcd412d17384dcb4e220f6d8d5c84cf7f1c01a5b140689b8b7a652ffbc55fd",
+    "question": "章節報告的頁尾要顯示「章的編號－頁碼」，正確是怎麼做出來的 ？",
+    "options": [
+      "在頁碼精靈裡直接選章節頁碼格式",
+      "每一頁頁尾自己打上章號與頁碼",
+      "章節編號欄位，加上自己打的減號，再加上頁碼欄位",
+      "插入目錄後，用更新索引自動產生"
+    ],
+    "type": "單選",
+    "course": "MODA ODF應用工具：Writer文書處理",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "章節編號欄位，加上自己打的減號，再加上頁碼欄位",
+    "source": "ai_unverified",
+    "created_at": "2026-12-11T08:21:04.097Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "e6f01b9f5ecac22e7b54dd73174985e48beb720f4752b3313dc61ed286e0cb0b",
+    "question": "要把一整個資料夾的 Word 文件一次轉成 ODF 格式，開啟 MODA ODF 主程式後，應從哪裡進入批次轉檔功能 ？",
+    "options": [
+      "「檔案」→「一鍵轉換 ODF」",
+      "「工具」→「合併郵件精靈」",
+      "「格式」→「頁面樣式」",
+      "「檔案」→「精靈」→「文件轉換器」"
+    ],
+    "type": "單選",
+    "course": "MODA ODF應用工具：Writer文書處理",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "「檔案」→「精靈」→「文件轉換器」",
+    "source": "ai_unverified",
+    "created_at": "2026-12-11T08:21:04.097Z",
+    "review_state": "candidate_ready"
+  }
+]
