@@ -1,0 +1,192 @@
+[
+  {
+    "id": "d98a84c95e6160556ff7574a986d86c34cda179ceed472550807156bd1e2633c",
+    "question": "請 AI 自動合併試算表，AI 為了達成任務自行撰寫並執行 Python 程式，過程中卻意外刪除原始檔案。這屬於哪項風險？",
+    "options": [
+      "ASI05 非預期程式碼執行（Unexpected Code Execution）",
+      "ASI06 記憶與上下文污染",
+      "ASI03 身分與權限濫用",
+      "ASI01 目標劫持"
+    ],
+    "type": "單選",
+    "course": "代理型AI應用安全",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": null,
+    "source": "ai_unverified",
+    "created_at": "2026-12-11T02:30:30.209Z",
+    "review_state": "awaiting_candidate"
+  },
+  {
+    "id": "f4a8f26a75fd1fcfd6085e596ea580be7a50cec7a63b5c99fb651db9266f5dd9",
+    "question": "代理型 AI（Agentic AI）與傳統生成式 AI（如聊天機器人）最核心的分水嶺為何？",
+    "options": [
+      "能否理解自然的文字語言與對話內容",
+      "是否具備自主行動能力，能自行拆解步驟與呼叫工具執行",
+      "回答問題時產出的字數長短與語言種類",
+      "是否具備視覺辨識與圖像生成能力"
+    ],
+    "type": "單選",
+    "course": "代理型AI應用安全",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "是否具備自主行動能力，能自行拆解步驟與呼叫工具執行",
+    "source": "ai_unverified",
+    "created_at": "2026-12-11T02:30:30.213Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "8f603d4a11a643f93530e4888985d9dbab057745a7167d9cfe5dd0dc636c7ad5",
+    "question": "關於「控管 人機責任分工」，當 AI 協助產出公務回覆或決策時，責任歸屬原則為何？",
+    "options": [
+      "AI 是責任主體，出錯由 AI 軟體負責",
+      "承辦人可將 AI 的產出結果作為法規免責理由",
+      "AI 提議、人拍板；對外仍以機關與承辦人名義作成，誰核准誰負責",
+      "單位主管不需要負擔任何授權或監督責任"
+    ],
+    "type": "單選",
+    "course": "代理型AI應用安全",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "AI 提議、人拍板；對外仍以機關與承辦人名義作成，誰核准誰負責",
+    "source": "ai_unverified",
+    "created_at": "2026-12-11T02:30:30.215Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "22d1bb029594affa52f4e1c2ce8a9557143679af2534a3a245356dd73622c696",
+    "question": "有人在共用知識庫上傳偽造規定，AI 存入長期記憶後，之後每次被詢問都提供帶有偽造依據的錯誤答覆。這屬於哪項風險？",
+    "options": [
+      "ASI06 記憶與上下文污染（Memory and Context Pollution）",
+      "ASI10 失控代理",
+      "ASI08 級聯失效",
+      "ASI02 工具濫用"
+    ],
+    "type": "單選",
+    "course": "代理型AI應用安全",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "ASI06 記憶與上下文污染（Memory and Context Pollution）",
+    "source": "ai_unverified",
+    "created_at": "2026-12-11T02:30:30.217Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "510a7561903113dcaf5be1f9cf4059d27a38883c91137e8a5bc7c530910ab077",
+    "question": "行政助理 AI 被授予「讀信、寄信、刪信」權限，因收到一封信誘騙而一次寄出 300 封錯誤通知。這主要觸犯何項風險？",
+    "options": [
+      "ASI02 工具濫用與利用（Tool Misuse and Exploitation）",
+      "ASI06 記憶與上下文污染",
+      "ASI04 代理供應鏈弱點",
+      "ASI09 人機信任濫用"
+    ],
+    "type": "單選",
+    "course": "代理型AI應用安全",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "ASI02 工具濫用與利用（Tool Misuse and Exploitation）",
+    "source": "ai_unverified",
+    "created_at": "2026-12-11T02:30:30.222Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "37dd99f222085fe2987f77b7a48dd41cf3c055eba384ffb051284bda35bdb626",
+    "question": "OWASP 代理型應用十大風險（ASI 2026）將風險歸類為四大群，下列對應何者正確？",
+    "options": [
+      "「目標劫持」屬於連鎖失控類",
+      "「身分與權限濫用」屬於權限過大類",
+      "「級聯失效」屬於被操控類",
+      "「非預期程式碼執行」屬於連鎖失控類"
+    ],
+    "type": "單選",
+    "course": "代理型AI應用安全",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "「身分與權限濫用」屬於權限過大類",
+    "source": "ai_unverified",
+    "created_at": "2026-12-11T02:30:30.224Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "2d573ca131f8897b085b199a6f0ad58a64c87e56f04520f66b3e2aa4296817a1",
+    "question": "承辦人在將任務交辦給 AI 代理之前，下列何者「不是」應先確認的四個問題之一？",
+    "options": [
+      "它看得到什麼？（資料等級）",
+      "它能做什麼？（權限範圍）",
+      "它讀的內容可信嗎？（上下文來源）",
+      "它的開發成本是多少？（商業價格）"
+    ],
+    "type": "單選",
+    "course": "代理型AI應用安全",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "它的開發成本是多少？（商業價格）",
+    "source": "ai_unverified",
+    "created_at": "2026-12-11T02:30:30.225Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "287951154f9a6fd2b2f743b0e6dcd9402f7d799bdbc16b6171e6d277be335988",
+    "question": "評估代理型 AI 風險大小時，應確認的三個最關鍵提問，下列何者「不包含」在內？",
+    "options": [
+      "它看得到什麼？（上下文與資料範圍）",
+      "它能做什麼？（工具與系統權限）",
+      "它以誰的名義做？（身分與責任歸屬）",
+      "它的模型參數量有多大？（技術效能規格）"
+    ],
+    "type": "單選",
+    "course": "代理型AI應用安全",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "它的模型參數量有多大？（技術效能規格）",
+    "source": "ai_unverified",
+    "created_at": "2026-12-11T02:30:30.226Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "dd08963fe4a8838f33351fc0ea7d561bda718efe31ea7978481b9d15814f1fa8",
+    "question": "當聊天機器人與代理型 AI 收到同一句惡意指令時，兩者產生的風險有何根本差異？",
+    "options": [
+      "聊天機器人會造成系統斷線，代理型 AI 只會印出錯誤文字",
+      "聊天機器人只會「說錯」，代理型 AI 因為持有權限會「做錯」並造成真實損害",
+      "兩者造成的影響完全一樣，均可透過更新瀏覽器復原",
+      "代理型 AI 會自動關閉帳號以避免發生危險"
+    ],
+    "type": "單選",
+    "course": "代理型AI應用安全",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "聊天機器人只會「說錯」，代理型 AI 因為持有權限會「做錯」並造成真實損害",
+    "source": "ai_unverified",
+    "created_at": "2026-12-11T02:30:30.227Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "1dd981474a129a75d924e2c5a038672599ece420ff04bb25a7349fdb1c75092f",
+    "question": "多個 AI 代理自動接力處理陳情案，收件代理將「撤回」誤判為「確認」，後面代理未經驗證全盤接收並發出錯誤通知。這屬於哪項風險？",
+    "options": [
+      "ASI07 不安全的代理間通訊與 ASI08 級聯失效",
+      "ASI03 身分濫用與 ASI04 供應鏈弱點",
+      "ASI05 程式碼執行與 ASI01 目標劫持",
+      "ASI06 記憶污染與 ASI02 工具濫用"
+    ],
+    "type": "單選",
+    "course": "代理型AI應用安全",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "ASI07 不安全的代理間通訊與 ASI08 級聯失效",
+    "source": "ai_unverified",
+    "created_at": "2026-12-11T02:30:30.228Z",
+    "review_state": "candidate_ready"
+  }
+]
