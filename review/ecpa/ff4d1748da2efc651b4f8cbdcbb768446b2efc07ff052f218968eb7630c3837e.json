@@ -173,7 +173,12 @@
     "candidate_answer": "它的開發成本是多少？（商業價格）",
     "source": "ai_unverified",
     "created_at": "2026-12-11T02:30:30.225Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-18T06:20:29.768Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   },
   {
     "id": "287951154f9a6fd2b2f743b0e6dcd9402f7d799bdbc16b6171e6d277be335988",
