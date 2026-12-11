@@ -16,7 +16,12 @@
     "candidate_answer": "成為完美的人",
     "source": "ai_unverified",
     "created_at": "2026-12-04T15:06:18.976Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-18T13:21:53.284Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   },
   {
     "id": "0fa3cd7bc73f0cb43f7769cd12f8c772be6aea38cf9eb3f5ed7d77c5a53960bb",
