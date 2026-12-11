@@ -149945,5 +149945,30 @@
       "model": null,
       "checked_at": "2026-12-11T00:20:43.545Z"
     }
+  },
+  {
+    "question": "代理型 AI（Agentic AI）與傳統生成式 AI（如聊天機器人）最核心的分水嶺為何？",
+    "type": "單選",
+    "options": [
+      "能否理解自然的文字語言與對話內容",
+      "是否具備自主行動能力，能自行拆解步驟與呼叫工具執行",
+      "回答問題時產出的字數長短與語言種類",
+      "是否具備視覺辨識與圖像生成能力"
+    ],
+    "course": "代理型AI應用安全",
+    "answer": "是否具備自主行動能力，能自行拆解步驟與呼叫工具執行",
+    "source": "official_source_reviewed",
+    "source_review": {
+      "answer": "是否具備自主行動能力，能自行拆解步驟與呼叫工具執行",
+      "sources": [
+        {
+          "url": "https://learn.microsoft.com/en-us/azure/security/fundamentals/shared-responsibility-ai-agent",
+          "quote": "It decomposes goals, reasons over intermediate results, and reprompts itself many times before returning."
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-11T04:21:08.476Z"
+    }
   }
 ]
