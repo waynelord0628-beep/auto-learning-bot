@@ -101,7 +101,12 @@
     "candidate_answer": "ASI06 記憶與上下文污染（Memory and Context Pollution）",
     "source": "ai_unverified",
     "created_at": "2026-12-11T02:30:30.217Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-18T05:20:15.738Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   },
   {
     "id": "510a7561903113dcaf5be1f9cf4059d27a38883c91137e8a5bc7c530910ab077",
