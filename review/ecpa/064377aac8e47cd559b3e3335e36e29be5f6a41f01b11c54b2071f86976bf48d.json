@@ -264,5 +264,24 @@
     "source": "ai_unverified",
     "created_at": "2026-12-11T01:51:23.143Z",
     "review_state": "candidate_ready"
+  },
+  {
+    "id": "8b08a1693a5bc6072c47b13e1a07f08481c1a8ff7702fe16cc888b3171fe834c",
+    "question": "甲依政府資訊公開法向乙機關請求提供政府資訊，如無其他法律特別規定，乙機關為准駁決定之處理期間如何？",
+    "options": [
+      "受理申請提供之日起15日內為准駁之決定，必要時，得予延長，延長之期間不得逾15日",
+      "應於2個月內為准駁之決定，不得延長",
+      "受理申請提供之日起30日內為准駁之決定，必要時，得予延長，延長之期間不得逾30日",
+      "受理申請提供之日起20日內為准駁之決定，必要時，得予延長，延長之期間不得逾20日"
+    ],
+    "type": "單選",
+    "course": "政府資訊公開法（基礎訓練）",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": null,
+    "source": "ai_unverified",
+    "created_at": "2026-12-11T02:03:29.579Z",
+    "review_state": "awaiting_candidate"
   }
 ]
