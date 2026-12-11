@@ -10,13 +10,31 @@
     ],
     "type": "單選",
     "course": "社工督導人員：如何在實務工作中維護社工人員之執業安全",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "不要接近武器，鼓勵對方多談話",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-03T22:43:29.350Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-18T00:20:45.615Z",
+    "verification_status": "source_supported",
+    "service_failures": 0,
+    "source_review": {
+      "answer": "不要接近武器，鼓勵對方多談話",
+      "sources": [
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15340724293",
+          "title": "社工督導人員：如何在實務工作中維護社工人員之執業安全《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-11T00:20:33.728Z"
+    },
+    "resolved_answer": "不要接近武器，鼓勵對方多談話"
   },
   {
     "id": "b9b2c78551114c9bda72d80747ddb826b8c22eec6d1368eedd50df3bcb5e2617",
@@ -29,13 +47,27 @@
     ],
     "type": "單選",
     "course": "社工督導人員：如何在實務工作中維護社工人員之執業安全",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "運用拖延戰術，使對方有時間冷靜下來",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-03T22:43:29.351Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "運用拖延戰術，使對方有時間冷靜下來",
+      "sources": [
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15340724293",
+          "title": "社工督導人員：如何在實務工作中維護社工人員之執業安全《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-11T00:20:34.356Z"
+    },
+    "resolved_answer": "運用拖延戰術，使對方有時間冷靜下來",
+    "verification_status": "source_supported"
   },
   {
     "id": "6f4d60396e29f515d3929217aa1218b46961426d77fc4b0bf33a2cac8fa6bc0d",
@@ -48,13 +80,27 @@
     ],
     "type": "單選",
     "course": "社工督導人員：如何在實務工作中維護社工人員之執業安全",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "以上皆是",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-03T22:43:29.352Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "以上皆是",
+      "sources": [
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15340724293",
+          "title": "社工督導人員：如何在實務工作中維護社工人員之執業安全《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-11T00:20:35.003Z"
+    },
+    "resolved_answer": "以上皆是",
+    "verification_status": "source_supported"
   },
   {
     "id": "e781588e9d5eaf82949ddbdb8d8ed0cd4ebd50b1c3fc963fc0354a14b92c02d7",
@@ -67,13 +113,27 @@
     ],
     "type": "單選",
     "course": "社工督導人員：如何在實務工作中維護社工人員之執業安全",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "在往返機構途中發現安全危害事件不須通報",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-03T22:43:29.355Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "在往返機構途中發現安全危害事件不須通報",
+      "sources": [
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15340724293",
+          "title": "社工督導人員：如何在實務工作中維護社工人員之執業安全《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-11T00:20:35.725Z"
+    },
+    "resolved_answer": "在往返機構途中發現安全危害事件不須通報",
+    "verification_status": "source_supported"
   },
   {
     "id": "8ad741a1ffa8ef7868a7b4f6d22acb739d70be6ad3bd774619a51d419e526235",
@@ -84,13 +144,27 @@
     ],
     "type": "是非",
     "course": "社工督導人員：如何在實務工作中維護社工人員之執業安全",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "錯誤",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-03T22:43:29.358Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "錯誤",
+      "sources": [
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15340724293",
+          "title": "社工督導人員：如何在實務工作中維護社工人員之執業安全《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-11T00:20:36.345Z"
+    },
+    "resolved_answer": "錯誤",
+    "verification_status": "source_supported"
   },
   {
     "id": "216da40b653b9583d7dd22ca165ebff4026e5b14457c4a6a647c8ff6d397185e",
@@ -101,13 +175,27 @@
     ],
     "type": "是非",
     "course": "社工督導人員：如何在實務工作中維護社工人員之執業安全",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-03T22:43:29.360Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15340724293",
+          "title": "社工督導人員：如何在實務工作中維護社工人員之執業安全《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-11T00:20:36.964Z"
+    },
+    "resolved_answer": "正確",
+    "verification_status": "source_supported"
   },
   {
     "id": "90a7fc2b4c4c9d7063c637290f365494a68e3a4874b0d89716bc83955b37e268",
@@ -118,13 +206,27 @@
     ],
     "type": "是非",
     "course": "社工督導人員：如何在實務工作中維護社工人員之執業安全",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-03T22:43:29.362Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15340724293",
+          "title": "社工督導人員：如何在實務工作中維護社工人員之執業安全《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-11T00:20:37.662Z"
+    },
+    "resolved_answer": "正確",
+    "verification_status": "source_supported"
   },
   {
     "id": "976ba50f78e20fdf10d87f80cfa01d139a34644c4a0c0916d8d10da5ce1c4da1",
@@ -154,13 +256,27 @@
     ],
     "type": "是非",
     "course": "社工督導人員：如何在實務工作中維護社工人員之執業安全",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "錯誤",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-03T22:43:29.364Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15340724293",
+          "title": "社工督導人員：如何在實務工作中維護社工人員之執業安全《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-11T00:20:37.681Z"
+    },
+    "resolved_answer": "正確",
+    "verification_status": "source_supported"
   },
   {
     "id": "2c2de1b5ced8ca0b238723c8ee7727308f5a54ec3f8bc586a3428bdb94dc897e",
@@ -190,13 +306,27 @@
     ],
     "type": "是非",
     "course": "社工督導人員：如何在實務工作中維護社工人員之執業安全",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-03T22:44:14.521Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15340724293",
+          "title": "社工督導人員：如何在實務工作中維護社工人員之執業安全《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-11T00:20:38.306Z"
+    },
+    "resolved_answer": "正確",
+    "verification_status": "source_supported"
   },
   {
     "id": "901dba3552872cd670758b058394060df00885a21ea9fa90ab4e023ffe6c4185",
@@ -207,13 +337,27 @@
     ],
     "type": "是非",
     "course": "社工督導人員：如何在實務工作中維護社工人員之執業安全",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-03T22:44:14.522Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15340724293",
+          "title": "社工督導人員：如何在實務工作中維護社工人員之執業安全《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-11T00:20:38.930Z"
+    },
+    "resolved_answer": "正確",
+    "verification_status": "source_supported"
   },
   {
     "id": "6a0cf80eb2550b2126367baaa5e522d710500352ce9c09a6802d1cd6d314dbb3",
@@ -226,13 +370,27 @@
     ],
     "type": "單選",
     "course": "社工督導人員：如何在實務工作中維護社工人員之執業安全",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "安全密碼",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-03T22:44:14.522Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "安全密碼",
+      "sources": [
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15340724293",
+          "title": "社工督導人員：如何在實務工作中維護社工人員之執業安全《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-11T00:20:39.545Z"
+    },
+    "resolved_answer": "安全密碼",
+    "verification_status": "source_supported"
   },
   {
     "id": "cec15de8ead7b015247dc0b4095620aad1bea2cc1c83a577c56e2170989a362d",
@@ -262,13 +420,27 @@
     ],
     "type": "是非",
     "course": "社工督導人員：如何在實務工作中維護社工人員之執業安全",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "錯誤",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-03T22:44:14.523Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "錯誤",
+      "sources": [
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15340724293",
+          "title": "社工督導人員：如何在實務工作中維護社工人員之執業安全《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-11T00:20:40.054Z"
+    },
+    "resolved_answer": "錯誤",
+    "verification_status": "source_supported"
   },
   {
     "id": "389918038c1044e97d43ea6d77fe11c780567f119f42ace93d0c2c6cb88ff955",
@@ -298,13 +470,27 @@
     ],
     "type": "是非",
     "course": "社工督導人員：如何在實務工作中維護社工人員之執業安全",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-03T22:44:14.524Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "錯誤",
+      "sources": [
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15340724293",
+          "title": "社工督導人員：如何在實務工作中維護社工人員之執業安全《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-11T00:20:40.639Z"
+    },
+    "resolved_answer": "錯誤",
+    "verification_status": "source_supported"
   },
   {
     "id": "00b58ba852364ccf5d3bb472a80a20dea43a03d8ee27da5a7fe2910fd2310105",
@@ -336,13 +522,27 @@
     ],
     "type": "單選",
     "course": "社工督導人員：如何在實務工作中維護社工人員之執業安全",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "以上皆是",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-03T22:44:50.797Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "以上皆是",
+      "sources": [
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15340724293",
+          "title": "社工督導人員：如何在實務工作中維護社工人員之執業安全《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-11T00:20:41.112Z"
+    },
+    "resolved_answer": "以上皆是",
+    "verification_status": "source_supported"
   },
   {
     "id": "5de82daaee66d0b2a94698b5ca424902b3af330cef596f5d7404b9c9072b7281",
@@ -355,13 +555,27 @@
     ],
     "type": "單選",
     "course": "社工督導人員：如何在實務工作中維護社工人員之執業安全",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "室內空調調整成涼爽的溫度",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-03T22:44:50.799Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "室內空調調整成涼爽的溫度",
+      "sources": [
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15340724293",
+          "title": "社工督導人員：如何在實務工作中維護社工人員之執業安全《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-11T00:20:41.591Z"
+    },
+    "resolved_answer": "室內空調調整成涼爽的溫度",
+    "verification_status": "source_supported"
   },
   {
     "id": "7f33d211d60eb43f513cac203e27790a56beb418ad010169f26fa5fd58f00475",
@@ -372,13 +586,27 @@
     ],
     "type": "是非",
     "course": "社工督導人員：如何在實務工作中維護社工人員之執業安全",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "錯誤",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-03T22:44:50.800Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "錯誤",
+      "sources": [
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15340724293",
+          "title": "社工督導人員：如何在實務工作中維護社工人員之執業安全《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-11T00:20:42.261Z"
+    },
+    "resolved_answer": "錯誤",
+    "verification_status": "source_supported"
   },
   {
     "id": "844c2a87d35605f5d929b2044a658e8d4c1d351653e19e31f19970e3aa5ec699",
@@ -430,13 +658,27 @@
     ],
     "type": "是非",
     "course": "社工督導人員：如何在實務工作中維護社工人員之執業安全",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-03T22:44:50.802Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15340724293",
+          "title": "社工督導人員：如何在實務工作中維護社工人員之執業安全《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-11T00:20:42.891Z"
+    },
+    "resolved_answer": "正確",
+    "verification_status": "source_supported"
   },
   {
     "id": "6631a59a1e96fbb3758365d27b9888cd83940a8c21fcb8ad2dbaf8f86be1c821",
@@ -449,12 +691,26 @@
     ],
     "type": "單選",
     "course": "社工督導人員：如何在實務工作中維護社工人員之執業安全",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "社工服務機構代號",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-03T22:44:50.803Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "社工服務機構代號",
+      "sources": [
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15340724293",
+          "title": "社工督導人員：如何在實務工作中維護社工人員之執業安全《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-11T00:20:43.545Z"
+    },
+    "resolved_answer": "社工服務機構代號",
+    "verification_status": "source_supported"
   }
 ]
