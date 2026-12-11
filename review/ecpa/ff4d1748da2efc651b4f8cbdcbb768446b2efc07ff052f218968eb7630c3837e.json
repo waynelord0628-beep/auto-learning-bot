@@ -245,6 +245,11 @@
     "candidate_answer": "ASI07 不安全的代理間通訊與 ASI08 級聯失效",
     "source": "ai_unverified",
     "created_at": "2026-12-11T02:30:30.228Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-18T07:20:47.553Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   }
 ]
