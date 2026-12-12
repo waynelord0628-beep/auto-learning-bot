@@ -88,7 +88,12 @@
     "candidate_answer": "作為基礎分析與理解工具",
     "source": "ai_unverified",
     "created_at": "2026-11-26T10:13:14.384Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-19T05:21:02.782Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   },
   {
     "id": "d053e2893d092185e5ce9e99f5d367a0a9d4471072f1a01e0bae69f449819c00",
