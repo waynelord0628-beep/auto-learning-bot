@@ -161,13 +161,31 @@
     ],
     "type": "是非",
     "course": "建築物能效標示與永續發展趨勢",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-15T04:27:20.974Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-19T03:20:28.653Z",
+    "verification_status": "source_supported",
+    "service_failures": 0,
+    "source_review": {
+      "answer": "錯誤",
+      "sources": [
+        {
+          "url": "https://www.moi.gov.tw/News_Content.aspx?n=9&s=311645&sms=9009",
+          "quote": "第2階段適用對象包括：公有新建公共集會類（A-1集會表演）、商業類（B-1娛樂場所、B-2商場百貨、B-3餐飲場所、B-4旅館）及休閒、文教類（D-1健身休閒、D-2文教設施）建築物，自113年7月1日起"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-12T03:20:26.538Z"
+    },
+    "resolved_answer": "錯誤"
   },
   {
     "id": "007f7b03ed7ffc27a660c978dda81fc3674ebc27a7fae59dd7caf7c84c573137",

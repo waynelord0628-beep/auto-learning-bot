@@ -150558,5 +150558,28 @@
       "model": null,
       "checked_at": "2026-12-12T01:21:19.047Z"
     }
+  },
+  {
+    "question": "公有新建建築能效標示制度自2023年7月1日起分階段實施,公共集會類1類建築 最先實施?",
+    "type": "是非",
+    "options": [
+      "正確",
+      "錯誤"
+    ],
+    "course": "建築物能效標示與永續發展趨勢",
+    "answer": "錯誤",
+    "source": "official_source_reviewed",
+    "source_review": {
+      "answer": "錯誤",
+      "sources": [
+        {
+          "url": "https://www.moi.gov.tw/News_Content.aspx?n=9&s=311645&sms=9009",
+          "quote": "第2階段適用對象包括：公有新建公共集會類（A-1集會表演）、商業類（B-1娛樂場所、B-2商場百貨、B-3餐飲場所、B-4旅館）及休閒、文教類（D-1健身休閒、D-2文教設施）建築物，自113年7月1日起"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-12T03:20:26.538Z"
+    }
   }
 ]
