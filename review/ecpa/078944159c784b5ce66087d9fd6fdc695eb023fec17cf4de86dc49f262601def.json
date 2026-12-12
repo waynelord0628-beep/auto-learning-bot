@@ -40,7 +40,12 @@
     "candidate_answer": "2018年",
     "source": "ai_unverified",
     "created_at": "2026-11-26T10:13:14.383Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-19T04:20:44.938Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   },
   {
     "id": "dec8ef7816c81f2c559ef2bd6154b03d03669a3bcf45c5c1d33f154fe25c87c7",
