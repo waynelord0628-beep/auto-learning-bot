@@ -64,7 +64,12 @@
     "candidate_answer": "少子化",
     "source": "ai_unverified",
     "created_at": "2026-11-26T10:13:14.383Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-19T05:20:29.703Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   },
   {
     "id": "67f427bd2d06396d7c3abf40586634529b924e2310387dd379f84139697c64d9",
