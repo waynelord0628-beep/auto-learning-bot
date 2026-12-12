@@ -150581,5 +150581,28 @@
       "model": "gpt-6-luna",
       "checked_at": "2026-12-12T03:20:26.538Z"
     }
+  },
+  {
+    "question": "建築能效標示及綠建築標章,已獲金融監督管理委員會納入《永續經濟活動篩選標準》",
+    "type": "是非",
+    "options": [
+      "正確",
+      "錯誤"
+    ],
+    "course": "建築物能效標示與永續發展趨勢",
+    "answer": "正確",
+    "source": "official_source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://www.abri.gov.tw/cp.aspx?n=22334",
+          "quote": "金融監督管理委員會已於113年12月31日公布第二版「永續經濟活動認定參考指引」，將綠建築標章、建築能效標示、低碳建築標示、綠建材標章及智慧建築標章納入永續經濟活動篩選標準"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-12T04:19:58.983Z"
+    }
   }
 ]
