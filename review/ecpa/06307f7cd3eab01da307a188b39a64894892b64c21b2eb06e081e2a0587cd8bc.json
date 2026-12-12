@@ -208,7 +208,12 @@
     "candidate_answer": "不要替地方代言",
     "source": "ai_unverified",
     "created_at": "2026-12-04T15:06:19.076Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-19T00:20:27.544Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   },
   {
     "id": "96c1c6047f1af1d298f45d7b45ee42da098d7a3b0a96db7f99af92188069a9c0",
