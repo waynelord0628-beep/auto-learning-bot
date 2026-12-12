@@ -10,13 +10,31 @@
     ],
     "type": "單選",
     "course": "公民與政治權(含轉型正義)",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "和解政策",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-09T08:43:48.968Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-19T10:20:09.220Z",
+    "verification_status": "source_supported",
+    "service_failures": 0,
+    "source_review": {
+      "answer": "和解政策",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2025/02/ee_347.html",
+          "title": "「公民與政治權(含轉型正義)」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-12T10:19:58.818Z"
+    },
+    "resolved_answer": "和解政策"
   },
   {
     "id": "eaf677fb7b423b6755714ccb6e80f97f5fb012317bcb6ebe7afff9609970c608",
@@ -29,13 +47,27 @@
     ],
     "type": "單選",
     "course": "公民與政治權(含轉型正義)",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "部分特赦",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-09T08:43:48.974Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "部分特赦",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2025/02/ee_347.html",
+          "title": "「公民與政治權(含轉型正義)」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-12T10:19:59.537Z"
+    },
+    "resolved_answer": "部分特赦",
+    "verification_status": "source_supported"
   },
   {
     "id": "f497c2c74c263009e0eb4a7433a273a2020d0fc82cd6dbc62d98adc028d824aa",
@@ -46,13 +78,27 @@
     ],
     "type": "是非",
     "course": "公民與政治權(含轉型正義)",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "錯誤",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-09T08:43:48.975Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "錯誤",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2025/02/ee_347.html",
+          "title": "「公民與政治權(含轉型正義)」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-12T10:20:00.231Z"
+    },
+    "resolved_answer": "錯誤",
+    "verification_status": "source_supported"
   },
   {
     "id": "417e899ee5ccafc722869c8dcf3b01712b5550acb177bc231628223b64e4ce19",
@@ -63,13 +109,27 @@
     ],
     "type": "是非",
     "course": "公民與政治權(含轉型正義)",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-09T08:43:48.976Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2025/02/ee_347.html",
+          "title": "「公民與政治權(含轉型正義)」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-12T10:20:00.999Z"
+    },
+    "resolved_answer": "正確",
+    "verification_status": "source_supported"
   },
   {
     "id": "a59a69c0ef175a18ae8bb444b7a9120e32ee97fdcc5baf3ae92bb232959b627f",
@@ -82,13 +142,27 @@
     ],
     "type": "單選",
     "course": "公民與政治權(含轉型正義)",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "鞏固民主",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-09T08:43:48.977Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "追究加害者責任",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2025/02/ee_347.html",
+          "title": "「公民與政治權(含轉型正義)」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-12T10:20:01.587Z"
+    },
+    "resolved_answer": "追究加害者責任",
+    "verification_status": "source_supported"
   },
   {
     "id": "b15a2829db420d3536cfef9a4f602900dbfa3ebc217faddf00b2832fc24bec84",
@@ -101,13 +175,27 @@
     ],
     "type": "單選",
     "course": "公民與政治權(含轉型正義)",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "以上皆是",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-09T08:43:48.978Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "以上皆是",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2025/02/ee_347.html",
+          "title": "「公民與政治權(含轉型正義)」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-12T10:20:02.051Z"
+    },
+    "resolved_answer": "以上皆是",
+    "verification_status": "source_supported"
   },
   {
     "id": "0c2b9eec3441d7fb2a69d1f1001ace5a91045d78beab7961ae9e3e59caaddb34",
@@ -118,13 +206,27 @@
     ],
     "type": "是非",
     "course": "公民與政治權(含轉型正義)",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-09T08:43:48.979Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2025/02/ee_347.html",
+          "title": "「公民與政治權(含轉型正義)」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-12T10:20:02.624Z"
+    },
+    "resolved_answer": "正確",
+    "verification_status": "source_supported"
   },
   {
     "id": "d289cd5d68d012893e651b19ba4c48f7d8bed835329d551084ddcb2249307354",
@@ -137,13 +239,27 @@
     ],
     "type": "單選",
     "course": "公民與政治權(含轉型正義)",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "以上皆是",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-09T08:43:48.981Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "以上皆是",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2025/02/ee_347.html",
+          "title": "「公民與政治權(含轉型正義)」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-12T10:20:03.125Z"
+    },
+    "resolved_answer": "以上皆是",
+    "verification_status": "source_supported"
   },
   {
     "id": "a92c9a8ba370d62975801920825e0fec9decbcad1caba5ccdd4ad98830f49cad",
@@ -156,13 +272,27 @@
     ],
     "type": "單選",
     "course": "公民與政治權(含轉型正義)",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "普遍特赦",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-09T08:43:48.982Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "空白特赦",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2025/02/ee_347.html",
+          "title": "「公民與政治權(含轉型正義)」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-12T10:20:03.739Z"
+    },
+    "resolved_answer": "空白特赦",
+    "verification_status": "source_supported"
   },
   {
     "id": "9c8ead0a43a6f8d81c22b44ea687002550fe1b8b9a8fc089df3a71051cd4bcb4",
@@ -173,13 +303,27 @@
     ],
     "type": "是非",
     "course": "公民與政治權(含轉型正義)",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-09T08:43:48.983Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "錯誤",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2025/02/ee_347.html",
+          "title": "「公民與政治權(含轉型正義)」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-12T10:20:04.486Z"
+    },
+    "resolved_answer": "錯誤",
+    "verification_status": "source_supported"
   },
   {
     "id": "5a349e9842bbb5cb314c28a029bf1f4d31d2a3822ca5627f0944a7636becac92",
@@ -192,13 +336,27 @@
     ],
     "type": "單選",
     "course": "公民與政治權(含轉型正義)",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "壓抑政策",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-09T08:44:27.084Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "壓抑政策",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2025/02/ee_347.html",
+          "title": "「公民與政治權(含轉型正義)」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-12T10:20:05.083Z"
+    },
+    "resolved_answer": "壓抑政策",
+    "verification_status": "source_supported"
   },
   {
     "id": "6c5b744cf7cafd0980557e9ccec711e8dc970549280f31147496e05697ff408e",
@@ -211,13 +369,27 @@
     ],
     "type": "單選",
     "course": "公民與政治權(含轉型正義)",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "加害人負擔舉證責任",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-09T08:44:27.085Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "加害人負擔舉證責任",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2025/02/ee_347.html",
+          "title": "「公民與政治權(含轉型正義)」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-12T10:20:05.874Z"
+    },
+    "resolved_answer": "加害人負擔舉證責任",
+    "verification_status": "source_supported"
   },
   {
     "id": "305239af6f2cd1d95bb113112f743469b8ea5857a5229de52f0131c2dd700a5d",
@@ -228,13 +400,27 @@
     ],
     "type": "是非",
     "course": "公民與政治權(含轉型正義)",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-09T08:44:27.086Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2025/02/ee_347.html",
+          "title": "「公民與政治權(含轉型正義)」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-12T10:20:06.553Z"
+    },
+    "resolved_answer": "正確",
+    "verification_status": "source_supported"
   },
   {
     "id": "8302921ee0705fa473f4448cd5d85db9716bba81ef285a3adf6fb502980ec155",
@@ -247,12 +433,26 @@
     ],
     "type": "單選",
     "course": "公民與政治權(含轉型正義)",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "黨產之處理及運用",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-10T00:22:17.553Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "黨產之處理及運用",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2025/02/ee_347.html",
+          "title": "「公民與政治權(含轉型正義)」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-12T10:20:07.081Z"
+    },
+    "resolved_answer": "黨產之處理及運用",
+    "verification_status": "source_supported"
   }
 ]
