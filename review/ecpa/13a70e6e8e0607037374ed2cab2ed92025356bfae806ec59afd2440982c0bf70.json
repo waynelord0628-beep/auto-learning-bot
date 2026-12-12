@@ -136,7 +136,12 @@
     "candidate_answer": "以「森林系」或「農學系」做出獨特定位",
     "source": "ai_unverified",
     "created_at": "2026-11-26T09:36:06.495Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-19T14:20:16.380Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   },
   {
     "id": "7336745d21e7d3a2c5974b748c58d4ab78814eaccc8d4af2aaee13c59be6461f",
