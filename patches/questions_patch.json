@@ -150944,5 +150944,28 @@
       "model": null,
       "checked_at": "2026-12-12T10:20:07.081Z"
     }
+  },
+  {
+    "question": "受理揭弊機關認非其主管事項時，得逕予結案而無須移送。",
+    "type": "是非",
+    "options": [
+      "正確",
+      "錯誤"
+    ],
+    "course": "公益揭弊者保護法說明",
+    "answer": "錯誤",
+    "source": "official_source_reviewed",
+    "source_review": {
+      "answer": "錯誤",
+      "sources": [
+        {
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=I0070012",
+          "quote": "受理揭弊機關經判定揭弊內容非其主管事項時，應將案件移送各權責機關，並通知揭弊者。"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-12T10:20:55.352Z"
+    }
   }
 ]

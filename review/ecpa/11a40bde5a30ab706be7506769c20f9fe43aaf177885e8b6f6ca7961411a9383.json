@@ -239,17 +239,31 @@
     ],
     "type": "是非",
     "course": "公益揭弊者保護法說明",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "錯誤",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-10-01T15:10:09.155Z",
-    "review_state": "candidate_ready",
-    "verify_attempts": 1,
+    "review_state": "source_reviewed",
+    "verify_attempts": 2,
     "verify_policy": "course_first_v2",
-    "verify_after": "2026-10-27T08:41:55.807Z",
-    "verification_status": "insufficient_sources"
+    "verify_after": "2026-12-19T10:21:02.634Z",
+    "verification_status": "source_supported",
+    "service_failures": 0,
+    "source_review": {
+      "answer": "錯誤",
+      "sources": [
+        {
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=I0070012",
+          "quote": "受理揭弊機關經判定揭弊內容非其主管事項時，應將案件移送各權責機關，並通知揭弊者。"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-12T10:20:55.352Z"
+    },
+    "resolved_answer": "錯誤"
   },
   {
     "id": "a42729a0d7a6c21d1111521fba899daff1cb36eb263a70a06cd9145f9875fe4c",
