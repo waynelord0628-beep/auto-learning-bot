@@ -28,13 +28,31 @@
     ],
     "type": "是非",
     "course": "海洋保育：以科學為基礎的海洋與海岸管理",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "錯誤",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-25T16:07:55.003Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-19T01:20:11.776Z",
+    "verification_status": "source_supported",
+    "service_failures": 0,
+    "source_review": {
+      "answer": "錯誤",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2025/03/ee_75.html",
+          "title": "「海洋保育：以科學為基礎的海洋與海岸管理」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-12T01:19:59.078Z"
+    },
+    "resolved_answer": "錯誤"
   },
   {
     "id": "e6f52a348feae4144ab767cd956aa2f9fd0db147deb6a9aa956150c55af731a4",
@@ -45,13 +63,27 @@
     ],
     "type": "是非",
     "course": "海洋保育：以科學為基礎的海洋與海岸管理",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-25T16:07:55.004Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2025/03/ee_75.html",
+          "title": "「海洋保育：以科學為基礎的海洋與海岸管理」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-12T01:20:00.241Z"
+    },
+    "resolved_answer": "正確",
+    "verification_status": "source_supported"
   },
   {
     "id": "feffaea5ab87a099831e370e11241cecd14126b20f9467051e7ee73a9d281129",
@@ -62,13 +94,27 @@
     ],
     "type": "是非",
     "course": "海洋保育：以科學為基礎的海洋與海岸管理",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-25T16:07:55.007Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2025/03/ee_75.html",
+          "title": "「海洋保育：以科學為基礎的海洋與海岸管理」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-12T01:20:01.310Z"
+    },
+    "resolved_answer": "正確",
+    "verification_status": "source_supported"
   },
   {
     "id": "a969bae2dbd9e3c622a680aa9f9b6c26b25be975af58cd691064dd23387f3fb5",
@@ -79,13 +125,27 @@
     ],
     "type": "是非",
     "course": "海洋保育：以科學為基礎的海洋與海岸管理",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-25T16:07:55.009Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2025/03/ee_75.html",
+          "title": "「海洋保育：以科學為基礎的海洋與海岸管理」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-12T01:20:02.338Z"
+    },
+    "resolved_answer": "正確",
+    "verification_status": "source_supported"
   },
   {
     "id": "5d8dacd166b55a44da543eb78aedf7225c03dadc3baed14a2338b02c836a5c32",
@@ -116,13 +176,27 @@
     ],
     "type": "單選",
     "course": "海洋保育：以科學為基礎的海洋與海岸管理",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "蒸汽機",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-25T16:07:55.012Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "蒸汽機",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2025/03/ee_75.html",
+          "title": "「海洋保育：以科學為基礎的海洋與海岸管理」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-12T01:20:04.400Z"
+    },
+    "resolved_answer": "蒸汽機",
+    "verification_status": "source_supported"
   },
   {
     "id": "6369d11c98455046b4e3d9e82f929174dae1db9b4537e522f601250100638c76",
@@ -133,13 +207,27 @@
     ],
     "type": "是非",
     "course": "海洋保育：以科學為基礎的海洋與海岸管理",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "錯誤",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-25T16:07:55.013Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "錯誤",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2025/03/ee_75.html",
+          "title": "「海洋保育：以科學為基礎的海洋與海岸管理」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-12T01:20:05.412Z"
+    },
+    "resolved_answer": "錯誤",
+    "verification_status": "source_supported"
   },
   {
     "id": "6f419c9efc9ec28c46615cb1acef65cd911485e60ab4603cf96262ffef560c0c",
@@ -170,13 +258,27 @@
     ],
     "type": "是非",
     "course": "海洋保育：以科學為基礎的海洋與海岸管理",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-25T16:07:55.016Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2025/03/ee_75.html",
+          "title": "「海洋保育：以科學為基礎的海洋與海岸管理」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-12T01:20:06.405Z"
+    },
+    "resolved_answer": "正確",
+    "verification_status": "source_supported"
   },
   {
     "id": "64db22a70b423e1c9f63ba99e25066be44ed964d36c01b0ca3778afe7619d3d0",
@@ -250,13 +352,27 @@
     ],
     "type": "單選",
     "course": "海洋保育：以科學為基礎的海洋與海岸管理",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "DPSIR",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-25T16:23:52.531Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "DPSIR",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2025/03/ee_75.html",
+          "title": "「海洋保育：以科學為基礎的海洋與海岸管理」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-12T01:20:07.322Z"
+    },
+    "resolved_answer": "DPSIR",
+    "verification_status": "source_supported"
   },
   {
     "id": "e2db3eb5c0049ecb1a456f5639df25c7c3370d80b05e0d0056b27a424b6e2eb8",
@@ -267,12 +383,26 @@
     ],
     "type": "是非",
     "course": "海洋保育：以科學為基礎的海洋與海岸管理",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-25T16:23:52.532Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2025/03/ee_75.html",
+          "title": "「海洋保育：以科學為基礎的海洋與海岸管理」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-12T01:20:08.598Z"
+    },
+    "resolved_answer": "正確",
+    "verification_status": "source_supported"
   }
 ]
