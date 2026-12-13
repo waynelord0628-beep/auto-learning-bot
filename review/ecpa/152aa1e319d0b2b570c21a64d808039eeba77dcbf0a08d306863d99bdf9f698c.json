@@ -141,7 +141,12 @@
     "candidate_answer": "摘要、評論、辯論",
     "source": "ai_unverified",
     "created_at": "2026-12-04T14:31:23.320Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-20T09:20:47.505Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   },
   {
     "id": "2df216017524e805234f02ad447c41d7ffba37ae74050cfadc472c4ab342f69a",
