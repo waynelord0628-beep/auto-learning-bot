@@ -88,7 +88,12 @@
     "candidate_answer": "更多細節並重複關鍵字",
     "source": "ai_unverified",
     "created_at": "2026-12-04T16:17:50.417Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-20T00:20:35.885Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   },
   {
     "id": "b8fc7edf25c3833d339bb0363e1bb66b9e6a61582b875a3bb2562a02dc694b31",
