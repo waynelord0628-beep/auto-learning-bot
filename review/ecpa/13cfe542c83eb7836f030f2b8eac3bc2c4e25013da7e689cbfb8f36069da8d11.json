@@ -10,13 +10,31 @@
     ],
     "type": "單選",
     "course": "預算與經費執行",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "其他機關派遣之公務車",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-08T05:42:00.513Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-20T03:20:03.898Z",
+    "verification_status": "source_supported",
+    "service_failures": 0,
+    "source_review": {
+      "answer": "其他機關之家人休假，搭乘其駕駛之自用汽車，其加油已請領國旅卡補助",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2025/01/ee_50.html",
+          "title": "「預算與經費執行(委任)」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-13T03:19:52.614Z"
+    },
+    "resolved_answer": "其他機關之家人休假，搭乘其駕駛之自用汽車，其加油已請領國旅卡補助"
   },
   {
     "id": "40bda946a83c04a20ced0e169a035aadabd73133e6c5b1080aaacfd14df75343",
@@ -29,13 +47,27 @@
     ],
     "type": "單選",
     "course": "預算與經費執行",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "稅課收入5%",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-08T05:42:00.516Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "稅課收入5%",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2025/01/ee_50.html",
+          "title": "「預算與經費執行(委任)」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-13T03:19:53.408Z"
+    },
+    "resolved_answer": "稅課收入5%",
+    "verification_status": "source_supported"
   },
   {
     "id": "4d65de2407eee71e2b703dd556ab0bd87a14991f796c89aa38ba837945f10910",
@@ -48,13 +80,27 @@
     ],
     "type": "單選",
     "course": "預算與經費執行",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "國內出差旅費報支要點",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-08T05:42:00.524Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "國內出差旅費報支要點",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2025/01/ee_50.html",
+          "title": "「預算與經費執行(委任)」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-13T03:19:54.246Z"
+    },
+    "resolved_answer": "國內出差旅費報支要點",
+    "verification_status": "source_supported"
   },
   {
     "id": "b0aa3e47fac6e60be92adc05161cc24ec75a1151e9ca47a587dc21b8e9cf77e9",
@@ -67,13 +113,27 @@
     ],
     "type": "單選",
     "course": "預算與經費執行",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "飛機票",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-08T05:42:00.528Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "膳雜費",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2025/01/ee_50.html",
+          "title": "「預算與經費執行(委任)」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-13T03:19:54.828Z"
+    },
+    "resolved_answer": "膳雜費",
+    "verification_status": "source_supported"
   },
   {
     "id": "bab3b6e39c8d4be1528d623b0bb9ba68e515e20075e8dc4b9f741212fdaa3c88",
@@ -86,13 +146,27 @@
     ],
     "type": "單選",
     "course": "預算與經費執行",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "住宿費",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-08T05:42:00.529Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "住宿費",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2025/01/ee_50.html",
+          "title": "「預算與經費執行(委任)」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-13T03:19:55.387Z"
+    },
+    "resolved_answer": "住宿費",
+    "verification_status": "source_supported"
   },
   {
     "id": "a7fa382fb5d8e266f63228732adc3631d19ce135cb4401e89e7024cd2744864e",
@@ -105,13 +179,27 @@
     ],
     "type": "單選",
     "course": "預算與經費執行",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "當日往返之住宿費，機關未使用經費結報系統，應檢據覈實報支",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-08T05:42:00.531Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "當日往返之高鐵票，機關未使用經費結報系統，無需檢據覈實報支",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2025/01/ee_50.html",
+          "title": "「預算與經費執行(委任)」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-13T03:19:55.882Z"
+    },
+    "resolved_answer": "當日往返之高鐵票，機關未使用經費結報系統，無需檢據覈實報支",
+    "verification_status": "source_supported"
   },
   {
     "id": "241bf359eada75f0bcc3efb0b7ae04600d31a52922ea7d4b03921aa068635cfd",
@@ -124,13 +212,27 @@
     ],
     "type": "單選",
     "course": "預算與經費執行",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "人事費流入至業務費數額，不得超過人事費原預算20%",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-08T05:42:00.537Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "業務費流入至設備及投資，不得超過設備及投資原預算20%",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2025/01/ee_50.html",
+          "title": "「預算與經費執行(委任)」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-13T03:19:56.741Z"
+    },
+    "resolved_answer": "業務費流入至設備及投資，不得超過設備及投資原預算20%",
+    "verification_status": "source_supported"
   },
   {
     "id": "8a57a15834ff8c6398494434de2c7d4ceec672b69ed9ac75520a0826419389e5",
@@ -143,13 +245,27 @@
     ],
     "type": "單選",
     "course": "預算與經費執行",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "單位預算",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-08T05:42:00.540Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "單位預算",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2025/01/ee_50.html",
+          "title": "「預算與經費執行(委任)」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-13T03:19:57.354Z"
+    },
+    "resolved_answer": "單位預算",
+    "verification_status": "source_supported"
   },
   {
     "id": "f3758025282fdeff49647652f56cf732fc9e0549518d7b0a6f5f0aecc750ff33",
@@ -162,13 +278,27 @@
     ],
     "type": "單選",
     "course": "預算與經費執行",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "決算歲入",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-08T05:42:00.541Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "決算歲入",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2025/01/ee_50.html",
+          "title": "「預算與經費執行(委任)」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-13T03:19:57.921Z"
+    },
+    "resolved_answer": "決算歲入",
+    "verification_status": "source_supported"
   },
   {
     "id": "dc171ebc7040318570caee4672b23d174f4974e016273ae6977b796be232fcd9",
@@ -181,13 +311,27 @@
     ],
     "type": "單選",
     "course": "預算與經費執行",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "交通部轉投資50%以上之事業",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-08T05:42:00.547Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "交通部轉投資50%以下之事業",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2025/01/ee_50.html",
+          "title": "「預算與經費執行(委任)」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-13T03:19:58.553Z"
+    },
+    "resolved_answer": "交通部轉投資50%以下之事業",
+    "verification_status": "source_supported"
   },
   {
     "id": "9bf7e9c3639cfa71c930469d0bb12f274d91c178fddc936b17885dbe31aa7491",
@@ -200,13 +344,27 @@
     ],
     "type": "單選",
     "course": "預算與經費執行",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "特別預算",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-08T05:42:39.204Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "特別預算",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2025/01/ee_50.html",
+          "title": "「預算與經費執行(委任)」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-13T03:19:59.182Z"
+    },
+    "resolved_answer": "特別預算",
+    "verification_status": "source_supported"
   },
   {
     "id": "ae6f414a92216ad0ba4859b4c4ba53529640057e803a27d9b414e318d75eb5cf",
@@ -219,13 +377,27 @@
     ],
     "type": "單選",
     "course": "預算與經費執行",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "應標示廣告",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-08T05:42:39.206Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "應標示廣告",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2025/01/ee_50.html",
+          "title": "「預算與經費執行(委任)」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-13T03:19:59.813Z"
+    },
+    "resolved_answer": "應標示廣告",
+    "verification_status": "source_supported"
   },
   {
     "id": "807537b7050f87d2db6468d4ec99b392b9c3010123c40f7d6b356d02a2a63a4e",
@@ -238,13 +410,27 @@
     ],
     "type": "單選",
     "course": "預算與經費執行",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
     "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-08T05:43:08.468Z",
-    "review_state": "awaiting_candidate"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "一般性補助款由主計總處按公式分配",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2025/01/ee_50.html",
+          "title": "「預算與經費執行(委任)」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-13T03:20:00.599Z"
+    },
+    "resolved_answer": "一般性補助款由主計總處按公式分配",
+    "verification_status": "source_supported"
   },
   {
     "id": "897ef6097e9278c1fd21ece1656311be43a756876583e9abb9a4183da05ae105",
@@ -257,13 +443,27 @@
     ],
     "type": "單選",
     "course": "預算與經費執行",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
     "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-08T05:43:08.469Z",
-    "review_state": "awaiting_candidate"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "得核實報支一日雜費",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2025/01/ee_50.html",
+          "title": "「預算與經費執行(委任)」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-13T03:20:01.254Z"
+    },
+    "resolved_answer": "得核實報支一日雜費",
+    "verification_status": "source_supported"
   },
   {
     "id": "5a80294ff3b5d2680a06fe9d2bf891d919fdbdcff008f05d30e905cfb59e406b",
@@ -276,12 +476,26 @@
     ],
     "type": "單選",
     "course": "預算與經費執行",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "每年還本上限",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-08T05:51:28.736Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "每年還本下限",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2025/01/ee_50.html",
+          "title": "「預算與經費執行(委任)」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-13T03:20:01.967Z"
+    },
+    "resolved_answer": "每年還本下限",
+    "verification_status": "source_supported"
   }
 ]
