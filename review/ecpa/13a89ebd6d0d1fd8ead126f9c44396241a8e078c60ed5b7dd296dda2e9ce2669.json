@@ -112,7 +112,12 @@
     "candidate_answer": "以上皆是",
     "source": "ai_unverified",
     "created_at": "2026-12-04T16:17:50.418Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-20T01:20:30.667Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   },
   {
     "id": "b2ea22d0df374c1dd845982e2101f34ae1a0c90ba920aba8319faf40c49d86c2",
