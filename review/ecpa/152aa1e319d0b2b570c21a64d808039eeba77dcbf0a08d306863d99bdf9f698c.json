@@ -38,7 +38,12 @@
     "candidate_answer": "audio",
     "source": "ai_unverified",
     "created_at": "2026-12-04T14:31:23.316Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-20T08:20:10.077Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   },
   {
     "id": "4b975ff4c76ab4b1ccbf577e94f4c9ca3d00a9e3db8226b7da3262e8290605b5",
