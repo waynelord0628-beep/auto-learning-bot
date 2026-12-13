@@ -184,7 +184,12 @@
     "candidate_answer": "可以讓雙手勞動帶動大腦記憶",
     "source": "ai_unverified",
     "created_at": "2026-12-04T16:17:50.424Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-20T02:20:16.221Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   },
   {
     "id": "85de0d429d1ce889230446f4b5a5358bcc5b4739057329e2d6bb542b5c843898",
