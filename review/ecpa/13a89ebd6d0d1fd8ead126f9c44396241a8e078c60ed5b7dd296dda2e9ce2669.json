@@ -64,7 +64,12 @@
     "candidate_answer": "一起做事情，例如做菜或整理農具",
     "source": "ai_unverified",
     "created_at": "2026-12-04T16:17:50.415Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-20T00:20:19.663Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   },
   {
     "id": "e333a52bff85e5ef2d7eb07a54bcc80826493e82f8414db654bd7c4d49f997c3",
