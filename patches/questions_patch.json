@@ -151392,5 +151392,28 @@
       "model": null,
       "checked_at": "2026-12-13T03:20:32.108Z"
     }
+  },
+  {
+    "question": "在 Gemini Notebook 中，完成「影片摘要」後，若要將影片分享給他人觀看，不需要將筆記本存取權限設定為公開，即可分享影片內容。",
+    "type": "是非",
+    "options": [
+      "正確",
+      "錯誤"
+    ],
+    "course": "AI語音軟體辨識處理與應用",
+    "answer": "錯誤",
+    "source": "official_source_reviewed",
+    "source_review": {
+      "answer": "錯誤",
+      "sources": [
+        {
+          "url": "https://www.cc.ntu.edu.tw/chinese/epaper/home/20250920_007404.html",
+          "quote": "確認筆記本已與接收者共用或設為公開 (開放「知道連結的使用者」存取)，且檢視者擁有「完整筆記本」存取權 (而不只是「僅限對話」)。"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-13T09:20:05.250Z"
+    }
   }
 ]
