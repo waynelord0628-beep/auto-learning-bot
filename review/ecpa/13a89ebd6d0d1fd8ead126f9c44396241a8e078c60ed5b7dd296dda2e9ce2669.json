@@ -136,7 +136,12 @@
     "candidate_answer": "長時間蹲點與陪伴",
     "source": "ai_unverified",
     "created_at": "2026-12-04T16:17:50.420Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-20T01:20:49.020Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   },
   {
     "id": "953f3230ef8c45afa872368614828ab6af6d577f315bca6c1a4c556476c4945e",
