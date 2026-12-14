@@ -10,13 +10,31 @@
     ],
     "type": "單選",
     "course": "家庭暴力加害人評估及社區處遇",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "經過冷靜的思考所做出的行動。",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-03T11:10:20.083Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-21T11:21:26.252Z",
+    "verification_status": "source_supported",
+    "service_failures": 0,
+    "source_review": {
+      "answer": "經過冷靜的思考所做出的行動。",
+      "sources": [
+        {
+          "url": "https://www.rodiyer.idv.tw/2026/02/blog-post_25.html",
+          "title": "【解答】家庭暴力加害人評估及社區處遇 - 拉里拉雜"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-14T11:21:07.710Z"
+    },
+    "resolved_answer": "經過冷靜的思考所做出的行動。"
   },
   {
     "id": "7298db53e58bd0e71030dfd507efc9e56bddfb51f654c61aa67e0a8619546236",
@@ -30,13 +48,27 @@
     ],
     "type": "單選",
     "course": "家庭暴力加害人評估及社區處遇",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "情境型",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-03T11:10:20.084Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "情境型",
+      "sources": [
+        {
+          "url": "https://www.rodiyer.idv.tw/2026/02/blog-post_25.html",
+          "title": "【解答】家庭暴力加害人評估及社區處遇 - 拉里拉雜"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-14T11:21:08.629Z"
+    },
+    "resolved_answer": "情境型",
+    "verification_status": "source_supported"
   },
   {
     "id": "df6c89c2af0d225c9e573c7e0d844567f321bfe5c822e2919db3cc1e668284ce",
@@ -49,13 +81,27 @@
     ],
     "type": "單選",
     "course": "家庭暴力加害人評估及社區處遇",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "以上皆是。",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-03T11:10:20.086Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "以上皆是。",
+      "sources": [
+        {
+          "url": "https://www.rodiyer.idv.tw/2026/02/blog-post_25.html",
+          "title": "【解答】家庭暴力加害人評估及社區處遇 - 拉里拉雜"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-14T11:21:09.520Z"
+    },
+    "resolved_answer": "以上皆是。",
+    "verification_status": "source_supported"
   },
   {
     "id": "899171bfc26727a6a07248d2030bf62079f0c5172eebde0a9083f20f994f1183",
@@ -68,13 +114,27 @@
     ],
     "type": "單選",
     "course": "家庭暴力加害人評估及社區處遇",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "治療關係",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-03T11:10:20.087Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "自身的療效因子",
+      "sources": [
+        {
+          "url": "https://www.rodiyer.idv.tw/2026/02/blog-post_25.html",
+          "title": "【解答】家庭暴力加害人評估及社區處遇 - 拉里拉雜"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-14T11:21:10.450Z"
+    },
+    "resolved_answer": "自身的療效因子",
+    "verification_status": "source_supported"
   },
   {
     "id": "3301815cc5d71314c20761ede7dc8467fef497d7979d1a44c22c1c4a018b0d53",
@@ -87,13 +147,27 @@
     ],
     "type": "單選",
     "course": "家庭暴力加害人評估及社區處遇",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "以上皆是。",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-03T11:10:20.088Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "以上皆是。",
+      "sources": [
+        {
+          "url": "https://www.rodiyer.idv.tw/2026/02/blog-post_25.html",
+          "title": "【解答】家庭暴力加害人評估及社區處遇 - 拉里拉雜"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-14T11:21:11.411Z"
+    },
+    "resolved_answer": "以上皆是。",
+    "verification_status": "source_supported"
   },
   {
     "id": "5c7dae460315ebefd9f4f44f1c01c89ad20a168f57908b7f1966a0a642e19b85",
@@ -106,13 +180,27 @@
     ],
     "type": "單選",
     "course": "家庭暴力加害人評估及社區處遇",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "經濟弱勢",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-03T11:10:20.089Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "經濟弱勢",
+      "sources": [
+        {
+          "url": "https://www.rodiyer.idv.tw/2026/02/blog-post_25.html",
+          "title": "【解答】家庭暴力加害人評估及社區處遇 - 拉里拉雜"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-14T11:21:12.419Z"
+    },
+    "resolved_answer": "經濟弱勢",
+    "verification_status": "source_supported"
   },
   {
     "id": "4856f6e37d6492c9c0f5e4aca572e283b42dd84967dad3f548ceb27d5adf698b",
@@ -125,13 +213,27 @@
     ],
     "type": "單選",
     "course": "家庭暴力加害人評估及社區處遇",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "當個案穩定時可直接告知將結束服務關係。",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-03T11:10:20.089Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "當個案穩定時可直接告知將結束服務關係。",
+      "sources": [
+        {
+          "url": "https://www.rodiyer.idv.tw/2026/02/blog-post_25.html",
+          "title": "【解答】家庭暴力加害人評估及社區處遇 - 拉里拉雜"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-14T11:21:13.288Z"
+    },
+    "resolved_answer": "當個案穩定時可直接告知將結束服務關係。",
+    "verification_status": "source_supported"
   },
   {
     "id": "53c1ce184594e1fd6d8a5dc643f37318cff822a7e83f6a32f56d260a96849d47",
@@ -144,13 +246,27 @@
     ],
     "type": "單選",
     "course": "家庭暴力加害人評估及社區處遇",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "維持階段",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-03T11:10:20.090Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "維持階段",
+      "sources": [
+        {
+          "url": "https://www.rodiyer.idv.tw/2026/02/blog-post_25.html",
+          "title": "【解答】家庭暴力加害人評估及社區處遇 - 拉里拉雜"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-14T11:21:14.032Z"
+    },
+    "resolved_answer": "維持階段",
+    "verification_status": "source_supported"
   },
   {
     "id": "09894fc6ba1e4a4a89e5de706d04fa123e9fbb46a7c3282d98ff90f92ce2b547",
@@ -163,13 +279,27 @@
     ],
     "type": "單選",
     "course": "家庭暴力加害人評估及社區處遇",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "評估個案計畫完整，為確保被害人安全以及個案狀況穩定，將尋求警政/家防官協助，並在有必要時請衛生單位後送就醫。",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-03T11:10:20.091Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "評估個案計畫完整，為確保被害人安全以及個案狀況穩定，將尋求警政/家防官協助，並在有必要時請衛生單位後送就醫。",
+      "sources": [
+        {
+          "url": "https://www.rodiyer.idv.tw/2026/02/blog-post_25.html",
+          "title": "【解答】家庭暴力加害人評估及社區處遇 - 拉里拉雜"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-14T11:21:14.840Z"
+    },
+    "resolved_answer": "評估個案計畫完整，為確保被害人安全以及個案狀況穩定，將尋求警政/家防官協助，並在有必要時請衛生單位後送就醫。",
+    "verification_status": "source_supported"
   },
   {
     "id": "ad8387c5226980b57c19c4595f71b150cdda2fff793c955f1d95366ad655d4f2",
@@ -183,13 +313,27 @@
     ],
     "type": "單選",
     "course": "家庭暴力加害人評估及社區處遇",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "沉思前期",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-03T11:10:20.092Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "沉思期",
+      "sources": [
+        {
+          "url": "https://www.rodiyer.idv.tw/2026/02/blog-post_25.html",
+          "title": "【解答】家庭暴力加害人評估及社區處遇 - 拉里拉雜"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-14T11:21:15.750Z"
+    },
+    "resolved_answer": "沉思期",
+    "verification_status": "source_supported"
   },
   {
     "id": "091c8285faa5f3f6ece525d28eef01517251fca05372ae099d041a92cf5ed8ef",
@@ -203,13 +347,27 @@
     ],
     "type": "單選",
     "course": "家庭暴力加害人評估及社區處遇",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "衝動型",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-03T11:11:07.081Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "衝動型",
+      "sources": [
+        {
+          "url": "https://www.rodiyer.idv.tw/2026/02/blog-post_25.html",
+          "title": "【解答】家庭暴力加害人評估及社區處遇 - 拉里拉雜"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-14T11:21:15.803Z"
+    },
+    "resolved_answer": "衝動型",
+    "verification_status": "source_supported"
   },
   {
     "id": "4eadb6eb09c1b8ac0312b8b69c6a8adfb02e0dfaca3794f9eb59717a63fd5124",
@@ -222,13 +380,27 @@
     ],
     "type": "單選",
     "course": "家庭暴力加害人評估及社區處遇",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "只要忘記了就不會被情緒影響。",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-03T11:11:07.093Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "只要忘記了就不會被情緒影響。",
+      "sources": [
+        {
+          "url": "https://www.rodiyer.idv.tw/2026/02/blog-post_25.html",
+          "title": "【解答】家庭暴力加害人評估及社區處遇 - 拉里拉雜"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-14T11:21:16.792Z"
+    },
+    "resolved_answer": "只要忘記了就不會被情緒影響。",
+    "verification_status": "source_supported"
   },
   {
     "id": "38eedb330d8e19b713cfc79ebe1d99f3680b3cb860e1a4885528903ff32337c8",
@@ -241,13 +413,27 @@
     ],
     "type": "單選",
     "course": "家庭暴力加害人評估及社區處遇",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "交差了事",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-03T11:11:07.096Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "交差了事",
+      "sources": [
+        {
+          "url": "https://www.rodiyer.idv.tw/2026/02/blog-post_25.html",
+          "title": "【解答】家庭暴力加害人評估及社區處遇 - 拉里拉雜"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-14T11:21:17.582Z"
+    },
+    "resolved_answer": "交差了事",
+    "verification_status": "source_supported"
   },
   {
     "id": "15c7a56c68572f7459747507532a299823444e2ad52e848538038bbce1717f2d",
@@ -260,13 +446,27 @@
     ],
     "type": "單選",
     "course": "家庭暴力加害人評估及社區處遇",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "100下",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-03T11:11:07.103Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "100下",
+      "sources": [
+        {
+          "url": "https://www.rodiyer.idv.tw/2026/02/blog-post_25.html",
+          "title": "【解答】家庭暴力加害人評估及社區處遇 - 拉里拉雜"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-14T11:21:18.818Z"
+    },
+    "resolved_answer": "100下",
+    "verification_status": "source_supported"
   },
   {
     "id": "f0d936d7a021b618e80bb009d324be945ef048453537f51ef32c7ee3cd234fbe",
@@ -280,13 +480,27 @@
     ],
     "type": "單選",
     "course": "家庭暴力加害人評估及社區處遇",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "準備期",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-03T11:11:07.111Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "準備期",
+      "sources": [
+        {
+          "url": "https://www.rodiyer.idv.tw/2026/02/blog-post_25.html",
+          "title": "【解答】家庭暴力加害人評估及社區處遇 - 拉里拉雜"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-14T11:21:19.779Z"
+    },
+    "resolved_answer": "準備期",
+    "verification_status": "source_supported"
   },
   {
     "id": "7e432dc970b1baef50ca4451936bfd2c5fb10a080aaf8104653d9d190c0280d8",
@@ -300,13 +514,27 @@
     ],
     "type": "單選",
     "course": "家庭暴力加害人評估及社區處遇",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "準備期",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-03T11:11:51.435Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "準備期",
+      "sources": [
+        {
+          "url": "https://www.rodiyer.idv.tw/2026/02/blog-post_25.html",
+          "title": "【解答】家庭暴力加害人評估及社區處遇 - 拉里拉雜"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-14T11:21:20.786Z"
+    },
+    "resolved_answer": "準備期",
+    "verification_status": "source_supported"
   },
   {
     "id": "e43e00a2e7f5ab587fee0b8da1624a6d36e94dfbb0b1702fbd89e58151f72f97",
@@ -319,13 +547,27 @@
     ],
     "type": "單選",
     "course": "家庭暴力加害人評估及社區處遇",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "以上皆是。",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-03T11:11:51.436Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "以上皆是。",
+      "sources": [
+        {
+          "url": "https://www.rodiyer.idv.tw/2026/02/blog-post_25.html",
+          "title": "【解答】家庭暴力加害人評估及社區處遇 - 拉里拉雜"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-14T11:21:21.681Z"
+    },
+    "resolved_answer": "以上皆是。",
+    "verification_status": "source_supported"
   },
   {
     "id": "15c28b240ec36f5b3bce49a45cc6cb1fa452abe7f3d48922f0877ce404c9c901",
@@ -338,13 +580,27 @@
     ],
     "type": "單選",
     "course": "家庭暴力加害人評估及社區處遇",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "傾聽與理解",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-03T11:11:51.437Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "透過警政轉介",
+      "sources": [
+        {
+          "url": "https://www.rodiyer.idv.tw/2026/02/blog-post_25.html",
+          "title": "【解答】家庭暴力加害人評估及社區處遇 - 拉里拉雜"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-14T11:21:22.888Z"
+    },
+    "resolved_answer": "透過警政轉介",
+    "verification_status": "source_supported"
   },
   {
     "id": "d59c896d2849e20b55e14af50b278f078b20b2ffaa7a4c031e500de88e4f1a37",
@@ -357,12 +613,26 @@
     ],
     "type": "單選",
     "course": "家庭暴力加害人評估及社區處遇",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "提供正確的觀念。",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-03T11:11:51.438Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "提供正確的觀念。",
+      "sources": [
+        {
+          "url": "https://www.rodiyer.idv.tw/2026/02/blog-post_25.html",
+          "title": "【解答】家庭暴力加害人評估及社區處遇 - 拉里拉雜"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-14T11:21:23.713Z"
+    },
+    "resolved_answer": "提供正確的觀念。",
+    "verification_status": "source_supported"
   }
 ]
