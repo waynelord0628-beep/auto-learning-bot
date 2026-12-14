@@ -243,7 +243,12 @@
     "candidate_answer": "由供氣HEPA流至操作區，再流過排氣HEPA排出或再回流",
     "source": "ai_unverified",
     "created_at": "2026-11-13T10:14:25.617Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-21T06:20:39.957Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   },
   {
     "id": "44c281458a13d7341d9586fd982ea2d3d7d11bc213536901be825f95c0a613e6",
