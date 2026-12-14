@@ -197,7 +197,12 @@
     "candidate_answer": "CNS 15970",
     "source": "ai_unverified",
     "created_at": "2026-11-13T10:13:43.176Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-21T05:21:46.774Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   },
   {
     "id": "88760072b17c692b428aae578f6ffe6f3d8a4a79cbe3f95b4c596fa57ca2bde7",
