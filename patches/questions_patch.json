@@ -151415,5 +151415,30 @@
       "model": "gpt-6-luna",
       "checked_at": "2026-12-13T09:20:05.250Z"
     }
+  },
+  {
+    "question": "根據課程內容，下列何者屬於老年同志可能面臨的社會處境？",
+    "type": "單選",
+    "options": [
+      "社會普遍充分了解老年同志需求",
+      "不同身分背景的老年同志需求可能各不相同",
+      "所有照顧機構皆能完全接受失能感染者入住",
+      "老年同志的照顧需求與一般高齡者完全相同，沒有差異"
+    ],
+    "course": "性別(跨性別)敏感議題",
+    "answer": "不同身分背景的老年同志需求可能各不相同",
+    "source": "official_source_reviewed",
+    "source_review": {
+      "answer": "不同身分背景的老年同志需求可能各不相同",
+      "sources": [
+        {
+          "url": "https://www.gender.ey.gov.tw/Multimedia/System/Notes/DealData.aspx?sn=PsKAvsFoXLFcIub5I5r%21GA%40%40",
+          "quote": "這樣的改變並非一體適用所有同志，個別的資源不同，處境不同，出櫃壓力也很不一樣。特別是從不瞭解同志、歧視同志的年代走過來的老年同志"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-14T01:20:52.284Z"
+    }
   }
 ]

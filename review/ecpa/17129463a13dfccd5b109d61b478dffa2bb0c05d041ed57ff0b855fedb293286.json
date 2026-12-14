@@ -195,17 +195,31 @@
     ],
     "type": "單選",
     "course": "性別(跨性別)敏感議題",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "不同身分背景的老年同志需求可能各不相同",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-09-15T13:09:59.793Z",
-    "review_state": "candidate_ready",
-    "verify_attempts": 1,
+    "review_state": "source_reviewed",
+    "verify_attempts": 2,
     "verify_policy": "course_first_v2",
-    "verify_after": "2026-10-27T08:41:56.390Z",
-    "verification_status": "insufficient_sources"
+    "verify_after": "2026-12-21T01:20:54.667Z",
+    "verification_status": "source_supported",
+    "service_failures": 0,
+    "source_review": {
+      "answer": "不同身分背景的老年同志需求可能各不相同",
+      "sources": [
+        {
+          "url": "https://www.gender.ey.gov.tw/Multimedia/System/Notes/DealData.aspx?sn=PsKAvsFoXLFcIub5I5r%21GA%40%40",
+          "quote": "這樣的改變並非一體適用所有同志，個別的資源不同，處境不同，出櫃壓力也很不一樣。特別是從不瞭解同志、歧視同志的年代走過來的老年同志"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-14T01:20:52.284Z"
+    },
+    "resolved_answer": "不同身分背景的老年同志需求可能各不相同"
   },
   {
     "id": "6eaf70b3522fc1ca09702cee915b9c6a315c3e5c13f7526202c530e788ed26f2",
