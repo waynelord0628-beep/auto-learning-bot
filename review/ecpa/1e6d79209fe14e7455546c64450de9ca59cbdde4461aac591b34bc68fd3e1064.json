@@ -27,13 +27,31 @@
     ],
     "type": "是非",
     "course": "【海洋安全】國際海事安全的前瞻及策進-海難救助的現況與案例",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "錯誤",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-26T20:35:52.723Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-21T11:22:16.934Z",
+    "verification_status": "source_supported",
+    "service_failures": 0,
+    "source_review": {
+      "answer": "錯誤",
+      "sources": [
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15337758613",
+          "title": "【海洋安全】國際海事安全的前瞻及策進-海難救助的現況與案例《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-14T11:21:59.163Z"
+    },
+    "resolved_answer": "錯誤"
   },
   {
     "id": "538e42b64609d981362dc9c1b6bf875d05255e4ec7f61159982bbd826d11039d",
@@ -44,13 +62,27 @@
     ],
     "type": "是非",
     "course": "【海洋安全】國際海事安全的前瞻及策進-海難救助的現況與案例",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-26T20:35:52.723Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15337758613",
+          "title": "【海洋安全】國際海事安全的前瞻及策進-海難救助的現況與案例《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-14T11:22:00.069Z"
+    },
+    "resolved_answer": "正確",
+    "verification_status": "source_supported"
   },
   {
     "id": "a873e7c8ab6b190924e4a1a2edb5df50ea28d157cc6f303d2b908cfc852768f7",
@@ -61,13 +93,27 @@
     ],
     "type": "是非",
     "course": "【海洋安全】國際海事安全的前瞻及策進-海難救助的現況與案例",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-26T20:35:52.724Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "錯誤",
+      "sources": [
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15337758613",
+          "title": "【海洋安全】國際海事安全的前瞻及策進-海難救助的現況與案例《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-14T11:22:00.958Z"
+    },
+    "resolved_answer": "錯誤",
+    "verification_status": "source_supported"
   },
   {
     "id": "00c2c8d2bd9bd95a7cb712fb4273bbbdded03cc34a212e030a8eaaefcea2d9a6",
@@ -80,13 +126,27 @@
     ],
     "type": "單選",
     "course": "【海洋安全】國際海事安全的前瞻及策進-海難救助的現況與案例",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "SAR",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-26T20:35:52.724Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "SAR",
+      "sources": [
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15337758613",
+          "title": "【海洋安全】國際海事安全的前瞻及策進-海難救助的現況與案例《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-14T11:22:01.956Z"
+    },
+    "resolved_answer": "SAR",
+    "verification_status": "source_supported"
   },
   {
     "id": "675927e69a9f8d758458a503c3e702f3dba72b2288fcce636aba639b80e1ac01",
@@ -116,13 +176,27 @@
     ],
     "type": "是非",
     "course": "【海洋安全】國際海事安全的前瞻及策進-海難救助的現況與案例",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-26T20:35:52.726Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "錯誤",
+      "sources": [
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15337758613",
+          "title": "【海洋安全】國際海事安全的前瞻及策進-海難救助的現況與案例《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-14T11:22:02.825Z"
+    },
+    "resolved_answer": "錯誤",
+    "verification_status": "source_supported"
   },
   {
     "id": "a02bd950b9a75c55b4870f84fc8bd3a2a6fac5d245df700f1b56809b36b78bae",
@@ -133,13 +207,27 @@
     ],
     "type": "是非",
     "course": "【海洋安全】國際海事安全的前瞻及策進-海難救助的現況與案例",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-26T20:35:52.726Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15337758613",
+          "title": "【海洋安全】國際海事安全的前瞻及策進-海難救助的現況與案例《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-14T11:22:03.926Z"
+    },
+    "resolved_answer": "正確",
+    "verification_status": "source_supported"
   },
   {
     "id": "029129773bd76cbca347ec588a945c14ed44f26a134e23fe7158c3b733386b0b",
@@ -152,13 +240,27 @@
     ],
     "type": "單選",
     "course": "【海洋安全】國際海事安全的前瞻及策進-海難救助的現況與案例",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "115",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-26T20:35:52.727Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "118",
+      "sources": [
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15337758613",
+          "title": "【海洋安全】國際海事安全的前瞻及策進-海難救助的現況與案例《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-14T11:22:04.773Z"
+    },
+    "resolved_answer": "118",
+    "verification_status": "source_supported"
   },
   {
     "id": "069be9aadaa92ba2fbf82072b49ddb0ec85bfb8de1abe39c1a02dc71ed44ea22",
@@ -171,13 +273,27 @@
     ],
     "type": "單選",
     "course": "【海洋安全】國際海事安全的前瞻及策進-海難救助的現況與案例",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "美國",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-26T20:35:52.727Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "美國",
+      "sources": [
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15337758613",
+          "title": "【海洋安全】國際海事安全的前瞻及策進-海難救助的現況與案例《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-14T11:22:05.671Z"
+    },
+    "resolved_answer": "美國",
+    "verification_status": "source_supported"
   },
   {
     "id": "d3480f0467ccdd3f1c1fca8e017b10feb4553919064220c9d559094793cfe6bb",
@@ -188,13 +304,27 @@
     ],
     "type": "是非",
     "course": "【海洋安全】國際海事安全的前瞻及策進-海難救助的現況與案例",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-26T20:36:36.923Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15337758613",
+          "title": "【海洋安全】國際海事安全的前瞻及策進-海難救助的現況與案例《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-14T11:22:06.554Z"
+    },
+    "resolved_answer": "正確",
+    "verification_status": "source_supported"
   },
   {
     "id": "acdf2c0e284b0b289ecac6b632f24f44c7cda9ebeaef5d13d4e111e1f39933d5",
@@ -205,13 +335,27 @@
     ],
     "type": "是非",
     "course": "【海洋安全】國際海事安全的前瞻及策進-海難救助的現況與案例",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-26T20:36:36.930Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15337758613",
+          "title": "【海洋安全】國際海事安全的前瞻及策進-海難救助的現況與案例《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-14T11:22:07.647Z"
+    },
+    "resolved_answer": "正確",
+    "verification_status": "source_supported"
   },
   {
     "id": "8eabfb6994c44cec99a565748b17b7b6316c0a761a9c07ae26b2a475f5f8b819",
@@ -222,13 +366,27 @@
     ],
     "type": "是非",
     "course": "【海洋安全】國際海事安全的前瞻及策進-海難救助的現況與案例",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-26T20:36:36.931Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15337758613",
+          "title": "【海洋安全】國際海事安全的前瞻及策進-海難救助的現況與案例《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-14T11:22:08.523Z"
+    },
+    "resolved_answer": "正確",
+    "verification_status": "source_supported"
   },
   {
     "id": "c244871ca89b4a014ed412698c1f971f867dbc67252e23b5512af5496a2c2842",
@@ -260,13 +418,27 @@
     ],
     "type": "單選",
     "course": "【海洋安全】國際海事安全的前瞻及策進-海難救助的現況與案例",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "國際海事組織",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-26T20:36:36.935Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "國際海事組織",
+      "sources": [
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15337758613",
+          "title": "【海洋安全】國際海事安全的前瞻及策進-海難救助的現況與案例《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-14T11:22:09.395Z"
+    },
+    "resolved_answer": "國際海事組織",
+    "verification_status": "source_supported"
   },
   {
     "id": "9787d892bc824d997b639b35e7eec77ac2d5b75e7a04653101f913fc3ef821ce",
@@ -315,13 +487,27 @@
     ],
     "type": "是非",
     "course": "【海洋安全】國際海事安全的前瞻及策進-海難救助的現況與案例",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-26T20:37:08.738Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "錯誤",
+      "sources": [
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15337758613",
+          "title": "【海洋安全】國際海事安全的前瞻及策進-海難救助的現況與案例《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-14T11:22:10.220Z"
+    },
+    "resolved_answer": "錯誤",
+    "verification_status": "source_supported"
   },
   {
     "id": "6fcacf42f1628d530b0c00a631396fb0f11faa2613d52043db239545bbcdd7bb",
@@ -334,13 +520,27 @@
     ],
     "type": "單選",
     "course": "【海洋安全】國際海事安全的前瞻及策進-海難救助的現況與案例",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "事前預防",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-26T20:37:08.742Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "事前預防",
+      "sources": [
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15337758613",
+          "title": "【海洋安全】國際海事安全的前瞻及策進-海難救助的現況與案例《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-14T11:22:10.895Z"
+    },
+    "resolved_answer": "事前預防",
+    "verification_status": "source_supported"
   },
   {
     "id": "a565ca4905abed483c7ebf51510abea440949e525b03cee44f6b9aea63cc3c2e",
@@ -372,13 +572,27 @@
     ],
     "type": "單選",
     "course": "【海洋安全】國際海事安全的前瞻及策進-海難救助的現況與案例",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "1990",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-27T04:52:43.376Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "1990",
+      "sources": [
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15337758613",
+          "title": "【海洋安全】國際海事安全的前瞻及策進-海難救助的現況與案例《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-14T11:22:11.991Z"
+    },
+    "resolved_answer": "1990",
+    "verification_status": "source_supported"
   },
   {
     "id": "a9da0a7e9875a371752552b2103273d0f9547b5134cfeae7e3f2c7994707b6ea",
@@ -391,13 +605,27 @@
     ],
     "type": "單選",
     "course": "【海洋安全】國際海事安全的前瞻及策進-海難救助的現況與案例",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "VDR",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-27T04:52:43.380Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "VDR",
+      "sources": [
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15337758613",
+          "title": "【海洋安全】國際海事安全的前瞻及策進-海難救助的現況與案例《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-14T11:22:12.680Z"
+    },
+    "resolved_answer": "VDR",
+    "verification_status": "source_supported"
   },
   {
     "id": "5b3641cea0241fd9679123c286e5cb3211c0bf6e4107d90a71bc57e04fad4ef4",
@@ -408,13 +636,27 @@
     ],
     "type": "是非",
     "course": "【海洋安全】國際海事安全的前瞻及策進-海難救助的現況與案例",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-27T04:53:22.611Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15337758613",
+          "title": "【海洋安全】國際海事安全的前瞻及策進-海難救助的現況與案例《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-14T11:22:13.406Z"
+    },
+    "resolved_answer": "正確",
+    "verification_status": "source_supported"
   },
   {
     "id": "08f5c763ba74a8168fc98e09cd06957e30ab73369586723b0be927a654f99565",
@@ -446,12 +688,26 @@
     ],
     "type": "單選",
     "course": "【海洋安全】國際海事安全的前瞻及策進-海難救助的現況與案例",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "瞭望",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-27T16:10:33.293Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "瞭望",
+      "sources": [
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15337758613",
+          "title": "【海洋安全】國際海事安全的前瞻及策進-海難救助的現況與案例《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-14T11:22:14.196Z"
+    },
+    "resolved_answer": "瞭望",
+    "verification_status": "source_supported"
   }
 ]
