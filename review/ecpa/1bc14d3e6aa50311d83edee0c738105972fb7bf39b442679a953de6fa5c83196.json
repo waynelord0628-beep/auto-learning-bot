@@ -10,13 +10,31 @@
     ],
     "type": "單選",
     "course": "海域遊憩活動安全",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "月球",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-27T05:50:34.302Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-21T08:20:33.906Z",
+    "verification_status": "source_supported",
+    "service_failures": 0,
+    "source_review": {
+      "answer": "月球",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/03/ee_498.html",
+          "title": "「海域遊憩活動安全」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-14T08:20:28.331Z"
+    },
+    "resolved_answer": "月球"
   },
   {
     "id": "f9de7b6fb699ebd2dc745989362b26483fda6fe41c444c2553d450c1831f9150",
@@ -27,13 +45,27 @@
     ],
     "type": "是非",
     "course": "海域遊憩活動安全",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-27T05:50:34.303Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/03/ee_498.html",
+          "title": "「海域遊憩活動安全」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-14T08:20:28.908Z"
+    },
+    "resolved_answer": "正確",
+    "verification_status": "source_supported"
   },
   {
     "id": "157e1fb30ddf968ccfddd7c9367c4daf2927f368035cb5e75ea8bb85981cf2ee",
@@ -46,13 +78,27 @@
     ],
     "type": "單選",
     "course": "海域遊憩活動安全",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "海岸地質年齡",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-27T05:50:34.303Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "海岸地質年齡",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/03/ee_498.html",
+          "title": "「海域遊憩活動安全」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-14T08:20:29.529Z"
+    },
+    "resolved_answer": "海岸地質年齡",
+    "verification_status": "source_supported"
   },
   {
     "id": "5bd045cafa3d3843b1a2c793c90e057d9b1d0ec8ab8c09c46c1c78db19ff6547",
@@ -84,13 +130,27 @@
     ],
     "type": "單選",
     "course": "海域遊憩活動安全",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "以上皆是",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-27T05:50:34.304Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "以上皆是",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/03/ee_498.html",
+          "title": "「海域遊憩活動安全」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-14T08:20:30.152Z"
+    },
+    "resolved_answer": "以上皆是",
+    "verification_status": "source_supported"
   },
   {
     "id": "1c1b09e09413b842333aeb5a4b4e77f2656818548bf9a7cc5ddab0468f9e9ad8",
@@ -101,13 +161,27 @@
     ],
     "type": "是非",
     "course": "海域遊憩活動安全",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-27T05:50:34.304Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/03/ee_498.html",
+          "title": "「海域遊憩活動安全」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-14T08:20:30.747Z"
+    },
+    "resolved_answer": "正確",
+    "verification_status": "source_supported"
   },
   {
     "id": "688ebcb3c9ad6e37de1372770ed1ea6384bbbbf96468eb4ae9de87fdfe94883c",
@@ -120,13 +194,27 @@
     ],
     "type": "單選",
     "course": "海域遊憩活動安全",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "香蕉船",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-27T05:50:34.305Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "釣魚",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/03/ee_498.html",
+          "title": "「海域遊憩活動安全」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-14T08:20:31.384Z"
+    },
+    "resolved_answer": "釣魚",
+    "verification_status": "source_supported"
   },
   {
     "id": "3419d55fdd5800a645e520a5421fe95ad12cecf0ebd17b8b4d698ecc95583d4a",
@@ -139,13 +227,27 @@
     ],
     "type": "單選",
     "course": "海域遊憩活動安全",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "越長的波浪跑的越慢",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-27T05:50:34.305Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "越長的波浪跑的越慢",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/03/ee_498.html",
+          "title": "「海域遊憩活動安全」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-14T08:20:31.974Z"
+    },
+    "resolved_answer": "越長的波浪跑的越慢",
+    "verification_status": "source_supported"
   },
   {
     "id": "27dc385d45f8fe27e9e83aee821bf24e8acca387207c8bfaf556088ac898081d",
@@ -175,12 +277,26 @@
     ],
     "type": "是非",
     "course": "海域遊憩活動安全",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "錯誤",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-27T05:50:34.306Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "錯誤",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/03/ee_498.html",
+          "title": "「海域遊憩活動安全」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-14T08:20:31.989Z"
+    },
+    "resolved_answer": "錯誤",
+    "verification_status": "source_supported"
   }
 ]

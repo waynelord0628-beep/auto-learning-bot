@@ -151440,5 +151440,199 @@
       "model": "gpt-6-luna",
       "checked_at": "2026-12-14T01:20:52.284Z"
     }
+  },
+  {
+    "question": "何者是影響地球潮汐的主要天體？",
+    "type": "單選",
+    "options": [
+      "金星",
+      "太陽",
+      "月球",
+      "小隕石"
+    ],
+    "course": "海域遊憩活動安全",
+    "answer": "月球",
+    "source": "course_answer_page",
+    "source_review": {
+      "answer": "月球",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/03/ee_498.html",
+          "title": "「海域遊憩活動安全」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-14T08:20:28.331Z"
+    }
+  },
+  {
+    "question": "地球表面約70%被海洋所覆蓋。",
+    "type": "是非",
+    "options": [
+      "正確",
+      "錯誤"
+    ],
+    "course": "海域遊憩活動安全",
+    "answer": "正確",
+    "source": "course_answer_page",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/03/ee_498.html",
+          "title": "「海域遊憩活動安全」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-14T08:20:28.908Z"
+    }
+  },
+  {
+    "question": "產生裂流的主要因素不包括何者？",
+    "type": "單選",
+    "options": [
+      "海底地形",
+      "海洋波浪",
+      "海岸地質年齡",
+      "海岸結構物"
+    ],
+    "course": "海域遊憩活動安全",
+    "answer": "海岸地質年齡",
+    "source": "course_answer_page",
+    "source_review": {
+      "answer": "海岸地質年齡",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/03/ee_498.html",
+          "title": "「海域遊憩活動安全」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-14T08:20:29.529Z"
+    }
+  },
+  {
+    "question": "根據行政院「原則開放，例外禁止」的政策，何者是水域遊憩活動開放的例外場域？",
+    "type": "單選",
+    "options": [
+      "漁港範圍內",
+      "軍事管制區",
+      "依法已公告禁止處",
+      "以上皆是"
+    ],
+    "course": "海域遊憩活動安全",
+    "answer": "以上皆是",
+    "source": "course_answer_page",
+    "source_review": {
+      "answer": "以上皆是",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/03/ee_498.html",
+          "title": "「海域遊憩活動安全」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-14T08:20:30.152Z"
+    }
+  },
+  {
+    "question": "若有波浪即將衝來，要馬上蹲低身軀抓緊旁邊固定物。",
+    "type": "是非",
+    "options": [
+      "正確",
+      "錯誤"
+    ],
+    "course": "海域遊憩活動安全",
+    "answer": "正確",
+    "source": "course_answer_page",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/03/ee_498.html",
+          "title": "「海域遊憩活動安全」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-14T08:20:30.747Z"
+    }
+  },
+  {
+    "question": "何者還不是政府明定的水域遊憩活動？",
+    "type": "單選",
+    "options": [
+      "游泳",
+      "釣魚",
+      "香蕉船",
+      "獨木舟"
+    ],
+    "course": "海域遊憩活動安全",
+    "answer": "釣魚",
+    "source": "course_answer_page",
+    "source_review": {
+      "answer": "釣魚",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/03/ee_498.html",
+          "title": "「海域遊憩活動安全」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-14T08:20:31.384Z"
+    }
+  },
+  {
+    "question": "關於「波」的敘述何者錯誤？",
+    "type": "單選",
+    "options": [
+      "不同波長的波浪傳播速度不一樣，因此同一波源所產生之各種不同頻率波浪向外傳播時會發生分離現象，即波浪的分(頻)散現象",
+      "向水潭丟石產生圓形重力波，外緣為長波，內側波長較短",
+      "越長的波浪跑的越慢",
+      "波浪可以分解為無限個成份波"
+    ],
+    "course": "海域遊憩活動安全",
+    "answer": "越長的波浪跑的越慢",
+    "source": "course_answer_page",
+    "source_review": {
+      "answer": "越長的波浪跑的越慢",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/03/ee_498.html",
+          "title": "「海域遊憩活動安全」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-14T08:20:31.974Z"
+    }
+  },
+  {
+    "question": "台灣東部比西部海岸地形平緩許多。",
+    "type": "是非",
+    "options": [
+      "正確",
+      "錯誤"
+    ],
+    "course": "海域遊憩活動安全",
+    "answer": "錯誤",
+    "source": "course_answer_page",
+    "source_review": {
+      "answer": "錯誤",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/03/ee_498.html",
+          "title": "「海域遊憩活動安全」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-14T08:20:31.989Z"
+    }
   }
 ]
