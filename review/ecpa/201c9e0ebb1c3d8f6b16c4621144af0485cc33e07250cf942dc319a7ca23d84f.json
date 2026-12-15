@@ -308,7 +308,12 @@
     "candidate_answer": "聆聽專家解析生活議題→藝術展演",
     "source": "ai_unverified",
     "created_at": "2026-12-04T16:55:51.674Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-22T09:20:31.409Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   },
   {
     "id": "a4296083a29cdef8299b0fbe2951a06632302ea320571817615ec67b0e46ada0",
