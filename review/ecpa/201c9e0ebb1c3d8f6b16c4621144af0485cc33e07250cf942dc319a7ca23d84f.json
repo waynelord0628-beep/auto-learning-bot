@@ -124,7 +124,12 @@
     "candidate_answer": "錯誤",
     "source": "ai_unverified",
     "created_at": "2026-12-04T16:55:51.667Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-22T06:21:37.766Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   },
   {
     "id": "6918ec51ed454e38bffd5091f63a3b0e7ee6ea596487e2918fdf4746b116d3c7",
