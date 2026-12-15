@@ -308,17 +308,35 @@
     ],
     "type": "單選",
     "course": "灣區智慧城-前鎮",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "1960年代高雄加工出口區的設立",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-10-01T03:44:51.964Z",
-    "review_state": "candidate_ready",
-    "verify_attempts": 1,
+    "review_state": "source_reviewed",
+    "verify_attempts": 2,
     "verify_policy": "course_first_v2",
-    "verify_after": "2026-10-27T08:42:01.027Z",
-    "verification_status": "insufficient_sources"
+    "verify_after": "2026-12-22T01:21:37.714Z",
+    "verification_status": "source_supported",
+    "service_failures": 0,
+    "source_review": {
+      "answer": "1960年代高雄加工出口區的設立",
+      "sources": [
+        {
+          "url": "https://takao.kcg.gov.tw/article/809",
+          "quote": "1966年，世界第一個加工出口區在前鎮的高雄港區設立，加上拆船業、鐵工廠、建材物料等傳統產業創造大量就業機會，吸引鄰近縣市及鄉村人口移居"
+        },
+        {
+          "url": "https://kccdo.kcg.gov.tw/Content_List.aspx?n=23494A2DF2C74ED4",
+          "quote": "民國55年12月間政府於本區設立全國第一座加工出口區--「高雄加工出口區」後，人口急遽增加"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-15T01:21:23.811Z"
+    },
+    "resolved_answer": "1960年代高雄加工出口區的設立"
   },
   {
     "id": "63bc9c32b090278e145119e9f512be2933c62fc46cbf35345b6ef91ba1bd0c01",

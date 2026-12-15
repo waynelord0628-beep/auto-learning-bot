@@ -152544,5 +152544,34 @@
       "model": null,
       "checked_at": "2026-12-14T11:22:14.196Z"
     }
+  },
+  {
+    "question": "前鎮區的六大舊聚落最初多為分散的村落或開墾地。請問在歷史上，哪一個關鍵的歷史事件與建設，帶動了大規模的工業化與移民湧入，進而形塑今日前鎮多元且密集的都市樣貌？",
+    "type": "單選",
+    "options": [
+      "明鄭時期的營盤田屯墾",
+      "1960年代高雄加工出口區的設立",
+      "民國88年多功能經貿園區特定區計畫",
+      "亞灣5G AIoT創新園區推動方案"
+    ],
+    "course": "灣區智慧城-前鎮",
+    "answer": "1960年代高雄加工出口區的設立",
+    "source": "official_source_reviewed",
+    "source_review": {
+      "answer": "1960年代高雄加工出口區的設立",
+      "sources": [
+        {
+          "url": "https://takao.kcg.gov.tw/article/809",
+          "quote": "1966年，世界第一個加工出口區在前鎮的高雄港區設立，加上拆船業、鐵工廠、建材物料等傳統產業創造大量就業機會，吸引鄰近縣市及鄉村人口移居"
+        },
+        {
+          "url": "https://kccdo.kcg.gov.tw/Content_List.aspx?n=23494A2DF2C74ED4",
+          "quote": "民國55年12月間政府於本區設立全國第一座加工出口區--「高雄加工出口區」後，人口急遽增加"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-15T01:21:23.811Z"
+    }
   }
 ]
