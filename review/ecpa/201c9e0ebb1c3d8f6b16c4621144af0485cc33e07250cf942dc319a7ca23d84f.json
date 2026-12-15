@@ -332,7 +332,12 @@
     "candidate_answer": "文化部iCulture",
     "source": "ai_unverified",
     "created_at": "2026-12-04T16:55:51.675Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-22T09:20:54.928Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   },
   {
     "id": "bca5e5e853ebd2d461b5fae04b67e2305bf45fbd10ae25bfa4e4fcb40b8e53f0",
