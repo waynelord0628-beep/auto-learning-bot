@@ -260,7 +260,12 @@
     "candidate_answer": "案例理解型",
     "source": "ai_unverified",
     "created_at": "2026-12-04T16:55:51.672Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-22T08:41:22.450Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   },
   {
     "id": "7cd1dc69589d4a75b056a2c1f737532045852c2f41bf38b88c82b90a1d4cefb4",
