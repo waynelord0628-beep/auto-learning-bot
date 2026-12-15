@@ -428,7 +428,12 @@
     "candidate_answer": "區分資料與推論並比對原始資料",
     "source": "ai_unverified",
     "created_at": "2026-12-04T16:55:51.681Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-22T11:20:48.044Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   },
   {
     "id": "1c4796cdbeadacfa5bc66d18bb35c3921e9ef9521bae72dbe3545acc60c1ffe9",
