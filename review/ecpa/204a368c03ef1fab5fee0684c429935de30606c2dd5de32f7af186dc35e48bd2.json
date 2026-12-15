@@ -100,7 +100,12 @@
     "candidate_answer": "認知、行為與物質文化特性",
     "source": "ai_unverified",
     "created_at": "2026-11-21T03:12:37.603Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-22T15:20:52.962Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   },
   {
     "id": "05d97a6ceecc1b9e6afc38c2d0d5e8ce3e1d817a7cb153c5aa29046e3b94520b",
