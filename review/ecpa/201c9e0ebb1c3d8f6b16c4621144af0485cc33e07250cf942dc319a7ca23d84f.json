@@ -380,7 +380,12 @@
     "candidate_answer": "辨識陌生連結與登入通知",
     "source": "ai_unverified",
     "created_at": "2026-12-04T16:55:51.677Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-22T11:20:18.250Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   },
   {
     "id": "e3eacbf32a938dc24c0ff71597e27b5776426deb0e59bcabb84f0b85463e8dfb",
