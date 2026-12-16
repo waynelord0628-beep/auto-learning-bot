@@ -152598,5 +152598,30 @@
       "model": "gpt-6-luna",
       "checked_at": "2026-12-16T09:20:00.694Z"
     }
+  },
+  {
+    "question": "依修法理由，下列何者「不一定」需要持續發生，仍可被認定為職場霸凌？",
+    "type": "單選",
+    "options": [
+      "同事間偶爾的不愉快",
+      "僅造成工作滿意度低落的輕微言行",
+      "情節重大的單次人格侮辱行為",
+      "僅涉及工作流程上的輕微爭執"
+    ],
+    "course": "職場霸凌防治新制解析-公務人員執行職務安全及衛生防護辦法",
+    "answer": "情節重大的單次人格侮辱行為",
+    "source": "course_answer_page",
+    "source_review": {
+      "answer": "情節重大的單次人格侮辱行為",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2026/03/ee_0229557445.html",
+          "title": "「職場霸凌防治新制解析-公務人員執行職務安全及衛生防護辦法」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-16T14:20:41.646Z"
+    }
   }
 ]
