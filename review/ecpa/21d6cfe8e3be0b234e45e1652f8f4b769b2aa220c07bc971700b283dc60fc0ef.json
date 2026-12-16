@@ -197,7 +197,12 @@
     "candidate_answer": "SARS冠狀病毒（SARS Coronavirus）",
     "source": "ai_unverified",
     "created_at": "2026-11-13T17:54:52.226Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-23T11:20:02.396Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   },
   {
     "id": "ca670f36b96df32676a5b6e2dcd9993c9bd51e044be6cc73043c67e46c78e838",
