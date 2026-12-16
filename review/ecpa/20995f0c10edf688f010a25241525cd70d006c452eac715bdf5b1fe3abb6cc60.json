@@ -304,10 +304,11 @@
     "source": "ai_unverified",
     "created_at": "2026-10-06T08:11:21.467Z",
     "review_state": "candidate_ready",
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "verify_policy": "course_first_v2",
-    "verify_after": "2026-10-27T08:42:01.904Z",
-    "verification_status": "insufficient_sources"
+    "verify_after": "2026-12-23T07:20:36.900Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   },
   {
     "id": "1d2ef1feb1e2d37ca0fcd45d9be0f5600e08896378aacf9b1aab0ea580fdd23f",
