@@ -17,10 +17,11 @@
     "source": "ai_unverified",
     "created_at": "2026-11-13T17:54:52.222Z",
     "review_state": "candidate_ready",
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "verify_policy": "course_first_v2",
-    "verify_after": "2026-11-29T09:19:56.827Z",
-    "verification_status": "insufficient_sources"
+    "verify_after": "2026-12-23T08:21:00.923Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   },
   {
     "id": "60e3653c6e86487604d5e9fe42e279833a6e954dc8e6bd3f91d88aaa58922767",
