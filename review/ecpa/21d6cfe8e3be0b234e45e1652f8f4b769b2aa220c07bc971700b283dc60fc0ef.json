@@ -245,6 +245,11 @@
     "candidate_answer": "BSL-3",
     "source": "ai_unverified",
     "created_at": "2026-11-13T17:54:52.227Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-23T11:20:38.512Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   }
 ]
