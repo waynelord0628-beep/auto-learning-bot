@@ -152648,5 +152648,30 @@
       "model": "gpt-6-luna",
       "checked_at": "2026-12-17T01:20:18.370Z"
     }
+  },
+  {
+    "question": "全面性教育相關教學指引目前已編入108課綱的哪個領域課程綱要內？",
+    "type": "單選",
+    "options": [
+      "綜合活動",
+      "社會",
+      "健體",
+      "藝術"
+    ],
+    "course": "臺南市【友善校園】學生事務與輔導工作-性別平等教育課程融入學習領域研習3小時（國中場）",
+    "answer": "健體",
+    "source": "official_source_reviewed",
+    "source_review": {
+      "answer": "健體",
+      "sources": [
+        {
+          "url": "https://www.naer.edu.tw/PageDoc/Detail?fid=15&id=3477",
+          "quote": "由國教院於「十二年國民基本教育課程綱要國民中小學暨普通型高級中等學校健康與體育領域課程手冊」中增列｢全面性教育」補充說明。"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-17T02:20:29.280Z"
+    }
   }
 ]

@@ -251,12 +251,30 @@
     ],
     "type": "單選",
     "course": "臺南市【友善校園】學生事務與輔導工作-性別平等教育課程融入學習領域研習3小時（國中場）",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "綜合活動",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-13T05:02:05.112Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-24T02:20:31.344Z",
+    "verification_status": "source_supported",
+    "service_failures": 0,
+    "source_review": {
+      "answer": "健體",
+      "sources": [
+        {
+          "url": "https://www.naer.edu.tw/PageDoc/Detail?fid=15&id=3477",
+          "quote": "由國教院於「十二年國民基本教育課程綱要國民中小學暨普通型高級中等學校健康與體育領域課程手冊」中增列｢全面性教育」補充說明。"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-17T02:20:29.280Z"
+    },
+    "resolved_answer": "健體"
   }
 ]
