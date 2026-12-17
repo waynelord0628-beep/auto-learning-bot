@@ -166,13 +166,31 @@
     ],
     "type": "單選",
     "course": "臺南市【友善校園】學生事務與輔導工作-性別平等教育課程融入學習領域研習3小時（國中場）",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "否，尚有不小的努力空間",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-13T05:02:05.107Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-24T01:20:20.828Z",
+    "verification_status": "source_supported",
+    "service_failures": 0,
+    "source_review": {
+      "answer": "否，尚有不小的努力空間",
+      "sources": [
+        {
+          "url": "https://www.mol.gov.tw/1607/1632/1633/88294/",
+          "quote": "我國女性平均時薪新臺幣340元，為男性405元之83.9%，性別薪資差距16.1%"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-17T01:20:18.370Z"
+    },
+    "resolved_answer": "否，尚有不小的努力空間"
   },
   {
     "id": "064a9a82a5a05ac748d7fc3532d9977b897b48c07bc5302c5f8b6bb1b0b6e693",
