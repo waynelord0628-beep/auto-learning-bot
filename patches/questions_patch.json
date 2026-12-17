@@ -152696,5 +152696,61 @@
       "model": "gpt-6-luna",
       "checked_at": "2026-12-17T08:21:28.274Z"
     }
+  },
+  {
+    "question": "CRPD主要保障身障者自主（例如社區融合）、參與（例如教育、工作及文化生活）、平等（例如不歧視）等基本權利。",
+    "type": "是非",
+    "options": [
+      "正確",
+      "錯誤"
+    ],
+    "course": "五大公約的臺灣實踐以及《CEDAW公約》歷次國家報告（上）",
+    "answer": "正確",
+    "source": "course_answer_page",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2025/01/cedawee.html",
+          "title": "「五大公約的台灣實踐以及《CEDAW公約》歷次國家報告（上）」[解答]@e等公務園+e學中心 | PeiGoGo"
+        },
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15345914941",
+          "title": "五大公約的台灣實踐以及《CEDAW公約》歷次國家報告（上）《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-17T14:20:25.134Z"
+    }
+  },
+  {
+    "question": "CRPD施行法於該法施行後2年提出初次國家報告，之後每幾年提出國家報告？",
+    "type": "單選",
+    "options": [
+      "5",
+      "3",
+      "10",
+      "4"
+    ],
+    "course": "五大公約的臺灣實踐以及《CEDAW公約》歷次國家報告（上）",
+    "answer": "4",
+    "source": "course_answer_page",
+    "source_review": {
+      "answer": "4",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2025/01/cedawee.html",
+          "title": "「五大公約的台灣實踐以及《CEDAW公約》歷次國家報告（上）」[解答]@e等公務園+e學中心 | PeiGoGo"
+        },
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15345914941",
+          "title": "五大公約的台灣實踐以及《CEDAW公約》歷次國家報告（上）《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-17T14:20:25.920Z"
+    }
   }
 ]
