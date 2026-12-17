@@ -152673,5 +152673,28 @@
       "model": "gpt-6-luna",
       "checked_at": "2026-12-17T02:20:29.280Z"
     }
+  },
+  {
+    "question": "檔案裝訂，宜使用釘書針、迴紋針等金屬材質較為穩固。",
+    "type": "是非",
+    "options": [
+      "正確",
+      "錯誤"
+    ],
+    "course": "B351紙質類檔案修護",
+    "answer": "錯誤",
+    "source": "official_source_reviewed",
+    "source_review": {
+      "answer": "錯誤",
+      "sources": [
+        {
+          "url": "https://www.kctax.gov.tw/DefPage/index.aspx?MenuID=2486&Print=1",
+          "quote": "應採用白色或未經染色之棉線繩、紙釘、塑膠釘或其他不損壞檔案之材質將檔案裝訂。"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-17T08:21:28.274Z"
+    }
   }
 ]

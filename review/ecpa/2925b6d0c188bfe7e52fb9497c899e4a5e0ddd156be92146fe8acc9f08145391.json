@@ -102,17 +102,31 @@
     ],
     "type": "是非",
     "course": "B351紙質類檔案修護",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-10-02T22:03:03.900Z",
-    "review_state": "candidate_ready",
-    "verify_attempts": 2,
+    "review_state": "source_reviewed",
+    "verify_attempts": 3,
     "verify_policy": "course_first_v2",
-    "verify_after": "2026-11-29T13:20:56.419Z",
-    "verification_status": "insufficient_sources"
+    "verify_after": "2026-12-24T08:21:30.763Z",
+    "verification_status": "source_supported",
+    "service_failures": 0,
+    "source_review": {
+      "answer": "錯誤",
+      "sources": [
+        {
+          "url": "https://www.kctax.gov.tw/DefPage/index.aspx?MenuID=2486&Print=1",
+          "quote": "應採用白色或未經染色之棉線繩、紙釘、塑膠釘或其他不損壞檔案之材質將檔案裝訂。"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-17T08:21:28.274Z"
+    },
+    "resolved_answer": "錯誤"
   },
   {
     "id": "a44e2e658402c5f92503810d7cd8feae9e41d77bd40843a82e60c2b1a717add6",
