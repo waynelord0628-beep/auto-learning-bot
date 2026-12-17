@@ -152752,5 +152752,30 @@
       "model": null,
       "checked_at": "2026-12-17T14:20:25.920Z"
     }
+  },
+  {
+    "question": "公務人員登記為公職候選人者，應依規定請事假或休假之期間為何？",
+    "type": "單選",
+    "options": [
+      "自候選人抽籤號碼公布之日至投票日止",
+      "自登記為公職候選人之日至投票日止",
+      "自選舉投票前20日至投票日止",
+      "自候選人名單公告之日起至投票日止"
+    ],
+    "course": "行政中立與執法公正",
+    "answer": "自候選人名單公告之日起至投票日止",
+    "source": "official_source_reviewed",
+    "source_review": {
+      "answer": "自候選人名單公告之日起至投票日止",
+      "sources": [
+        {
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?kw=%E8%A1%8C%E6%94%BF%E4%B8%AD%E7%AB%8B&pcode=S0110036",
+          "quote": "公務人員登記為公職候選人者，自候選人名單公告之日起至投票日止，應依規定請事假或休假。"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-17T14:21:04.825Z"
+    }
   }
 ]

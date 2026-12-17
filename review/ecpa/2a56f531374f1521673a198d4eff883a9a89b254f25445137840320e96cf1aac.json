@@ -46,13 +46,31 @@
     ],
     "type": "單選",
     "course": "行政中立與執法公正",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
     "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-27T08:51:19.871Z",
-    "review_state": "awaiting_candidate"
+    "review_state": "source_reviewed",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-24T14:21:11.400Z",
+    "verification_status": "source_supported",
+    "service_failures": 0,
+    "source_review": {
+      "answer": "自候選人名單公告之日起至投票日止",
+      "sources": [
+        {
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?kw=%E8%A1%8C%E6%94%BF%E4%B8%AD%E7%AB%8B&pcode=S0110036",
+          "quote": "公務人員登記為公職候選人者，自候選人名單公告之日起至投票日止，應依規定請事假或休假。"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-17T14:21:04.825Z"
+    },
+    "resolved_answer": "自候選人名單公告之日起至投票日止"
   },
   {
     "id": "bbe9399f7cb42e61da77ecb9b0b6cbefe9a3ffeab3604394337d9e8bcae957f7",
