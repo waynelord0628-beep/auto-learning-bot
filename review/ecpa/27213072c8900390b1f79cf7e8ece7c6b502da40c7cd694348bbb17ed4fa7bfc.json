@@ -130,7 +130,12 @@
     "candidate_answer": "新增批次通報",
     "source": "ai_unverified",
     "created_at": "2026-12-02T08:06:08.677Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-24T04:21:23.779Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   },
   {
     "id": "48752a08992a9e3fed6511214387ce2cc09a19c18c13eb6c8d0d4904e57a0014",
