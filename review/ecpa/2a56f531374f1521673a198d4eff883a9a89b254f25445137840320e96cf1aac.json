@@ -221,13 +221,31 @@
     ],
     "type": "單選",
     "course": "行政中立與執法公正",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
     "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-27T08:51:19.877Z",
-    "review_state": "awaiting_candidate"
+    "review_state": "source_reviewed",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-24T15:20:01.379Z",
+    "verification_status": "source_supported",
+    "service_failures": 0,
+    "source_review": {
+      "answer": "以上皆是",
+      "sources": [
+        {
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=S0110036",
+          "quote": "前項第一款所稱行政資源，指行政上可支配運用之公物、公款、場所、房舍及人力等資源。"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-17T15:19:57.248Z"
+    },
+    "resolved_answer": "以上皆是"
   },
   {
     "id": "4d94b68090ab767e20070d659f9a77af62090525f0785ea85854d3590a5d8f8d",

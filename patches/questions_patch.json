@@ -152777,5 +152777,30 @@
       "model": "gpt-6-luna",
       "checked_at": "2026-12-17T14:21:04.825Z"
     }
+  },
+  {
+    "question": "下列何者是公務人員行政中立法所稱「行政資源」？",
+    "type": "單選",
+    "options": [
+      "公物",
+      "公款",
+      "機關人力",
+      "以上皆是"
+    ],
+    "course": "行政中立與執法公正",
+    "answer": "以上皆是",
+    "source": "official_source_reviewed",
+    "source_review": {
+      "answer": "以上皆是",
+      "sources": [
+        {
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=S0110036",
+          "quote": "前項第一款所稱行政資源，指行政上可支配運用之公物、公款、場所、房舍及人力等資源。"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-17T15:19:57.248Z"
+    }
   }
 ]
