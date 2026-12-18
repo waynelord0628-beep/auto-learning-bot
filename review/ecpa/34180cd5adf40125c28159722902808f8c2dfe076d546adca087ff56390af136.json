@@ -290,17 +290,31 @@
     ],
     "type": "單選",
     "course": "行政裁量界線與常見違失案例解析",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "十四歲以上未滿十八歲人之行為，應減輕處罰。",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-09-26T13:52:37.727Z",
-    "review_state": "candidate_ready",
-    "verify_attempts": 1,
+    "review_state": "source_reviewed",
+    "verify_attempts": 2,
     "verify_policy": "course_first_v2",
-    "verify_after": "2026-10-27T08:42:02.760Z",
-    "verification_status": "insufficient_sources"
+    "verify_after": "2026-12-25T15:20:26.269Z",
+    "verification_status": "source_supported",
+    "service_failures": 0,
+    "source_review": {
+      "answer": "十四歲以上未滿十八歲人之行為，應減輕處罰。",
+      "sources": [
+        {
+          "url": "https://mojlaw.moj.gov.tw/LawContent.aspx?TypeSort=2&lawNumber=7&lsid=FL034026&media=print",
+          "quote": "十四歲以上未滿十八歲人之行為，得減輕處罰。"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-18T15:20:23.796Z"
+    },
+    "resolved_answer": "十四歲以上未滿十八歲人之行為，應減輕處罰。"
   },
   {
     "id": "8380c69d01e593e26fae265952a10a3cc596c0b1fcecbd14b0f5f1e73bfb9b1b",

@@ -154571,5 +154571,30 @@
       "model": "gpt-6-luna",
       "checked_at": "2026-12-18T14:20:42.959Z"
     }
+  },
+  {
+    "question": "有關行政罰法第9條敘述，何者為非?",
+    "type": "單選",
+    "options": [
+      "未滿十四歲人之行為，不予處罰。",
+      "十四歲以上未滿十八歲人之行為，應減輕處罰。",
+      "行為時因精神障礙或其他心智缺陷，致不能辨識其行為違法或欠缺依其辨識而行為之能力者，不予處罰。",
+      "行為時因前項之原因，致其辨識行為違法或依其辨識而行為之能力，顯著減低者，得減輕處罰。"
+    ],
+    "course": "行政裁量界線與常見違失案例解析",
+    "answer": "十四歲以上未滿十八歲人之行為，應減輕處罰。",
+    "source": "official_source_reviewed",
+    "source_review": {
+      "answer": "十四歲以上未滿十八歲人之行為，應減輕處罰。",
+      "sources": [
+        {
+          "url": "https://mojlaw.moj.gov.tw/LawContent.aspx?TypeSort=2&lawNumber=7&lsid=FL034026&media=print",
+          "quote": "十四歲以上未滿十八歲人之行為，得減輕處罰。"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-18T15:20:23.796Z"
+    }
   }
 ]
