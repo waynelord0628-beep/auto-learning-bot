@@ -38,7 +38,12 @@
     "candidate_answer": "先請助教看顧其他隊員，自己走到該選手身旁「並肩站立」，用平穩輕柔的語氣詢問發生了什麼事",
     "source": "ai_unverified",
     "created_at": "2026-12-04T18:08:50.364Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-25T05:20:14.919Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   },
   {
     "id": "4d9c12c9f38c29fa9642655302662e7c1791c804684b1d41bbb73120ad41a09f",
