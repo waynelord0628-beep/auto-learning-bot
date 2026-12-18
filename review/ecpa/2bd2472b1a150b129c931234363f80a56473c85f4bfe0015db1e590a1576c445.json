@@ -62,7 +62,12 @@
     "candidate_answer": "趁大家收操或整理裝備時走過去一對一輕鬆聊聊，或提供簡短的匿名回饋表讓孩子安心填寫",
     "source": "ai_unverified",
     "created_at": "2026-12-04T18:08:50.368Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-25T05:20:37.289Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   },
   {
     "id": "f70f800833dde03a0a2f622930567243419c8e5eb80843475d8eccdaca91d30d",
