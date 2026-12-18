@@ -209,17 +209,31 @@
     ],
     "type": "是非",
     "course": "行政裁量界線與常見違失案例解析",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-09-26T13:52:37.724Z",
-    "review_state": "candidate_ready",
-    "verify_attempts": 2,
+    "review_state": "source_reviewed",
+    "verify_attempts": 3,
     "verify_policy": "course_first_v2",
-    "verify_after": "2026-11-21T06:20:30.645Z",
-    "verification_status": "insufficient_sources"
+    "verify_after": "2026-12-25T14:20:49.102Z",
+    "verification_status": "source_supported",
+    "service_failures": 0,
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=A0030055",
+          "quote": "行政機關就該管行政程序，應於當事人有利及不利之情形，一律注意。"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-18T14:20:42.959Z"
+    },
+    "resolved_answer": "正確"
   },
   {
     "id": "b8cce0893edfb02c1ddb91ce3c55651eb4fe8a3b6439ccc27ad689c5f0a20c6a",

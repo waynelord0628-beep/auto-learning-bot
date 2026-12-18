@@ -154548,5 +154548,28 @@
       "model": null,
       "checked_at": "2026-12-18T08:22:27.518Z"
     }
+  },
+  {
+    "question": "行政機關辦理行政程序時，不能只考量對機關有利的事項，也應一併注意對當事人有利及不利的情形，以確保行政決定公平、周延。",
+    "type": "是非",
+    "options": [
+      "正確",
+      "錯誤"
+    ],
+    "course": "行政裁量界線與常見違失案例解析",
+    "answer": "正確",
+    "source": "official_source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=A0030055",
+          "quote": "行政機關就該管行政程序，應於當事人有利及不利之情形，一律注意。"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-18T14:20:42.959Z"
+    }
   }
 ]
