@@ -8,13 +8,31 @@
     ],
     "type": "是非",
     "course": "海洋科技-海洋能的美麗與哀愁",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "錯誤",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-25T16:15:46.041Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-25T00:20:55.292Z",
+    "verification_status": "source_supported",
+    "service_failures": 0,
+    "source_review": {
+      "answer": "錯誤",
+      "sources": [
+        {
+          "url": "https://www.rodiyer.idv.tw/2026/02/blog-post_96.html",
+          "title": "【解答】海洋科技-海洋能的美麗與哀愁 - 拉里拉雜"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-18T00:20:38.020Z"
+    },
+    "resolved_answer": "錯誤"
   },
   {
     "id": "679e6fbbedddcf92f2ad425126783270c71714d51fe3c4e206d96fffd8bb4fea",
@@ -25,13 +43,27 @@
     ],
     "type": "是非",
     "course": "海洋科技-海洋能的美麗與哀愁",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-25T16:15:46.044Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "錯誤",
+      "sources": [
+        {
+          "url": "https://www.rodiyer.idv.tw/2026/02/blog-post_96.html",
+          "title": "【解答】海洋科技-海洋能的美麗與哀愁 - 拉里拉雜"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-18T00:20:38.551Z"
+    },
+    "resolved_answer": "錯誤",
+    "verification_status": "source_supported"
   },
   {
     "id": "72c484a50cdc740c392f49119d5d5ff46538270b172f3090e453938fccf79221",
@@ -42,13 +74,27 @@
     ],
     "type": "是非",
     "course": "海洋科技-海洋能的美麗與哀愁",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-25T16:15:46.046Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://www.rodiyer.idv.tw/2026/02/blog-post_96.html",
+          "title": "【解答】海洋科技-海洋能的美麗與哀愁 - 拉里拉雜"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-18T00:20:39.123Z"
+    },
+    "resolved_answer": "正確",
+    "verification_status": "source_supported"
   },
   {
     "id": "ec36d0503f9b0e404ad5380b30b69e5e10e49de64168ba5acd4fcb26d3e4c8d0",
@@ -59,13 +105,27 @@
     ],
     "type": "是非",
     "course": "海洋科技-海洋能的美麗與哀愁",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-25T16:15:46.049Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://www.rodiyer.idv.tw/2026/02/blog-post_96.html",
+          "title": "【解答】海洋科技-海洋能的美麗與哀愁 - 拉里拉雜"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-18T00:20:39.767Z"
+    },
+    "resolved_answer": "正確",
+    "verification_status": "source_supported"
   },
   {
     "id": "88cae4bc6218ea97277bf14a0bf5220b1f61c5830db12a8cc2badcf757fe73f5",
@@ -76,13 +136,27 @@
     ],
     "type": "是非",
     "course": "海洋科技-海洋能的美麗與哀愁",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-25T16:15:46.051Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "錯誤",
+      "sources": [
+        {
+          "url": "https://www.rodiyer.idv.tw/2026/02/blog-post_96.html",
+          "title": "【解答】海洋科技-海洋能的美麗與哀愁 - 拉里拉雜"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-18T00:20:40.465Z"
+    },
+    "resolved_answer": "錯誤",
+    "verification_status": "source_supported"
   },
   {
     "id": "2fedc2d1b8ec942755dcb8d3048507e77b268d95388bda92f363a2ea5a799edd",
@@ -93,13 +167,27 @@
     ],
     "type": "是非",
     "course": "海洋科技-海洋能的美麗與哀愁",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "錯誤",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-25T16:15:46.052Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://www.rodiyer.idv.tw/2026/02/blog-post_96.html",
+          "title": "【解答】海洋科技-海洋能的美麗與哀愁 - 拉里拉雜"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-18T00:20:41.728Z"
+    },
+    "resolved_answer": "正確",
+    "verification_status": "source_supported"
   },
   {
     "id": "4403bf2c6565eba2568ebb824c678d334db909bc6b73489d3a01550d5a3e3007",
@@ -110,13 +198,27 @@
     ],
     "type": "是非",
     "course": "海洋科技-海洋能的美麗與哀愁",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "錯誤",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-25T16:15:46.054Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "錯誤",
+      "sources": [
+        {
+          "url": "https://www.rodiyer.idv.tw/2026/02/blog-post_96.html",
+          "title": "【解答】海洋科技-海洋能的美麗與哀愁 - 拉里拉雜"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-18T00:20:42.433Z"
+    },
+    "resolved_answer": "錯誤",
+    "verification_status": "source_supported"
   },
   {
     "id": "a2fc231925a21b37ccd62dff4bbffc9a27e694782c0e73559649c07ff4db9a56",
@@ -127,13 +229,27 @@
     ],
     "type": "是非",
     "course": "海洋科技-海洋能的美麗與哀愁",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "錯誤",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-25T16:15:46.056Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "錯誤",
+      "sources": [
+        {
+          "url": "https://www.rodiyer.idv.tw/2026/02/blog-post_96.html",
+          "title": "【解答】海洋科技-海洋能的美麗與哀愁 - 拉里拉雜"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-18T00:20:42.987Z"
+    },
+    "resolved_answer": "錯誤",
+    "verification_status": "source_supported"
   },
   {
     "id": "75c5eb8e83fe344d5578fb39a0f4afa37b224ede4a531dd4750b30b2485654a2",
@@ -144,13 +260,27 @@
     ],
     "type": "是非",
     "course": "海洋科技-海洋能的美麗與哀愁",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-25T16:15:46.059Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "錯誤",
+      "sources": [
+        {
+          "url": "https://www.rodiyer.idv.tw/2026/02/blog-post_96.html",
+          "title": "【解答】海洋科技-海洋能的美麗與哀愁 - 拉里拉雜"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-18T00:20:43.560Z"
+    },
+    "resolved_answer": "錯誤",
+    "verification_status": "source_supported"
   },
   {
     "id": "9f58946fee1539e701d241414805c64052e2a60a468c25b490668df961e569bc",
@@ -161,13 +291,27 @@
     ],
     "type": "是非",
     "course": "海洋科技-海洋能的美麗與哀愁",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-25T16:15:46.061Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://www.rodiyer.idv.tw/2026/02/blog-post_96.html",
+          "title": "【解答】海洋科技-海洋能的美麗與哀愁 - 拉里拉雜"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-18T00:20:44.313Z"
+    },
+    "resolved_answer": "正確",
+    "verification_status": "source_supported"
   },
   {
     "id": "aaf5e13163f976532c17b435c53d202615db6154706ca6a5eaa5797e9c3448c1",
@@ -178,13 +322,27 @@
     ],
     "type": "是非",
     "course": "海洋科技-海洋能的美麗與哀愁",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-25T16:16:17.357Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://www.rodiyer.idv.tw/2026/02/blog-post_96.html",
+          "title": "【解答】海洋科技-海洋能的美麗與哀愁 - 拉里拉雜"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-18T00:20:44.886Z"
+    },
+    "resolved_answer": "正確",
+    "verification_status": "source_supported"
   },
   {
     "id": "f2c2bf21421357ab946136215baca57e0b0e0e82b89b5f2deeab3d1968918af3",
@@ -195,13 +353,27 @@
     ],
     "type": "是非",
     "course": "海洋科技-海洋能的美麗與哀愁",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "錯誤",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-25T16:16:17.358Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "錯誤",
+      "sources": [
+        {
+          "url": "https://www.rodiyer.idv.tw/2026/02/blog-post_96.html",
+          "title": "【解答】海洋科技-海洋能的美麗與哀愁 - 拉里拉雜"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-18T00:20:45.476Z"
+    },
+    "resolved_answer": "錯誤",
+    "verification_status": "source_supported"
   },
   {
     "id": "a0382063608b4802672c2f56551ddc1d6c04d0dd1d9e3254249b47f2366a513e",
@@ -212,13 +384,27 @@
     ],
     "type": "是非",
     "course": "海洋科技-海洋能的美麗與哀愁",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "錯誤",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-25T16:16:17.359Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://www.rodiyer.idv.tw/2026/02/blog-post_96.html",
+          "title": "【解答】海洋科技-海洋能的美麗與哀愁 - 拉里拉雜"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-18T00:20:46.202Z"
+    },
+    "resolved_answer": "正確",
+    "verification_status": "source_supported"
   },
   {
     "id": "99b51d9c88443e3a4f2dde15e3556d239e78302a211c03026712e8cdd7195e81",
@@ -229,13 +415,27 @@
     ],
     "type": "是非",
     "course": "海洋科技-海洋能的美麗與哀愁",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-25T16:16:17.360Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://www.rodiyer.idv.tw/2026/02/blog-post_96.html",
+          "title": "【解答】海洋科技-海洋能的美麗與哀愁 - 拉里拉雜"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-18T00:20:46.219Z"
+    },
+    "resolved_answer": "正確",
+    "verification_status": "source_supported"
   },
   {
     "id": "d3d78f5d615d3d65ac409277c493c3fa30a82af77ff18813abb99db044e1f23f",
@@ -246,13 +446,27 @@
     ],
     "type": "是非",
     "course": "海洋科技-海洋能的美麗與哀愁",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-25T16:16:47.312Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://www.rodiyer.idv.tw/2026/02/blog-post_96.html",
+          "title": "【解答】海洋科技-海洋能的美麗與哀愁 - 拉里拉雜"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-18T00:20:46.812Z"
+    },
+    "resolved_answer": "正確",
+    "verification_status": "source_supported"
   },
   {
     "id": "17b754b8bc3eccdce831e958e570b41eb2791b1166b2f80fd8c95606829b416b",
@@ -263,13 +477,27 @@
     ],
     "type": "是非",
     "course": "海洋科技-海洋能的美麗與哀愁",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-25T16:16:47.313Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://www.rodiyer.idv.tw/2026/02/blog-post_96.html",
+          "title": "【解答】海洋科技-海洋能的美麗與哀愁 - 拉里拉雜"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-18T00:20:47.317Z"
+    },
+    "resolved_answer": "正確",
+    "verification_status": "source_supported"
   },
   {
     "id": "4ec8312a731fc5d61182102d4ccb6ae2b9093003f750a21de8f03ccb75c8de31",
@@ -280,13 +508,27 @@
     ],
     "type": "是非",
     "course": "海洋科技-海洋能的美麗與哀愁",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-25T16:16:47.314Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "錯誤",
+      "sources": [
+        {
+          "url": "https://www.rodiyer.idv.tw/2026/02/blog-post_96.html",
+          "title": "【解答】海洋科技-海洋能的美麗與哀愁 - 拉里拉雜"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-18T00:20:47.845Z"
+    },
+    "resolved_answer": "錯誤",
+    "verification_status": "source_supported"
   },
   {
     "id": "c5942709cfddd7052dace5f124f2d6fd4c004ba573a19cc0ad17252338e4dafa",
@@ -297,13 +539,27 @@
     ],
     "type": "是非",
     "course": "海洋科技-海洋能的美麗與哀愁",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-25T16:16:47.315Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://www.rodiyer.idv.tw/2026/02/blog-post_96.html",
+          "title": "【解答】海洋科技-海洋能的美麗與哀愁 - 拉里拉雜"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-18T00:20:48.618Z"
+    },
+    "resolved_answer": "正確",
+    "verification_status": "source_supported"
   },
   {
     "id": "74ce9079e7c42bf0545e82481a093e1b43f38d44b7835ccdbb8704e861b388c3",
@@ -314,13 +570,27 @@
     ],
     "type": "是非",
     "course": "海洋科技-海洋能的美麗與哀愁",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "錯誤",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-25T16:16:47.315Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "錯誤",
+      "sources": [
+        {
+          "url": "https://www.rodiyer.idv.tw/2026/02/blog-post_96.html",
+          "title": "【解答】海洋科技-海洋能的美麗與哀愁 - 拉里拉雜"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-18T00:20:49.147Z"
+    },
+    "resolved_answer": "錯誤",
+    "verification_status": "source_supported"
   },
   {
     "id": "a77f39e9c8ffae9e7913dc0f76e1b31bce64ab1a2a968a481a80f0fb1970bb38",
@@ -331,13 +601,27 @@
     ],
     "type": "是非",
     "course": "海洋科技-海洋能的美麗與哀愁",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-25T16:19:15.565Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://www.rodiyer.idv.tw/2026/02/blog-post_96.html",
+          "title": "【解答】海洋科技-海洋能的美麗與哀愁 - 拉里拉雜"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-18T00:20:49.635Z"
+    },
+    "resolved_answer": "正確",
+    "verification_status": "source_supported"
   },
   {
     "id": "e4b546e38cb61ae4244d4b18893fdf8f91312b23a18d143e19643f57c65c3cd2",
@@ -348,13 +632,27 @@
     ],
     "type": "是非",
     "course": "海洋科技-海洋能的美麗與哀愁",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-25T16:19:15.566Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "錯誤",
+      "sources": [
+        {
+          "url": "https://www.rodiyer.idv.tw/2026/02/blog-post_96.html",
+          "title": "【解答】海洋科技-海洋能的美麗與哀愁 - 拉里拉雜"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-18T00:20:50.117Z"
+    },
+    "resolved_answer": "錯誤",
+    "verification_status": "source_supported"
   },
   {
     "id": "6e7fa9e0844c673327d9be5bf3bfbb4159aa19118f6326ba9a1ed37392b6bd08",
@@ -365,13 +663,27 @@
     ],
     "type": "是非",
     "course": "海洋科技-海洋能的美麗與哀愁",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "錯誤",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-25T16:19:15.567Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "錯誤",
+      "sources": [
+        {
+          "url": "https://www.rodiyer.idv.tw/2026/02/blog-post_96.html",
+          "title": "【解答】海洋科技-海洋能的美麗與哀愁 - 拉里拉雜"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-18T00:20:50.130Z"
+    },
+    "resolved_answer": "錯誤",
+    "verification_status": "source_supported"
   },
   {
     "id": "57a8337e777578920d98a4dc689bedd4cee6c20e46e6536fc78850feb2eaddc5",
@@ -382,13 +694,27 @@
     ],
     "type": "是非",
     "course": "海洋科技-海洋能的美麗與哀愁",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-25T16:19:15.568Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://www.rodiyer.idv.tw/2026/02/blog-post_96.html",
+          "title": "【解答】海洋科技-海洋能的美麗與哀愁 - 拉里拉雜"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-18T00:20:50.142Z"
+    },
+    "resolved_answer": "正確",
+    "verification_status": "source_supported"
   },
   {
     "id": "8f55ab3728ae40eec097baeaddf7f760801655308b2f3d0dfbb142fa8e17639d",
@@ -399,13 +725,27 @@
     ],
     "type": "是非",
     "course": "海洋科技-海洋能的美麗與哀愁",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-26T00:11:56.725Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://www.rodiyer.idv.tw/2026/02/blog-post_96.html",
+          "title": "【解答】海洋科技-海洋能的美麗與哀愁 - 拉里拉雜"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-18T00:20:50.721Z"
+    },
+    "resolved_answer": "正確",
+    "verification_status": "source_supported"
   },
   {
     "id": "567837a3a3a094b5532b27bcd1bef3ccfba8b1aa95ddaa1d35813decd5296c02",
@@ -416,13 +756,27 @@
     ],
     "type": "是非",
     "course": "海洋科技-海洋能的美麗與哀愁",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "錯誤",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-26T00:11:56.727Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "錯誤",
+      "sources": [
+        {
+          "url": "https://www.rodiyer.idv.tw/2026/02/blog-post_96.html",
+          "title": "【解答】海洋科技-海洋能的美麗與哀愁 - 拉里拉雜"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-18T00:20:51.216Z"
+    },
+    "resolved_answer": "錯誤",
+    "verification_status": "source_supported"
   },
   {
     "id": "824738cc955c03a7c66b16d434f655b2dd46464be271edda926b70359d801d12",
@@ -433,13 +787,27 @@
     ],
     "type": "是非",
     "course": "海洋科技-海洋能的美麗與哀愁",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-26T00:12:31.277Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://www.rodiyer.idv.tw/2026/02/blog-post_96.html",
+          "title": "【解答】海洋科技-海洋能的美麗與哀愁 - 拉里拉雜"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-18T00:20:51.759Z"
+    },
+    "resolved_answer": "正確",
+    "verification_status": "source_supported"
   },
   {
     "id": "a989db27475d38b142ad8978baff85bf8a0170dd0488c3d2c63fbc19d28834e3",
@@ -450,13 +818,27 @@
     ],
     "type": "是非",
     "course": "海洋科技-海洋能的美麗與哀愁",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "錯誤",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-26T00:12:31.281Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "錯誤",
+      "sources": [
+        {
+          "url": "https://www.rodiyer.idv.tw/2026/02/blog-post_96.html",
+          "title": "【解答】海洋科技-海洋能的美麗與哀愁 - 拉里拉雜"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-18T00:20:52.357Z"
+    },
+    "resolved_answer": "錯誤",
+    "verification_status": "source_supported"
   },
   {
     "id": "555a91a1fe9fac8acb55cf2afc48b94ac1273914b865f80d972129f917d7dcd2",
@@ -467,13 +849,27 @@
     ],
     "type": "是非",
     "course": "海洋科技-海洋能的美麗與哀愁",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-26T00:13:05.123Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://www.rodiyer.idv.tw/2026/02/blog-post_96.html",
+          "title": "【解答】海洋科技-海洋能的美麗與哀愁 - 拉里拉雜"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-18T00:20:52.827Z"
+    },
+    "resolved_answer": "正確",
+    "verification_status": "source_supported"
   },
   {
     "id": "d4dbae00584a587e66a2ba5494ef394e6f9c032aa1c109fdea945d8c88ff7403",
@@ -484,12 +880,26 @@
     ],
     "type": "是非",
     "course": "海洋科技-海洋能的美麗與哀愁",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "錯誤",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-26T14:42:17.246Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://www.rodiyer.idv.tw/2026/02/blog-post_96.html",
+          "title": "【解答】海洋科技-海洋能的美麗與哀愁 - 拉里拉雜"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-18T00:20:53.492Z"
+    },
+    "resolved_answer": "正確",
+    "verification_status": "source_supported"
   }
 ]
