@@ -9,13 +9,31 @@
     ],
     "type": "單選",
     "course": "社會工作督導導論",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "跨機構督導",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-04T05:21:00.307Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-25T08:20:12.264Z",
+    "verification_status": "source_supported",
+    "service_failures": 0,
+    "source_review": {
+      "answer": "跨網絡督導",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/05/ee_743.html",
+          "title": "「社會工作督導導論」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-18T08:19:52.537Z"
+    },
+    "resolved_answer": "跨網絡督導"
   },
   {
     "id": "2c4fcab6df6a8307312178fa7c17fcda046f64e0245c42958fde65e1504db6a6",
@@ -27,13 +45,27 @@
     ],
     "type": "單選",
     "course": "社會工作督導導論",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "對話結果之評量",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-04T05:21:00.308Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "對話結果之評量",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/05/ee_743.html",
+          "title": "「社會工作督導導論」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-18T08:19:53.209Z"
+    },
+    "resolved_answer": "對話結果之評量",
+    "verification_status": "source_supported"
   },
   {
     "id": "ed054f658a7fe302eaa9857cb57612e5d4995d620cc9a31d8bcd40658be7ff71",
@@ -45,13 +77,27 @@
     ],
     "type": "單選",
     "course": "社會工作督導導論",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "及早回饋",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-04T05:21:00.309Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "清楚地回饋",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/05/ee_743.html",
+          "title": "「社會工作督導導論」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-18T08:19:53.926Z"
+    },
+    "resolved_answer": "清楚地回饋",
+    "verification_status": "source_supported"
   },
   {
     "id": "35f0c7f3e620ad5208b0c33170e9f9281140723177d8f360e7fc3b68f2038284",
@@ -63,13 +109,27 @@
     ],
     "type": "單選",
     "course": "社會工作督導導論",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "整合性",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-04T05:21:00.309Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "整合性",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/05/ee_743.html",
+          "title": "「社會工作督導導論」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-18T08:19:54.539Z"
+    },
+    "resolved_answer": "整合性",
+    "verification_status": "source_supported"
   },
   {
     "id": "0f5e957a3a6c4be146a425d7d21380162cfbae85f255746e4516bc35935ed4ed",
@@ -81,13 +141,27 @@
     ],
     "type": "單選",
     "course": "社會工作督導導論",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "脫險",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-04T05:21:00.310Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "脫險",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/05/ee_743.html",
+          "title": "「社會工作督導導論」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-18T08:19:55.218Z"
+    },
+    "resolved_answer": "脫險",
+    "verification_status": "source_supported"
   },
   {
     "id": "0842b783c93666356d1d6864f33cdd00b186ae7cb9bf586b133f9601129927b4",
@@ -99,13 +173,27 @@
     ],
     "type": "單選",
     "course": "社會工作督導導論",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "多傾聽",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-04T05:21:00.312Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "多傾聽",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/05/ee_743.html",
+          "title": "「社會工作督導導論」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-18T08:19:55.817Z"
+    },
+    "resolved_answer": "多傾聽",
+    "verification_status": "source_supported"
   },
   {
     "id": "2b8beb60e6477a076ded594103826628fdc8ed93c5611e20303d7187ca7d0c7e",
@@ -117,13 +205,27 @@
     ],
     "type": "單選",
     "course": "社會工作督導導論",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "書面契約",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-04T05:21:00.313Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "口頭契約",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/05/ee_743.html",
+          "title": "「社會工作督導導論」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-18T08:19:55.847Z"
+    },
+    "resolved_answer": "口頭契約",
+    "verification_status": "source_supported"
   },
   {
     "id": "1d86dd525afe20843ecfb7df97fd651a93a28b04b8f2b4c8a975ec265a8583c5",
@@ -135,13 +237,27 @@
     ],
     "type": "單選",
     "course": "社會工作督導導論",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "有團體討論",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-04T05:21:00.313Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "有團體討論",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/05/ee_743.html",
+          "title": "「社會工作督導導論」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-18T08:19:56.468Z"
+    },
+    "resolved_answer": "有團體討論",
+    "verification_status": "source_supported"
   },
   {
     "id": "f9fdf690d318e97ecf4ed9d645f1e13ae8a8b00b4916b2035ed2bf884479ae36",
@@ -153,13 +269,27 @@
     ],
     "type": "單選",
     "course": "社會工作督導導論",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "異體同態",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-04T05:21:00.314Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "異體同態",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/05/ee_743.html",
+          "title": "「社會工作督導導論」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-18T08:19:57.186Z"
+    },
+    "resolved_answer": "異體同態",
+    "verification_status": "source_supported"
   },
   {
     "id": "26811bc038828774233370aac053b1f6f4c7b4a655105d3e24203fc8978952e1",
@@ -171,13 +301,27 @@
     ],
     "type": "單選",
     "course": "社會工作督導導論",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "中階管理者",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-04T05:21:00.315Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "中階管理者",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/05/ee_743.html",
+          "title": "「社會工作督導導論」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-18T08:19:57.837Z"
+    },
+    "resolved_answer": "中階管理者",
+    "verification_status": "source_supported"
   },
   {
     "id": "ae0d563bbf5882f796727b480488ee4fcc093b697f3e5b1dd64adfec14b4b611",
@@ -189,13 +333,27 @@
     ],
     "type": "單選",
     "course": "社會工作督導導論",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "跨專業督導",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-04T05:21:38.658Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "跨專業督導",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/05/ee_743.html",
+          "title": "「社會工作督導導論」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-18T08:19:58.570Z"
+    },
+    "resolved_answer": "跨專業督導",
+    "verification_status": "source_supported"
   },
   {
     "id": "abff3bc1a8f24bc1b8ccd498cd8de0410e83a7d582a4d2b1f83b8ae656a1e348",
@@ -207,13 +365,27 @@
     ],
     "type": "單選",
     "course": "社會工作督導導論",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "克制",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-04T05:21:38.660Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "克制",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/05/ee_743.html",
+          "title": "「社會工作督導導論」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-18T08:19:59.237Z"
+    },
+    "resolved_answer": "克制",
+    "verification_status": "source_supported"
   },
   {
     "id": "1cc279c9e5799a1b43c4b10115b95b637aec186f1f9296aff60622d144ef94ed",
@@ -225,13 +397,27 @@
     ],
     "type": "單選",
     "course": "社會工作督導導論",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "7-10人",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-04T05:21:38.661Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "4-6人",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/05/ee_743.html",
+          "title": "「社會工作督導導論」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-18T08:19:59.849Z"
+    },
+    "resolved_answer": "4-6人",
+    "verification_status": "source_supported"
   },
   {
     "id": "c186f073e01355a169cb1a204de3bbf970f7be4153e62786cb1a88515e739f07",
@@ -243,13 +429,27 @@
     ],
     "type": "單選",
     "course": "社會工作督導導論",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "對督導的期待取得共識",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-04T05:21:38.663Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "對督導的期待取得共識",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/05/ee_743.html",
+          "title": "「社會工作督導導論」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-18T08:20:00.522Z"
+    },
+    "resolved_answer": "對督導的期待取得共識",
+    "verification_status": "source_supported"
   },
   {
     "id": "c16bc0083840be3404c564ae2289dab138a86c19eb246b431c670588d4efaba5",
@@ -261,13 +461,27 @@
     ],
     "type": "單選",
     "course": "社會工作督導導論",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "文本處理",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-04T05:21:38.664Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "文件處理",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/05/ee_743.html",
+          "title": "「社會工作督導導論」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-18T08:20:01.274Z"
+    },
+    "resolved_answer": "文件處理",
+    "verification_status": "source_supported"
   },
   {
     "id": "c9128ef30285d87e6186dd13220935289cae40e577d55ad2620ff2178b7ebd3c",
@@ -279,13 +493,27 @@
     ],
     "type": "單選",
     "course": "社會工作督導導論",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "支持",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-04T05:21:38.665Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "支持",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/05/ee_743.html",
+          "title": "「社會工作督導導論」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-18T08:20:01.966Z"
+    },
+    "resolved_answer": "支持",
+    "verification_status": "source_supported"
   },
   {
     "id": "f52e26cb2279dfd94ba6f1a8cf51a8033e11df300f015c4800b7d92bca4f909a",
@@ -297,13 +525,27 @@
     ],
     "type": "單選",
     "course": "社會工作督導導論",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "外部督導",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-04T05:21:38.666Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "外部督導",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/05/ee_743.html",
+          "title": "「社會工作督導導論」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-18T08:20:02.551Z"
+    },
+    "resolved_answer": "外部督導",
+    "verification_status": "source_supported"
   },
   {
     "id": "20338e105894922f3f2d664cc19ef0fcc7f30d6008888a83075f1a8b8fe51f0b",
@@ -315,13 +557,27 @@
     ],
     "type": "單選",
     "course": "社會工作督導導論",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "要求督導者快速處理他們的問題",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-04T05:21:38.666Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "案主問題太棘手",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/05/ee_743.html",
+          "title": "「社會工作督導導論」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-18T08:20:03.278Z"
+    },
+    "resolved_answer": "案主問題太棘手",
+    "verification_status": "source_supported"
   },
   {
     "id": "4f0326df61cf93cf0831bec52e44e7ee8b80c72d9b16662c481d67f3374e21a4",
@@ -333,13 +589,27 @@
     ],
     "type": "單選",
     "course": "社會工作督導導論",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "受督導者",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-04T05:21:38.667Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "受督導者",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/05/ee_743.html",
+          "title": "「社會工作督導導論」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-18T08:20:03.925Z"
+    },
+    "resolved_answer": "受督導者",
+    "verification_status": "source_supported"
   },
   {
     "id": "47990cccc2361c22cf91434a90a8a4df0c6ca1e15f428b1106f2cdfe69a2d577",
@@ -351,13 +621,27 @@
     ],
     "type": "單選",
     "course": "社會工作督導導論",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "聽完整",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-04T05:21:38.668Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "聽完整",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/05/ee_743.html",
+          "title": "「社會工作督導導論」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-18T08:20:04.550Z"
+    },
+    "resolved_answer": "聽完整",
+    "verification_status": "source_supported"
   },
   {
     "id": "4bc66cf8296f8e9e51ee78eca614cc4410082511aed6949fe1c35562b8880de5",
@@ -369,13 +653,27 @@
     ],
     "type": "單選",
     "course": "社會工作督導導論",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "表達情緒",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-04T05:22:13.040Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "表達情緒",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/05/ee_743.html",
+          "title": "「社會工作督導導論」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-18T08:20:05.214Z"
+    },
+    "resolved_answer": "表達情緒",
+    "verification_status": "source_supported"
   },
   {
     "id": "27d9c4b0ada4898045d2ebec93a8c20c1ce41793632dc30866279b7f73b425c8",
@@ -387,13 +685,27 @@
     ],
     "type": "單選",
     "course": "社會工作督導導論",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "與其他專業聯合服務的社工",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-04T05:22:13.041Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "與其他專業聯合服務的社工",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/05/ee_743.html",
+          "title": "「社會工作督導導論」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-18T08:20:06.221Z"
+    },
+    "resolved_answer": "與其他專業聯合服務的社工",
+    "verification_status": "source_supported"
   },
   {
     "id": "d6079a6f01cdecf6d45ddad9990b07f79ca0438b93c8fd6096dd5d72befb7b0c",
@@ -405,13 +717,27 @@
     ],
     "type": "單選",
     "course": "社會工作督導導論",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "引導克制反思",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-04T05:22:13.042Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "樂觀其成",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/05/ee_743.html",
+          "title": "「社會工作督導導論」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-18T08:20:06.888Z"
+    },
+    "resolved_answer": "樂觀其成",
+    "verification_status": "source_supported"
   },
   {
     "id": "1b3b71fafb8d2296e87a0b47d4c7fe94770840cf35c32c2b5fdd7767c586a498",
@@ -423,13 +749,27 @@
     ],
     "type": "單選",
     "course": "社會工作督導導論",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "隱密性高",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-04T05:22:13.042Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "隱密性高",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/05/ee_743.html",
+          "title": "「社會工作督導導論」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-18T08:20:07.555Z"
+    },
+    "resolved_answer": "隱密性高",
+    "verification_status": "source_supported"
   },
   {
     "id": "76b1b21a601d2d1f3be7ea53722d13bd676b54507629eb9309b8739fc39e3df8",
@@ -441,13 +781,27 @@
     ],
     "type": "單選",
     "course": "社會工作督導導論",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "助人者",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-04T05:22:13.043Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "助人者",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/05/ee_743.html",
+          "title": "「社會工作督導導論」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-18T08:20:08.223Z"
+    },
+    "resolved_answer": "助人者",
+    "verification_status": "source_supported"
   },
   {
     "id": "b8cca5191edac25f6b6627edeb01c8df9b1c910fbdf1f083bb115a0833518533",
@@ -459,13 +813,27 @@
     ],
     "type": "單選",
     "course": "社會工作督導導論",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "5",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-04T05:22:13.044Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "10",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/05/ee_743.html",
+          "title": "「社會工作督導導論」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-18T08:20:08.863Z"
+    },
+    "resolved_answer": "10",
+    "verification_status": "source_supported"
   },
   {
     "id": "7b1647460f73f2f82343f9c09512c3ed494f8b460b319067c73ccd6106b1e1d4",
@@ -477,13 +845,27 @@
     ],
     "type": "單選",
     "course": "社會工作督導導論",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "整合",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-04T05:22:13.044Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "整合",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/05/ee_743.html",
+          "title": "「社會工作督導導論」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-18T08:20:09.476Z"
+    },
+    "resolved_answer": "整合",
+    "verification_status": "source_supported"
   },
   {
     "id": "9e0e55d9821e87fe5df0d165ba76c4725c7747a50ab3c37f144932abb5589a7e",
@@ -495,13 +877,27 @@
     ],
     "type": "單選",
     "course": "社會工作督導導論",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正向負向，平衡回饋",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-04T05:22:13.045Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "負向回饋較多",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/05/ee_743.html",
+          "title": "「社會工作督導導論」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-18T08:20:09.503Z"
+    },
+    "resolved_answer": "負向回饋較多",
+    "verification_status": "source_supported"
   },
   {
     "id": "697334474396d632cfa6d513b18f6bfac36fa659456cb487e0dde3d158792aee",
@@ -513,13 +909,27 @@
     ],
     "type": "單選",
     "course": "社會工作督導導論",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "同儕督導",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-04T05:22:13.045Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "同儕督導",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/05/ee_743.html",
+          "title": "「社會工作督導導論」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-18T08:20:09.531Z"
+    },
+    "resolved_answer": "同儕督導",
+    "verification_status": "source_supported"
   },
   {
     "id": "65072cd3490cb24fcd80b6b36c30b1c5f11790a0de4fadaf5aff84bf76d3d761",
@@ -531,12 +941,26 @@
     ],
     "type": "單選",
     "course": "社會工作督導導論",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "經常練習",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-04T05:22:13.046Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "經常練習",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/05/ee_743.html",
+          "title": "「社會工作督導導論」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-18T08:20:10.220Z"
+    },
+    "resolved_answer": "經常練習",
+    "verification_status": "source_supported"
   }
 ]
