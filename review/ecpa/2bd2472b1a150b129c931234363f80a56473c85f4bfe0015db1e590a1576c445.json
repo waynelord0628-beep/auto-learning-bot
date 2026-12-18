@@ -108,7 +108,12 @@
     "candidate_answer": "「這場對方先發是右投，你擅長右打，而且上一場外野守得很好，我預計下半場派你代打和守備，你先一起熱身準備。」",
     "source": "ai_unverified",
     "created_at": "2026-12-04T18:08:50.371Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-25T06:20:05.022Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   },
   {
     "id": "ebfd43609408980c62833522b381e8d92f30817b172cc0ef489f3051fbe79248",
