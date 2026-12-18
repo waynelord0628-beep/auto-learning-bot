@@ -8,13 +8,31 @@
     ],
     "type": "是非",
     "course": "歷史記憶與臺灣海洋文化的形塑",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-27T06:29:02.546Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-25T08:22:29.901Z",
+    "verification_status": "source_supported",
+    "service_failures": 0,
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/03/ee_488.html",
+          "title": "「歷史記憶與臺灣海洋文化的形塑」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-18T08:22:19.838Z"
+    },
+    "resolved_answer": "正確"
   },
   {
     "id": "4ef746f0074c34156dd5be59bb6a466e52cb22bfaaf4afc4ce5df76713a2a3dc",
@@ -27,13 +45,27 @@
     ],
     "type": "單選",
     "course": "歷史記憶與臺灣海洋文化的形塑",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "越南",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-27T06:29:02.547Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "菲律賓",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/03/ee_488.html",
+          "title": "「歷史記憶與臺灣海洋文化的形塑」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-18T08:22:20.566Z"
+    },
+    "resolved_answer": "菲律賓",
+    "verification_status": "source_supported"
   },
   {
     "id": "0e4b3580e031a2142908c8dd1bfa7466ab9d4e0dbb69f3c32a481cd6cc3d577a",
@@ -44,13 +76,27 @@
     ],
     "type": "是非",
     "course": "歷史記憶與臺灣海洋文化的形塑",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "錯誤",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-27T06:29:02.548Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "錯誤",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/03/ee_488.html",
+          "title": "「歷史記憶與臺灣海洋文化的形塑」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-18T08:22:21.157Z"
+    },
+    "resolved_answer": "錯誤",
+    "verification_status": "source_supported"
   },
   {
     "id": "ca623da45c7a921bd3eb368fbb3feaf38fa8b24e550a7c39373d6a4ed8dbbc0b",
@@ -82,13 +128,27 @@
     ],
     "type": "單選",
     "course": "歷史記憶與臺灣海洋文化的形塑",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "夏威夷",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-27T06:29:02.550Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "夏威夷",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/03/ee_488.html",
+          "title": "「歷史記憶與臺灣海洋文化的形塑」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-18T08:22:21.774Z"
+    },
+    "resolved_answer": "夏威夷",
+    "verification_status": "source_supported"
   },
   {
     "id": "66837d89309dac3263a81061fe637885f6e2448db001bafe82d0fb7e7ae916c0",
@@ -101,13 +161,27 @@
     ],
     "type": "單選",
     "course": "歷史記憶與臺灣海洋文化的形塑",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "長春輪",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-27T06:29:02.551Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "長春輪",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/03/ee_488.html",
+          "title": "「歷史記憶與臺灣海洋文化的形塑」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-18T08:22:21.801Z"
+    },
+    "resolved_answer": "長春輪",
+    "verification_status": "source_supported"
   },
   {
     "id": "c8f733f0fcd4b15ac3906a184793890b2368ba5b59136aed3ff1b966f65fd90e",
@@ -137,13 +211,27 @@
     ],
     "type": "是非",
     "course": "歷史記憶與臺灣海洋文化的形塑",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-27T06:29:02.552Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/03/ee_488.html",
+          "title": "「歷史記憶與臺灣海洋文化的形塑」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-18T08:22:23.170Z"
+    },
+    "resolved_answer": "正確",
+    "verification_status": "source_supported"
   },
   {
     "id": "f1f099f7a27f884816b9c0dd9eac16f7041cef721ec6d850c592e881d02e263a",
@@ -154,13 +242,27 @@
     ],
     "type": "是非",
     "course": "歷史記憶與臺灣海洋文化的形塑",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-27T06:29:02.553Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/03/ee_488.html",
+          "title": "「歷史記憶與臺灣海洋文化的形塑」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-18T08:22:23.855Z"
+    },
+    "resolved_answer": "正確",
+    "verification_status": "source_supported"
   },
   {
     "id": "690e98b8848932d47d65f403f1b70abf6c0c79447ef2f27b3ba5322c3bc29b3d",
@@ -171,13 +273,27 @@
     ],
     "type": "是非",
     "course": "歷史記憶與臺灣海洋文化的形塑",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-27T06:29:02.554Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/03/ee_488.html",
+          "title": "「歷史記憶與臺灣海洋文化的形塑」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-18T08:22:24.473Z"
+    },
+    "resolved_answer": "正確",
+    "verification_status": "source_supported"
   },
   {
     "id": "ff214092b31d1d2123240f4ea3b9c92e089c69b213dd160e25f879875f00ea68",
@@ -228,13 +344,27 @@
     ],
     "type": "單選",
     "course": "歷史記憶與臺灣海洋文化的形塑",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
     "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-27T06:29:52.786Z",
-    "review_state": "awaiting_candidate"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "在海洋資源使用完前，應該盡量使用",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/03/ee_488.html",
+          "title": "「歷史記憶與臺灣海洋文化的形塑」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-18T08:22:24.501Z"
+    },
+    "resolved_answer": "在海洋資源使用完前，應該盡量使用",
+    "verification_status": "source_supported"
   },
   {
     "id": "52e0157dccda9241bc5d685b855a8b011d6f68f11ccf07efcb0edab8aa8bb337",
@@ -247,13 +377,27 @@
     ],
     "type": "單選",
     "course": "歷史記憶與臺灣海洋文化的形塑",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
     "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-27T06:29:52.787Z",
-    "review_state": "awaiting_candidate"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "第三面國旗",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/03/ee_488.html",
+          "title": "「歷史記憶與臺灣海洋文化的形塑」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-18T08:22:25.071Z"
+    },
+    "resolved_answer": "第三面國旗",
+    "verification_status": "source_supported"
   },
   {
     "id": "583fa616753269417243f9f26559d202e406c5d5e70622ad20f25e7f07da9ed7",
@@ -266,13 +410,27 @@
     ],
     "type": "單選",
     "course": "歷史記憶與臺灣海洋文化的形塑",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "六家莊",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-27T06:30:34.134Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "六家莊",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/03/ee_488.html",
+          "title": "「歷史記憶與臺灣海洋文化的形塑」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-18T08:22:25.664Z"
+    },
+    "resolved_answer": "六家莊",
+    "verification_status": "source_supported"
   },
   {
     "id": "93de7a27aed174a7bb85094fc93bb0fec353386a91479b98239a9f65737baec1",
@@ -302,13 +460,27 @@
     ],
     "type": "是非",
     "course": "歷史記憶與臺灣海洋文化的形塑",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-27T06:30:34.135Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/03/ee_488.html",
+          "title": "「歷史記憶與臺灣海洋文化的形塑」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-18T08:22:26.362Z"
+    },
+    "resolved_answer": "正確",
+    "verification_status": "source_supported"
   },
   {
     "id": "ed1b6fac9751ea33eaa09e14e903a5385a1f3e7822a4b48ed5b67a65228695ad",
@@ -338,13 +510,27 @@
     ],
     "type": "是非",
     "course": "歷史記憶與臺灣海洋文化的形塑",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-27T15:23:23.130Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/03/ee_488.html",
+          "title": "「歷史記憶與臺灣海洋文化的形塑」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-18T08:22:26.887Z"
+    },
+    "resolved_answer": "正確",
+    "verification_status": "source_supported"
   },
   {
     "id": "5984be8b83f260fea1682153303060e5cc6c7d8492f67478621412b3410d078a",
@@ -355,12 +541,26 @@
     ],
     "type": "是非",
     "course": "歷史記憶與臺灣海洋文化的形塑",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "錯誤",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-27T15:23:57.587Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "錯誤",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/03/ee_488.html",
+          "title": "「歷史記憶與臺灣海洋文化的形塑」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-18T08:22:27.518Z"
+    },
+    "resolved_answer": "錯誤",
+    "verification_status": "source_supported"
   }
 ]
