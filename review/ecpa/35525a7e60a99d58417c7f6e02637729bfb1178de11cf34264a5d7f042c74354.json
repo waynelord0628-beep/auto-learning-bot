@@ -38,7 +38,12 @@
     "candidate_answer": "可以自動修改 raw/sources 中的檔案，維護其唯一真實來源的地位",
     "source": "ai_unverified",
     "created_at": "2026-12-13T03:48:10.736Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-26T00:20:54.081Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   },
   {
     "id": "97acea7f799dac49df2d8507b48bb15a839eeb0db98a22a57cc58c90cf8a6550",
