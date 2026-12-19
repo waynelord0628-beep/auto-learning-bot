@@ -169,9 +169,10 @@
     "source": "ai_unverified",
     "created_at": "2026-09-26T15:38:52.551Z",
     "review_state": "candidate_ready",
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "verify_policy": "course_first_v2",
-    "verify_after": "2026-10-27T08:42:05.659Z",
-    "verification_status": "insufficient_sources"
+    "verify_after": "2026-12-26T11:20:47.490Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   }
 ]
