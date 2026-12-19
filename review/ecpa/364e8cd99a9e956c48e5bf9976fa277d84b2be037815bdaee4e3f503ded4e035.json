@@ -8,13 +8,31 @@
     ],
     "type": "是非",
     "course": "五大公約的臺灣實踐以及《CEDAW公約》歷次國家報告（下）",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-03T17:10:21.584Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-26T03:20:50.285Z",
+    "verification_status": "source_supported",
+    "service_failures": 0,
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2025/01/cedawee_15.html",
+          "title": "「五大公約的臺灣實踐以及《CEDAW公約》歷次國家報告（下）」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-19T03:20:29.468Z"
+    },
+    "resolved_answer": "正確"
   },
   {
     "id": "0ff2ed0a3f87b6ef11fdc9a9675ae5483ac010ed3db06b098af5f810f2cbf346",
@@ -25,13 +43,27 @@
     ],
     "type": "是非",
     "course": "五大公約的臺灣實踐以及《CEDAW公約》歷次國家報告（下）",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "錯誤",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-03T17:10:21.585Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "錯誤",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2025/01/cedawee_15.html",
+          "title": "「五大公約的臺灣實踐以及《CEDAW公約》歷次國家報告（下）」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-19T03:20:31.734Z"
+    },
+    "resolved_answer": "錯誤",
+    "verification_status": "source_supported"
   },
   {
     "id": "3c544370f59dbdc93334e91ac112ae86ae1d7204dab066a26383f0d0f085ee86",
@@ -44,13 +76,27 @@
     ],
     "type": "單選",
     "course": "五大公約的臺灣實踐以及《CEDAW公約》歷次國家報告（下）",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "家庭與學校",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-03T17:10:21.586Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "家庭與學校",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2025/01/cedawee_15.html",
+          "title": "「五大公約的臺灣實踐以及《CEDAW公約》歷次國家報告（下）」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-19T03:20:33.492Z"
+    },
+    "resolved_answer": "家庭與學校",
+    "verification_status": "source_supported"
   },
   {
     "id": "2a9f8d35f33b126a2099b8f44b837609817ceef87a6ece8022e63314328ea3d2",
@@ -61,13 +107,27 @@
     ],
     "type": "是非",
     "course": "五大公約的臺灣實踐以及《CEDAW公約》歷次國家報告（下）",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-03T17:10:21.588Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "錯誤",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2025/01/cedawee_15.html",
+          "title": "「五大公約的臺灣實踐以及《CEDAW公約》歷次國家報告（下）」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-19T03:20:35.295Z"
+    },
+    "resolved_answer": "錯誤",
+    "verification_status": "source_supported"
   },
   {
     "id": "6b620d9c9083d6fab9742ce908ad035b67b2f44306075491cc09c8aa8a71b087",
@@ -78,13 +138,27 @@
     ],
     "type": "是非",
     "course": "五大公約的臺灣實踐以及《CEDAW公約》歷次國家報告（下）",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-03T17:10:21.589Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "錯誤",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2025/01/cedawee_15.html",
+          "title": "「五大公約的臺灣實踐以及《CEDAW公約》歷次國家報告（下）」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-19T03:20:37.454Z"
+    },
+    "resolved_answer": "錯誤",
+    "verification_status": "source_supported"
   },
   {
     "id": "d157aa6bf17abaae087c321428e1017e555c1187b52b3296dce4a4c8919698c7",
@@ -97,13 +171,27 @@
     ],
     "type": "單選",
     "course": "五大公約的臺灣實踐以及《CEDAW公約》歷次國家報告（下）",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "以上皆是",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-03T17:10:21.591Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "以上皆是",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2025/01/cedawee_15.html",
+          "title": "「五大公約的臺灣實踐以及《CEDAW公約》歷次國家報告（下）」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-19T03:20:39.805Z"
+    },
+    "resolved_answer": "以上皆是",
+    "verification_status": "source_supported"
   },
   {
     "id": "ad057e7c49e4b085bb8d0dc8ec79be4ab366ccedd3b53f122cc219461e917c7b",
@@ -114,13 +202,27 @@
     ],
     "type": "是非",
     "course": "五大公約的臺灣實踐以及《CEDAW公約》歷次國家報告（下）",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-03T17:10:21.602Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2025/01/cedawee_15.html",
+          "title": "「五大公約的臺灣實踐以及《CEDAW公約》歷次國家報告（下）」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-19T03:20:41.150Z"
+    },
+    "resolved_answer": "正確",
+    "verification_status": "source_supported"
   },
   {
     "id": "8bebc87aaaa054c91f65801a0a48bbaabdfdffd6e132f4208e62826700de34e3",
@@ -131,13 +233,27 @@
     ],
     "type": "是非",
     "course": "五大公約的臺灣實踐以及《CEDAW公約》歷次國家報告（下）",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-03T17:10:21.604Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2025/01/cedawee_15.html",
+          "title": "「五大公約的臺灣實踐以及《CEDAW公約》歷次國家報告（下）」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-19T03:20:42.290Z"
+    },
+    "resolved_answer": "正確",
+    "verification_status": "source_supported"
   },
   {
     "id": "7ed3afb9563e6c166b6d1c422d96c6ff725ba533a410522861e761a8acad081e",
@@ -148,13 +264,27 @@
     ],
     "type": "是非",
     "course": "五大公約的臺灣實踐以及《CEDAW公約》歷次國家報告（下）",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "錯誤",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-03T17:10:21.605Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2025/01/cedawee_15.html",
+          "title": "「五大公約的臺灣實踐以及《CEDAW公約》歷次國家報告（下）」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-19T03:20:44.683Z"
+    },
+    "resolved_answer": "正確",
+    "verification_status": "source_supported"
   },
   {
     "id": "fd355dbc747bbb39a694fbf546ca8d1ded26e3a4465abc2333f4db8b7a89e6c6",
@@ -165,12 +295,26 @@
     ],
     "type": "是非",
     "course": "五大公約的臺灣實踐以及《CEDAW公約》歷次國家報告（下）",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-03T17:10:21.609Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2025/01/cedawee_15.html",
+          "title": "「五大公約的臺灣實踐以及《CEDAW公約》歷次國家報告（下）」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-19T03:20:46.409Z"
+    },
+    "resolved_answer": "正確",
+    "verification_status": "source_supported"
   }
 ]
