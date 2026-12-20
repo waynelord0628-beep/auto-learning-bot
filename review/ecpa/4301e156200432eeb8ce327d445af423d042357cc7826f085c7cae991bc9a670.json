@@ -229,6 +229,11 @@
     "candidate_answer": "正確",
     "source": "ai_unverified",
     "created_at": "2026-11-24T14:07:55.723Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 0,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-20T15:36:34.591Z",
+    "verification_status": "service_error",
+    "service_failures": 1
   }
 ]
