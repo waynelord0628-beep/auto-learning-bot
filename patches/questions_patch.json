@@ -155506,5 +155506,28 @@
       "model": "gpt-6-luna",
       "checked_at": "2026-12-20T10:20:18.641Z"
     }
+  },
+  {
+    "question": "行政罰法相關案件之管轄權競合，可依《行政罰法》第31條之規定進行判斷。",
+    "type": "是非",
+    "options": [
+      "正確",
+      "錯誤"
+    ],
+    "course": "行政程序法實務解析",
+    "answer": "正確",
+    "source": "official_source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://mojlaw.moj.gov.tw/LawContentReason.aspx?LSID=FL034026&LawNo=31",
+          "quote": "本條係規定管轄權競合之處理方式及移送管轄。"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-20T14:20:04.077Z"
+    }
   }
 ]

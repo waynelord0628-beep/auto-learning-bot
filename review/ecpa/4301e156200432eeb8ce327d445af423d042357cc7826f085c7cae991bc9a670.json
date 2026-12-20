@@ -120,13 +120,31 @@
     ],
     "type": "是非",
     "course": "行政程序法實務解析",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-24T14:07:55.713Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-27T14:20:12.592Z",
+    "verification_status": "source_supported",
+    "service_failures": 0,
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://mojlaw.moj.gov.tw/LawContentReason.aspx?LSID=FL034026&LawNo=31",
+          "quote": "本條係規定管轄權競合之處理方式及移送管轄。"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-20T14:20:04.077Z"
+    },
+    "resolved_answer": "正確"
   },
   {
     "id": "acf7c280a2a662f1dfb31de633ed00fad3ef0b53ff3933a1f028b4a9b6c48092",
