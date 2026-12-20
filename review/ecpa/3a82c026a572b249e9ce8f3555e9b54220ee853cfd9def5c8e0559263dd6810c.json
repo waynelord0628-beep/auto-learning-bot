@@ -443,13 +443,39 @@
     ],
     "type": "單選",
     "course": "國內外漏油汚染案例大剖析",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
     "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-29T21:40:20.985Z",
-    "review_state": "awaiting_candidate"
+    "review_state": "source_reviewed",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-27T03:19:59.081Z",
+    "verification_status": "source_supported",
+    "service_failures": 0,
+    "source_review": {
+      "answer": "於洩油作業時法蘭鬆脫",
+      "sources": [
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15329281812",
+          "title": "國內外漏油汚染案例大剖析《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        },
+        {
+          "url": "https://www.peigogo.com/2026/03/ee_0647618065.html",
+          "title": "「國內外漏油汚染案例大剖析」[解答]@e等公務園+e學中心 | PeiGoGo"
+        },
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15329281812",
+          "title": "國內外漏油汚染案例大剖析《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-20T03:19:56.038Z"
+    },
+    "resolved_answer": "於洩油作業時法蘭鬆脫"
   },
   {
     "id": "dd2e3df004ab9928530660fb67bbc25688be228f51fa7d67bb51a9f084ebe289",
@@ -462,12 +488,34 @@
     ],
     "type": "單選",
     "course": "國內外漏油汚染案例大剖析",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
     "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-29T21:40:20.986Z",
-    "review_state": "awaiting_candidate"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "使用油污分散劑進行除油工作",
+      "sources": [
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15329281812",
+          "title": "國內外漏油汚染案例大剖析《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        },
+        {
+          "url": "https://www.peigogo.com/2026/03/ee_0647618065.html",
+          "title": "「國內外漏油汚染案例大剖析」[解答]@e等公務園+e學中心 | PeiGoGo"
+        },
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15329281812",
+          "title": "國內外漏油汚染案例大剖析《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-20T03:19:56.692Z"
+    },
+    "resolved_answer": "使用油污分散劑進行除油工作",
+    "verification_status": "source_supported"
   }
 ]
