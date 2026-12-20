@@ -212,17 +212,31 @@
     ],
     "type": "是非",
     "course": "探索AI世界：從工具比較到關鍵觀念全解析",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "錯誤",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-09-19T07:49:23.895Z",
-    "review_state": "candidate_ready",
-    "verify_attempts": 1,
+    "review_state": "source_reviewed",
+    "verify_attempts": 2,
     "verify_policy": "course_first_v2",
-    "verify_after": "2026-10-27T08:41:58.832Z",
-    "verification_status": "insufficient_sources"
+    "verify_after": "2026-12-27T10:20:20.450Z",
+    "verification_status": "source_supported",
+    "service_failures": 0,
+    "source_review": {
+      "answer": "錯誤",
+      "sources": [
+        {
+          "url": "https://www.iapke.nat.gov.tw/open/ArticleNewsPage?a=23333&c=1&edate=&p=1&q=&sdate=",
+          "quote": "使用AI軟體與服務時，應避免暴露個人資料與機敏資訊，同時注意內部保密義務與智慧財產權相關規定"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-20T10:20:18.641Z"
+    },
+    "resolved_answer": "錯誤"
   },
   {
     "id": "2bf8bc190bc85096edcb0059fb6743726a909c929e00bc17cce60c741b3d0660",

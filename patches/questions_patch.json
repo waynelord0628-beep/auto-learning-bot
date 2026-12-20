@@ -155483,5 +155483,28 @@
       "model": null,
       "checked_at": "2026-12-20T03:20:45.574Z"
     }
+  },
+  {
+    "question": "在使用生成式AI工具時，為了求方便，可以將政府機密文件或個人個資直接貼給AI進行分析。",
+    "type": "是非",
+    "options": [
+      "正確",
+      "錯誤"
+    ],
+    "course": "探索AI世界：從工具比較到關鍵觀念全解析",
+    "answer": "錯誤",
+    "source": "official_source_reviewed",
+    "source_review": {
+      "answer": "錯誤",
+      "sources": [
+        {
+          "url": "https://www.iapke.nat.gov.tw/open/ArticleNewsPage?a=23333&c=1&edate=&p=1&q=&sdate=",
+          "quote": "使用AI軟體與服務時，應避免暴露個人資料與機敏資訊，同時注意內部保密義務與智慧財產權相關規定"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-20T10:20:18.641Z"
+    }
   }
 ]
