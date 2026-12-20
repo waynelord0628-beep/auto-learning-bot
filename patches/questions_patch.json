@@ -155458,5 +155458,30 @@
       "model": null,
       "checked_at": "2026-12-20T03:20:22.457Z"
     }
+  },
+  {
+    "question": "在 AI 深入日常流程後，公務人員的角色將如何轉變？",
+    "type": "單選",
+    "options": [
+      "完全被 AI 取代",
+      "從執行者變成能設定目標、釐清判準、引導 AI 協作的專業引導者",
+      "維持傳統執行者的角色",
+      "完全不需學習新技能"
+    ],
+    "course": "AI 與未來治理：從全球案例到公務行動",
+    "answer": "從執行者變成能設定目標、釐清判準、引導 AI 協作的專業引導者",
+    "source": "course_answer_page",
+    "source_review": {
+      "answer": "從執行者變成能設定目標、釐清判準、引導 AI 協作的專業引導者",
+      "sources": [
+        {
+          "url": "https://www.rodiyer.idv.tw/2026/02/ai_72.html",
+          "title": "【解答】AI 與未來治理：從全球案例到公務行動 - 拉里拉雜"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-20T03:20:45.574Z"
+    }
   }
 ]

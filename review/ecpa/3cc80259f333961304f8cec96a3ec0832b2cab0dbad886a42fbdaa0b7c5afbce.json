@@ -629,10 +629,11 @@
     "source": "ai_unverified",
     "created_at": "2026-11-16T16:46:46.188Z",
     "review_state": "candidate_ready",
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "verify_policy": "course_first_v2",
-    "verify_after": "2026-11-30T08:19:50.030Z",
-    "verification_status": "insufficient_sources"
+    "verify_after": "2026-12-27T03:20:47.634Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   },
   {
     "id": "d3610a2fc44dc2b7c86a5ce6d80997446b9cbeca5988bf10c22d2d66c7ae11d6",
@@ -682,12 +683,26 @@
     ],
     "type": "單選",
     "course": "AI 與未來治理：從全球案例到公務行動",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "從執行者變成能設定目標、釐清判準、引導 AI 協作的專業引導者",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-03T03:54:09.930Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "從執行者變成能設定目標、釐清判準、引導 AI 協作的專業引導者",
+      "sources": [
+        {
+          "url": "https://www.rodiyer.idv.tw/2026/02/ai_72.html",
+          "title": "【解答】AI 與未來治理：從全球案例到公務行動 - 拉里拉雜"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-20T03:20:45.574Z"
+    },
+    "resolved_answer": "從執行者變成能設定目標、釐清判準、引導 AI 協作的專業引導者",
+    "verification_status": "source_supported"
   }
 ]
