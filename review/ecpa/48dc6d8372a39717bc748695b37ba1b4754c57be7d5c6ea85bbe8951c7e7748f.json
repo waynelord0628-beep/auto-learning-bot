@@ -1419,7 +1419,12 @@
     "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-04T02:14:31.358Z",
-    "review_state": "awaiting_candidate"
+    "review_state": "awaiting_candidate",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-28T06:20:00.761Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   },
   {
     "id": "5fa36e222f92270d3c70b7e1d2f2ec40c36b195cd52f7dc9a91fc62cebda87b1",
