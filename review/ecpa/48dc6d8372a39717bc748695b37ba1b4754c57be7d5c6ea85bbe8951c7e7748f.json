@@ -980,13 +980,31 @@
     ],
     "type": "單選",
     "course": "以家庭為本的社會工作方法",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "也許我真的不懂你吸食毒品的情況，請你跟我多說明一下你吸毒的事情，好嗎？",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-04T02:12:16.049Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-28T05:22:37.902Z",
+    "verification_status": "source_supported",
+    "service_failures": 0,
+    "source_review": {
+      "answer": "也許我真的不懂你吸食毒品的情況，請你跟我多說明一下你吸毒的事情，好嗎？",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/03/ee_869.html",
+          "title": "「以家庭為本的社會工作方法」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-21T05:22:02.425Z"
+    },
+    "resolved_answer": "也許我真的不懂你吸食毒品的情況，請你跟我多說明一下你吸毒的事情，好嗎？"
   },
   {
     "id": "f05068a38ffc231f690862b50090b46e6315b10c8b7fcd45cc49502cbbc4a4d5",
@@ -999,13 +1017,27 @@
     ],
     "type": "單選",
     "course": "以家庭為本的社會工作方法",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "倡議資源",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-04T02:12:16.050Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "倡議資源",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/03/ee_869.html",
+          "title": "「以家庭為本的社會工作方法」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-21T05:22:04.736Z"
+    },
+    "resolved_answer": "倡議資源",
+    "verification_status": "source_supported"
   },
   {
     "id": "5107cf0beb3a88a303fe9bbd6969fbd08622ce372d3e1fbdd171662a32053263",
@@ -1018,13 +1050,27 @@
     ],
     "type": "單選",
     "course": "以家庭為本的社會工作方法",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "經由家人轉介來的酒癮者",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-04T02:12:16.050Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "沒有病識感沒有意願接受服務的社區人士",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/03/ee_869.html",
+          "title": "「以家庭為本的社會工作方法」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-21T05:22:06.686Z"
+    },
+    "resolved_answer": "沒有病識感沒有意願接受服務的社區人士",
+    "verification_status": "source_supported"
   },
   {
     "id": "04d83aaf0d693c12d5fd917a11ceffa802a1e8406584c9869a19050a04a2e551",
@@ -1037,13 +1083,27 @@
     ],
     "type": "單選",
     "course": "以家庭為本的社會工作方法",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "案主預期介入有效",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-04T02:12:16.051Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "建立良好的信任關係",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/03/ee_869.html",
+          "title": "「以家庭為本的社會工作方法」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-21T05:22:08.743Z"
+    },
+    "resolved_answer": "建立良好的信任關係",
+    "verification_status": "source_supported"
   },
   {
     "id": "7a51160f51dd2a5ba523981eb0ecba7dff7a8aff2836a42c6259cca9ff4b4a17",
@@ -1056,13 +1116,27 @@
     ],
     "type": "單選",
     "course": "以家庭為本的社會工作方法",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "建立統一篩派案中心",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-04T02:12:16.052Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "布建154處的社福中心",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/03/ee_869.html",
+          "title": "「以家庭為本的社會工作方法」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-21T05:22:11.078Z"
+    },
+    "resolved_answer": "布建154處的社福中心",
+    "verification_status": "source_supported"
   },
   {
     "id": "d6efe4670e5b3c24663daec0f7f2fc3eff25c6c15b2c2e856ae0bc58287ad394",
@@ -1075,13 +1149,27 @@
     ],
     "type": "單選",
     "course": "以家庭為本的社會工作方法",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "參與脫貧計畫期間的收入可不計入資產調查",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-04T02:12:16.052Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "參與脫貧計畫期間的收入可不計入資產調查",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/03/ee_869.html",
+          "title": "「以家庭為本的社會工作方法」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-21T05:22:13.356Z"
+    },
+    "resolved_answer": "參與脫貧計畫期間的收入可不計入資產調查",
+    "verification_status": "source_supported"
   },
   {
     "id": "a1cc0ffdf46969f30dfb3fe322b803bdd8c1058c02639dcd46ac7814e4ae1fb7",
@@ -1094,13 +1182,27 @@
     ],
     "type": "單選",
     "course": "以家庭為本的社會工作方法",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "老師通報一個6歲女孩每天上學時穿著骯髒、身體有臭味、體態瘦弱",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-04T02:12:16.053Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "老師通報一個6歲女孩每天上學時穿著骯髒、身體有臭味、體態瘦弱",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/03/ee_869.html",
+          "title": "「以家庭為本的社會工作方法」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-21T05:22:15.827Z"
+    },
+    "resolved_answer": "老師通報一個6歲女孩每天上學時穿著骯髒、身體有臭味、體態瘦弱",
+    "verification_status": "source_supported"
   },
   {
     "id": "f09381391aed7bee644a4e146a9d11864cb9046a85142ab0c9e96602162efe48",
@@ -1113,13 +1215,27 @@
     ],
     "type": "單選",
     "course": "以家庭為本的社會工作方法",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "因外在情境因素影響家庭的經濟和社會功能，家庭感受到壓力",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-04T02:12:16.054Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "因外在情境因素影響家庭的經濟和社會功能，家庭感受到壓力",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/03/ee_869.html",
+          "title": "「以家庭為本的社會工作方法」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-21T05:22:17.190Z"
+    },
+    "resolved_answer": "因外在情境因素影響家庭的經濟和社會功能，家庭感受到壓力",
+    "verification_status": "source_supported"
   },
   {
     "id": "544db05b5a41f3454f3fbb2af139787c05c616da02543923e66b72486e4522ca",
@@ -1132,13 +1248,27 @@
     ],
     "type": "單選",
     "course": "以家庭為本的社會工作方法",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "貧賤夫妻百事哀。",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-04T02:13:50.503Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "嫁雞隨雞、嫁狗隨狗",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/03/ee_869.html",
+          "title": "「以家庭為本的社會工作方法」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-21T05:22:19.283Z"
+    },
+    "resolved_answer": "嫁雞隨雞、嫁狗隨狗",
+    "verification_status": "source_supported"
   },
   {
     "id": "5994083561bc117b016927a955168f8c76434093e73f3f6ea23c0b856735c4e0",
@@ -1151,13 +1281,27 @@
     ],
     "type": "單選",
     "course": "以家庭為本的社會工作方法",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "建立關係",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-04T02:13:50.504Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "建立關係",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/03/ee_869.html",
+          "title": "「以家庭為本的社會工作方法」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-21T05:22:21.168Z"
+    },
+    "resolved_answer": "建立關係",
+    "verification_status": "source_supported"
   },
   {
     "id": "5b296263b57e81ad1dd54c90e213d4cbb1576a9118b2b9a4e460782ec1e5b07e",
@@ -1170,13 +1314,27 @@
     ],
     "type": "單選",
     "course": "以家庭為本的社會工作方法",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "建立統一篩派案中心",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-04T02:13:50.506Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "聘用心理衛生社會工作員",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/03/ee_869.html",
+          "title": "「以家庭為本的社會工作方法」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-21T05:22:23.958Z"
+    },
+    "resolved_answer": "聘用心理衛生社會工作員",
+    "verification_status": "source_supported"
   },
   {
     "id": "b4c91fd5604c90e4a9845612f4ed0b114cb110323e8bd995244079c13d433aa2",
@@ -1189,13 +1347,27 @@
     ],
     "type": "單選",
     "course": "以家庭為本的社會工作方法",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "以上皆是。",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-04T02:13:50.506Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "以上皆是。",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/03/ee_869.html",
+          "title": "「以家庭為本的社會工作方法」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-21T05:22:26.783Z"
+    },
+    "resolved_answer": "以上皆是。",
+    "verification_status": "source_supported"
   },
   {
     "id": "581928efb9ba67dfc918d434912555141259779664596ffffb4c118965319a31",
@@ -1208,13 +1380,27 @@
     ],
     "type": "單選",
     "course": "以家庭為本的社會工作方法",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "應屆畢業生",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-04T02:14:31.356Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "應屆畢業生",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/03/ee_869.html",
+          "title": "「以家庭為本的社會工作方法」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-21T05:22:28.618Z"
+    },
+    "resolved_answer": "應屆畢業生",
+    "verification_status": "source_supported"
   },
   {
     "id": "ddfdaa5ec6019cd9ec7bdba71ab9828499600071b166e77d562a38174d71cfd5",
@@ -1246,13 +1432,27 @@
     ],
     "type": "單選",
     "course": "以家庭為本的社會工作方法",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "配偶死亡",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-04T02:14:31.359Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "配偶死亡",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/03/ee_869.html",
+          "title": "「以家庭為本的社會工作方法」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-21T05:22:31.217Z"
+    },
+    "resolved_answer": "配偶死亡",
+    "verification_status": "source_supported"
   },
   {
     "id": "b907c883ccbae0cddd0d8eefc152e14227bf067708780c7a9846d54c73036404",
@@ -1265,13 +1465,27 @@
     ],
     "type": "單選",
     "course": "以家庭為本的社會工作方法",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "生態圖",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-04T02:14:31.359Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "生態圖",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/03/ee_869.html",
+          "title": "「以家庭為本的社會工作方法」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-21T05:22:32.338Z"
+    },
+    "resolved_answer": "生態圖",
+    "verification_status": "source_supported"
   },
   {
     "id": "865623052a63b9ac4ebd996930ad79673715069e04956771f5794992a4b95dc5",
@@ -1284,13 +1498,27 @@
     ],
     "type": "單選",
     "course": "以家庭為本的社會工作方法",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "協助強制就醫",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-04T02:14:31.360Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "協助確診精神病診斷",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/03/ee_869.html",
+          "title": "「以家庭為本的社會工作方法」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-21T05:22:33.781Z"
+    },
+    "resolved_answer": "協助確診精神病診斷",
+    "verification_status": "source_supported"
   },
   {
     "id": "61806701c05bc0bd048a35b2d2a322b5014b7769966260ca4bb33c3b0d331b3b",
@@ -1303,12 +1531,26 @@
     ],
     "type": "單選",
     "course": "以家庭為本的社會工作方法",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "以家庭訪問蒐集親子互動資料",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-04T02:14:31.361Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "以家庭訪問蒐集親子互動資料",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/03/ee_869.html",
+          "title": "「以家庭為本的社會工作方法」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-21T05:22:34.909Z"
+    },
+    "resolved_answer": "以家庭訪問蒐集親子互動資料",
+    "verification_status": "source_supported"
   }
 ]
