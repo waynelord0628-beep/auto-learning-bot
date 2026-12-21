@@ -112,7 +112,12 @@
     "candidate_answer": "可以從專案、實習、行動開始",
     "source": "ai_unverified",
     "created_at": "2026-11-26T08:23:51.283Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-28T14:20:44.495Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   },
   {
     "id": "53e40fb08acb7f6b707cc63e6fcb60d9780e58233ff285d2ac33a7bd778fe7bc",
