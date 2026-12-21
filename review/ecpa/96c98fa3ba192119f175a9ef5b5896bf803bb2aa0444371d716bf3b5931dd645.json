@@ -201,5 +201,77 @@
     "source": "ai_unverified",
     "created_at": "2026-12-21T11:55:06.929Z",
     "review_state": "awaiting_candidate"
+  },
+  {
+    "id": "5073fcc68939261c56d75c22afe8a928ee3b2b3dfa3e9c421396ebaebbd019d4",
+    "question": "有關性騷擾與性侵害的敘述，何者正確？",
+    "options": [
+      "「性」是個人很隱私的事，若被害人要向你訴說被害經歷，應該立刻阻止他",
+      "為保全證據，應該在第一時間與被害人討論性侵害發生的過程",
+      "即使是在自己家中，也可能發生性侵害事件",
+      "取笑別人是娘娘腔、男人婆也算是性騷擾"
+    ],
+    "type": "多選",
+    "course": "傳統性別暴力迷思與正確防暴觀念",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": null,
+    "source": "ai_unverified",
+    "created_at": "2026-12-21T11:55:40.694Z",
+    "review_state": "awaiting_multiselect_support"
+  },
+  {
+    "id": "38c45f608aa437340cceb75564b484edf8aef1135fce26bd52da80bd6e0b0e23",
+    "question": "有關性侵害的敘述，何者正確？",
+    "options": [
+      "性侵害行為人通常長相兇惡、社經地位較低",
+      "性侵害發生時常伴隨其他暴力形式，造成被害人不敢或不能反抗",
+      "即使是家裡的長輩或同住的親屬，都有可能對自已家人進行性侵害",
+      "只有在晚上且人煙稀少的地方才有可能發生性侵害"
+    ],
+    "type": "多選",
+    "course": "傳統性別暴力迷思與正確防暴觀念",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": null,
+    "source": "ai_unverified",
+    "created_at": "2026-12-21T11:55:40.696Z",
+    "review_state": "awaiting_multiselect_support"
+  },
+  {
+    "id": "0fbb220d80908b8c59dc55e20e8d0102a894704bf2d63616255a4fb05785a5ba",
+    "question": "夫妻、男女朋友之間不可能發生性侵害犯罪。",
+    "options": [
+      "正確",
+      "錯誤"
+    ],
+    "type": "是非",
+    "course": "傳統性別暴力迷思與正確防暴觀念",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "錯誤",
+    "source": "ai_unverified",
+    "created_at": "2026-12-21T11:55:40.696Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "f82ea54119975b7e7b5e0bfe5ecd170adf2b36ceec96c253411c335a39292dfd",
+    "question": "在社會發展較為先進的歐美國家，並不常發生性別暴力的事件。",
+    "options": [
+      "正確",
+      "錯誤"
+    ],
+    "type": "是非",
+    "course": "傳統性別暴力迷思與正確防暴觀念",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "錯誤",
+    "source": "ai_unverified",
+    "created_at": "2026-12-21T11:55:40.697Z",
+    "review_state": "candidate_ready"
   }
 ]
