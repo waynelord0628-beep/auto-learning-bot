@@ -184,7 +184,12 @@
     "candidate_answer": "日本較重視觀光產業，臺灣較強調產業創生與地方經濟自主",
     "source": "ai_unverified",
     "created_at": "2026-11-26T08:23:51.288Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-28T15:20:35.445Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   },
   {
     "id": "457444390a89e1c612566c7dd10b5e255c963c5076ea9de40f84ac15110e6cac",
