@@ -2471,7 +2471,9 @@
     "opt1": "是",
     "opt2": "",
     "opt3": "",
-    "updated_at": "2026-07-22T23:52:45.520Z"
+    "updated_at": "2026-12-21T06:10:52.176Z",
+    "verification_status": "platform_confirmed",
+    "type": "single"
   },
   {
     "course_id": 4785,
@@ -2482,7 +2484,9 @@
     "opt1": "是",
     "opt2": "",
     "opt3": "",
-    "updated_at": "2026-07-22T23:52:45.522Z"
+    "updated_at": "2026-12-21T06:10:52.176Z",
+    "verification_status": "platform_confirmed",
+    "type": "single"
   },
   {
     "course_id": 4785,
@@ -2493,18 +2497,22 @@
     "opt1": "2. 性侵害防治法。",
     "opt2": "3. 性別平等工作法。",
     "opt3": "4. 性騷擾防治法。",
-    "updated_at": "2026-07-22T23:52:45.522Z"
+    "updated_at": "2026-12-21T06:10:52.176Z",
+    "verification_status": "platform_confirmed",
+    "type": "single"
   },
   {
-    "course_id": "4785",
+    "course_id": 4785,
     "q_key": "性別平等教育法之敘述何者錯誤？",
     "q_text": "性別平等教育法之敘述何者錯誤？",
-    "val": "3",
+    "val": "2",
     "opt0": "1. 指事件之一方為學校校長、教師、職員、工友或學生，他方為學生。",
     "opt1": "2. 校長或教職員工違反與性或性別有關之專業倫理行為。",
     "opt2": "3. 工作場所之性騷擾事件。",
     "opt3": "4. 透過語言、肢體或其他暴力，對於他人之性別特徵、性別特質、性傾向或性別認同進行貶抑、 攻擊或威脅之行為且非屬性騷擾者。",
-    "updated_at": "2026-07-22T13:51:40.382Z"
+    "updated_at": "2026-12-21T06:10:52.177Z",
+    "verification_status": "platform_confirmed",
+    "type": "single"
   },
   {
     "course_id": 4785,
@@ -2515,7 +2523,9 @@
     "opt1": "是",
     "opt2": "",
     "opt3": "",
-    "updated_at": "2026-07-22T23:52:45.522Z"
+    "updated_at": "2026-12-21T06:10:52.175Z",
+    "verification_status": "platform_confirmed",
+    "type": "single"
   },
   {
     "course_id": 4785,
@@ -2526,7 +2536,9 @@
     "opt1": "2. 組織之成員、受僱人或受服務人員人數達三十人以上者，並應訂定性騷擾防治措施，不需要揭示。",
     "opt2": "3. 違反第七條第一項規定者，處新臺幣五萬元以上，五百萬元以下罰鍰，並令其限期改正。",
     "opt3": "4. 性騷擾防治法中有效補救措施與性工法相同。",
-    "updated_at": "2026-07-22T23:52:45.522Z"
+    "updated_at": "2026-12-21T06:10:52.176Z",
+    "verification_status": "platform_confirmed",
+    "type": "single"
   },
   {
     "course_id": 4785,
@@ -2537,7 +2549,9 @@
     "opt1": "2. 性騷擾發生起5年內。",
     "opt2": "3. 性騷擾發生起7年內。",
     "opt3": "4. 性騷擾發生起10年內。",
-    "updated_at": "2026-07-22T23:52:45.522Z"
+    "updated_at": "2026-12-21T06:10:52.177Z",
+    "verification_status": "platform_confirmed",
+    "type": "single"
   },
   {
     "course_id": 5605,
@@ -10946,5 +10960,44 @@
     "opt2": "",
     "opt3": "",
     "updated_at": "2026-12-20T09:26:48.080Z"
+  },
+  {
+    "verification_status": "platform_confirmed",
+    "type": "multiselect",
+    "course_id": 4785,
+    "q_key": "場所主人有哪些防治責任可能適合的措施？",
+    "q_text": "場所主人有哪些防治責任可能適合的措施？",
+    "val": "[\"0\",\"1\",\"2\",\"3\"]",
+    "opt0": "1. 檢討空間安全。",
+    "opt1": "2. 注意被害人安全及隱私維護。",
+    "opt2": "3. 通知警察到場。",
+    "opt3": "4. 協助申訴及證據保全。",
+    "updated_at": "2026-12-21T06:10:52.172Z"
+  },
+  {
+    "verification_status": "platform_confirmed",
+    "type": "multiselect",
+    "course_id": 4785,
+    "q_key": "性平三法指的是哪些？",
+    "q_text": "性平三法指的是哪些？",
+    "val": "[\"0\",\"2\",\"3\"]",
+    "opt0": "1. 性別平等教育法。",
+    "opt1": "2. 性侵害防治法。",
+    "opt2": "3. 性別平等工作法。",
+    "opt3": "4. 性騷擾防治法。",
+    "updated_at": "2026-12-21T06:10:52.175Z"
+  },
+  {
+    "verification_status": "platform_confirmed",
+    "type": "multiselect",
+    "course_id": 4785,
+    "q_key": "關於性騷擾的定義，何者正確？",
+    "q_text": "關於性騷擾的定義，何者正確？",
+    "val": "[\"0\",\"1\",\"2\"]",
+    "opt0": "1. 與「性」或「性別」有關、讓人感到不舒服不自在、覺得被冒犯、被侮辱的言行舉止。",
+    "opt1": "2. 可能發生在異性及同性間，不論男女都有可能成為騷擾者或被騷擾者。",
+    "opt2": "3. 常發生於上對下權力不對等關係中。",
+    "opt3": "4. 被害人沒有意圖就不是。",
+    "updated_at": "2026-12-21T06:10:52.176Z"
   }
 ]
