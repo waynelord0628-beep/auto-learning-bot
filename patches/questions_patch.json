@@ -155529,5 +155529,28 @@
       "model": "gpt-6-luna",
       "checked_at": "2026-12-20T14:20:04.077Z"
     }
+  },
+  {
+    "question": "政府採購法第101條規定，若廠商有政府採購法所列重大違約或不法情事，可刊登政府採購公報列為拒絕往來廠商。",
+    "type": "是非",
+    "options": [
+      "正確",
+      "錯誤"
+    ],
+    "course": "新北青年工程倫理廉政論談",
+    "answer": "正確",
+    "source": "official_source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=A0030057",
+          "quote": "機關依前條通知廠商後，廠商未於規定期限內提出異議或申訴，或經提出申訴結果不予受理或審議結果指明不違反本法或並無不實者，機關應即將廠商名稱及相關情形刊登政府採購公報。"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-21T00:21:08.505Z"
+    }
   }
 ]

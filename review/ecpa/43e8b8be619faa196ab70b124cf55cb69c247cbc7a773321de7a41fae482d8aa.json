@@ -167,17 +167,31 @@
     ],
     "type": "是非",
     "course": "新北青年工程倫理廉政論談",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-09-14T03:26:25.267Z",
-    "review_state": "candidate_ready",
-    "verify_attempts": 2,
+    "review_state": "source_reviewed",
+    "verify_attempts": 3,
     "verify_policy": "course_first_v2",
-    "verify_after": "2026-11-30T12:20:42.030Z",
-    "verification_status": "insufficient_sources"
+    "verify_after": "2026-12-28T00:21:10.713Z",
+    "verification_status": "source_supported",
+    "service_failures": 0,
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=A0030057",
+          "quote": "機關依前條通知廠商後，廠商未於規定期限內提出異議或申訴，或經提出申訴結果不予受理或審議結果指明不違反本法或並無不實者，機關應即將廠商名稱及相關情形刊登政府採購公報。"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-21T00:21:08.505Z"
+    },
+    "resolved_answer": "正確"
   },
   {
     "id": "4138701515005e93f9ca62d269118e88778f9d26880dd102a52aac19dcdd7741",
