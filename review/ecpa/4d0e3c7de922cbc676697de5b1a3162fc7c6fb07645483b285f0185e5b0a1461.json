@@ -40,7 +40,12 @@
     "candidate_answer": "強調短期活動與熱鬧人潮",
     "source": "ai_unverified",
     "created_at": "2026-11-26T08:23:51.278Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-28T12:21:11.155Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   },
   {
     "id": "c6f3bcf067ca818cac7ab752546d36f792b16e9cd300ab1e5aea9c4a352bb093",
