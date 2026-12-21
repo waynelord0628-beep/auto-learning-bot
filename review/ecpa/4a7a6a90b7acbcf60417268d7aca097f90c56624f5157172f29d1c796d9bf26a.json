@@ -170,17 +170,31 @@
     ],
     "type": "單選",
     "course": "IT資安治理成熟度評估機制說明",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "A級每年四次;B級每年三次",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-10-01T01:56:24.154Z",
-    "review_state": "candidate_ready",
-    "verify_attempts": 2,
+    "review_state": "source_reviewed",
+    "verify_attempts": 3,
     "verify_policy": "course_first_v2",
-    "verify_after": "2026-12-01T00:20:15.932Z",
-    "verification_status": "insufficient_sources"
+    "verify_after": "2026-12-28T06:20:56.542Z",
+    "verification_status": "source_supported",
+    "service_failures": 0,
+    "source_review": {
+      "answer": "A級每年兩次;B級每年一次",
+      "sources": [
+        {
+          "url": "https://www.ly.gov.tw/Pages/Detail.aspx?nodeid=44098&pid=202176",
+          "quote": "全部核心資通系統網站安全弱點檢測 每年2次 每年1次"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-21T06:20:54.516Z"
+    },
+    "resolved_answer": "A級每年兩次;B級每年一次"
   },
   {
     "id": "030b264bcf5aebf10285cd6ebcdddc4ca3c035ee2b07cc5b976ecba5d831c3e8",

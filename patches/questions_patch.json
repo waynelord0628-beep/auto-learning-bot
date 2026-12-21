@@ -156002,5 +156002,30 @@
       "model": null,
       "checked_at": "2026-12-21T05:22:34.909Z"
     }
+  },
+  {
+    "question": "依資通安全責任等級分級辦法，A、B級機關進行全部核心資通系統網站安全弱點掃描之頻率為何?",
+    "type": "單選",
+    "options": [
+      "A級每年四次;B級每年三次",
+      "A級每年三次;B級每年兩次",
+      "A級每年兩次;B級每年一次",
+      "A級每年一次;B級每年一次"
+    ],
+    "course": "IT資安治理成熟度評估機制說明",
+    "answer": "A級每年兩次;B級每年一次",
+    "source": "official_source_reviewed",
+    "source_review": {
+      "answer": "A級每年兩次;B級每年一次",
+      "sources": [
+        {
+          "url": "https://www.ly.gov.tw/Pages/Detail.aspx?nodeid=44098&pid=202176",
+          "quote": "全部核心資通系統網站安全弱點檢測 每年2次 每年1次"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-21T06:20:54.516Z"
+    }
   }
 ]
