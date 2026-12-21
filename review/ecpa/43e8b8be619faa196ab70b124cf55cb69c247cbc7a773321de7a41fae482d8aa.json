@@ -296,17 +296,31 @@
     ],
     "type": "單選",
     "course": "新北青年工程倫理廉政論談",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "在特定期間內禁止該廠商參加政府採購之標案。",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-09-14T03:27:06.463Z",
-    "review_state": "candidate_ready",
-    "verify_attempts": 1,
+    "review_state": "source_reviewed",
+    "verify_attempts": 2,
     "verify_policy": "course_first_v2",
-    "verify_after": "2026-10-27T08:42:02.023Z",
-    "verification_status": "insufficient_sources"
+    "verify_after": "2026-12-28T02:20:59.047Z",
+    "verification_status": "source_supported",
+    "service_failures": 0,
+    "source_review": {
+      "answer": "在特定期間內禁止該廠商參加政府採購之標案。",
+      "sources": [
+        {
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030057",
+          "quote": "依前條第三項規定刊登於政府採購公報之廠商，於下列期間內，不得參加投標或作為決標對象或分包廠商："
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-21T02:20:55.710Z"
+    },
+    "resolved_answer": "在特定期間內禁止該廠商參加政府採購之標案。"
   },
   {
     "id": "befab5bd9f14db8750bd1804e27b170fdb50a6df740d5904c095798d57d1e523",
