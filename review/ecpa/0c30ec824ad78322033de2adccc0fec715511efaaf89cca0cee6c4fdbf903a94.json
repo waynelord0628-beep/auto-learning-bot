@@ -288,5 +288,39 @@
     "source": "ai_unverified",
     "created_at": "2026-12-21T14:15:10.670Z",
     "review_state": "candidate_ready"
+  },
+  {
+    "id": "f02ff67a742b516cd7e5e6480ba609c16438f04f9b7e9e4a2a46fa575e1ab09a",
+    "question": "性侵害被害人及嫌疑人兩造不認識的案例為大宗。",
+    "options": [
+      "正確",
+      "錯誤"
+    ],
+    "type": "是非",
+    "course": "認識性侵害",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "正確",
+    "source": "ai_unverified",
+    "created_at": "2026-12-21T14:15:39.211Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "7b0d1697927fd0c59708617fa710195bd5f49f2a623d9cd1b00583898f5ccd22",
+    "question": "如果拍攝、製造、散布的是「兒童或少年」的性影像，刑責與拍攝、製造、散布成人的性影像相同",
+    "options": [
+      "正確",
+      "錯誤"
+    ],
+    "type": "是非",
+    "course": "認識性侵害",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "錯誤",
+    "source": "ai_unverified",
+    "created_at": "2026-12-21T14:15:39.212Z",
+    "review_state": "candidate_ready"
   }
 ]
