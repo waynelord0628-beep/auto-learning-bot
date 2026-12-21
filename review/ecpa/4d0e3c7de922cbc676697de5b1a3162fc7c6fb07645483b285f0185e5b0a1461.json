@@ -208,7 +208,12 @@
     "candidate_answer": "以人口減少為前提，提升地方經濟價值並善用數位科技",
     "source": "ai_unverified",
     "created_at": "2026-11-26T08:23:51.289Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-28T15:21:00.875Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   },
   {
     "id": "672ca45534f06183719131ba07ec68c06829e03d2dc699ccb91da8457fecfb4a",
