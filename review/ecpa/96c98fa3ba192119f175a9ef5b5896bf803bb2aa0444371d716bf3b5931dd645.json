@@ -144,5 +144,62 @@
     "source": "ai_unverified",
     "created_at": "2026-12-21T11:54:34.927Z",
     "review_state": "candidate_ready"
+  },
+  {
+    "id": "8ad5e5fbddf38d88d61d490d043b13735cafc138ecd493aa73ebc300200dadc2",
+    "question": "有關目睹家庭暴力兒少的敘述，下列何者正確？",
+    "options": [
+      "是家暴防治網絡單位協助對象之一",
+      "往往身體上的傷害比心理上的傷害還要大",
+      "經常焦慮或害怕，對許多事物不再感興趣",
+      "從小對暴力非常憤恨，長大後絕不會讓自己成為用暴力解決事情的人"
+    ],
+    "type": "多選",
+    "course": "傳統性別暴力迷思與正確防暴觀念",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": null,
+    "source": "ai_unverified",
+    "created_at": "2026-12-21T11:55:06.927Z",
+    "review_state": "awaiting_multiselect_support"
+  },
+  {
+    "id": "651d6cb15b13440ee750f74610f90bdbd664fa7427854572a5d5fa002d7c08cd",
+    "question": "有關性騷擾的敘述，以下何者錯誤？",
+    "options": [
+      "異性或同性之間都有可能發生",
+      "帶有性別歧視的言論或態度，侮辱特定性別，也算是性騷擾",
+      "展示或傳閱色情圖片或文字並不屬於性騷擾",
+      "男女都可能是騷擾者或被騷擾者"
+    ],
+    "type": "單選",
+    "course": "傳統性別暴力迷思與正確防暴觀念",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": null,
+    "source": "ai_unverified",
+    "created_at": "2026-12-21T11:55:06.928Z",
+    "review_state": "awaiting_candidate"
+  },
+  {
+    "id": "9ba426dca705e0746a2bc7409b57bb7f07747640ca5da00d9c06559870363252",
+    "question": "目睹家庭暴力兒少也是家暴的受害者，下列何者為家暴對目睹兒少的影響？",
+    "options": [
+      "在學校變得不專心或注意力無法集中",
+      "經常會莫名地發脾氣",
+      "開始出現異常行為，例：和同學打架、偷竊",
+      "以上皆是"
+    ],
+    "type": "單選",
+    "course": "傳統性別暴力迷思與正確防暴觀念",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": null,
+    "source": "ai_unverified",
+    "created_at": "2026-12-21T11:55:06.929Z",
+    "review_state": "awaiting_candidate"
   }
 ]
