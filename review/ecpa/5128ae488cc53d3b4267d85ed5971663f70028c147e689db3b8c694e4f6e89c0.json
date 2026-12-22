@@ -8,13 +8,31 @@
     ],
     "type": "是非",
     "course": "認識CRPD~CRPD落實於機構服務對象的I.S.P",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "錯誤",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-01T02:45:48.459Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-29T05:21:11.377Z",
+    "verification_status": "source_supported",
+    "service_failures": 0,
+    "source_review": {
+      "answer": "錯誤",
+      "sources": [
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15343161065",
+          "title": "認識CRPD~CRPD落實於機構服務對象的I.S.P《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-22T05:21:00.629Z"
+    },
+    "resolved_answer": "錯誤"
   },
   {
     "id": "e4b46a0c45848118cdff6984d4d856bbd72c6bb165b64db7168307e5e3496252",
@@ -27,13 +45,35 @@
     ],
     "type": "單選",
     "course": "認識CRPD~CRPD落實於機構服務對象的I.S.P",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "活動規劃不須和團體目標相容",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-01T02:45:48.460Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "活動規劃不須和團體目標相容",
+      "sources": [
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15343161065",
+          "title": "認識CRPD~CRPD落實於機構服務對象的I.S.P《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        },
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15347803061",
+          "title": "認識CRPD：CRPD落實於機構服務對象的I.S.P-衛生福利部社會及家庭署提供《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        },
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15347803061",
+          "title": "認識CRPD：CRPD落實於機構服務對象的I.S.P-衛生福利部社會及家庭署提供《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-22T05:21:01.248Z"
+    },
+    "resolved_answer": "活動規劃不須和團體目標相容",
+    "verification_status": "source_supported"
   },
   {
     "id": "3ddcb92f107cfdf636cc7f07dc56eae3e870c1419b0a7c017f3ea89396195bcc",
@@ -44,13 +84,27 @@
     ],
     "type": "是非",
     "course": "認識CRPD~CRPD落實於機構服務對象的I.S.P",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-01T02:45:48.461Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15343161065",
+          "title": "認識CRPD~CRPD落實於機構服務對象的I.S.P《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-22T05:21:01.977Z"
+    },
+    "resolved_answer": "正確",
+    "verification_status": "source_supported"
   },
   {
     "id": "94d80c899880b6f6439552862898532a2c4842f87a8696f6be2a63a0b46eca34",
@@ -61,13 +115,27 @@
     ],
     "type": "是非",
     "course": "認識CRPD~CRPD落實於機構服務對象的I.S.P",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-01T02:45:48.462Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15343161065",
+          "title": "認識CRPD~CRPD落實於機構服務對象的I.S.P《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-22T05:21:02.660Z"
+    },
+    "resolved_answer": "正確",
+    "verification_status": "source_supported"
   },
   {
     "id": "a2232d954928cbbe3fa291565ad5eb86a450dde3f55f4369e5f38a3b5db40307",
@@ -80,13 +148,35 @@
     ],
     "type": "單選",
     "course": "認識CRPD~CRPD落實於機構服務對象的I.S.P",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "一定要美觀，服務邏輯不是重點",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-01T02:45:48.462Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "一定要美觀，服務邏輯不是重點",
+      "sources": [
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15343161065",
+          "title": "認識CRPD~CRPD落實於機構服務對象的I.S.P《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        },
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15347803061",
+          "title": "認識CRPD：CRPD落實於機構服務對象的I.S.P-衛生福利部社會及家庭署提供《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        },
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15347803061",
+          "title": "認識CRPD：CRPD落實於機構服務對象的I.S.P-衛生福利部社會及家庭署提供《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-22T05:21:03.399Z"
+    },
+    "resolved_answer": "一定要美觀，服務邏輯不是重點",
+    "verification_status": "source_supported"
   },
   {
     "id": "891ee8c3c7c7f807676ab03778828beece87f1520061a624769816e9729d1e49",
@@ -97,13 +187,27 @@
     ],
     "type": "是非",
     "course": "認識CRPD~CRPD落實於機構服務對象的I.S.P",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-01T02:45:48.463Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15343161065",
+          "title": "認識CRPD~CRPD落實於機構服務對象的I.S.P《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-22T05:21:04.161Z"
+    },
+    "resolved_answer": "正確",
+    "verification_status": "source_supported"
   },
   {
     "id": "f6b140b7eaa9c52d3457dbca59b9171d1b7ba936698320d6105771755efef72d",
@@ -114,13 +218,27 @@
     ],
     "type": "是非",
     "course": "認識CRPD~CRPD落實於機構服務對象的I.S.P",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-01T02:45:48.464Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15343161065",
+          "title": "認識CRPD~CRPD落實於機構服務對象的I.S.P《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-22T05:21:04.752Z"
+    },
+    "resolved_answer": "正確",
+    "verification_status": "source_supported"
   },
   {
     "id": "c7cd609c376bdc16ba6a4178c6eac162f82e26b403d315001455990eca89e7e8",
@@ -150,13 +268,27 @@
     ],
     "type": "是非",
     "course": "認識CRPD~CRPD落實於機構服務對象的I.S.P",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-01T02:45:48.465Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15343161065",
+          "title": "認識CRPD~CRPD落實於機構服務對象的I.S.P《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-22T05:21:05.449Z"
+    },
+    "resolved_answer": "正確",
+    "verification_status": "source_supported"
   },
   {
     "id": "7127adc473963983693ceef768e0abfa54364010c392d6588ba15ecf2956e196",
@@ -167,13 +299,27 @@
     ],
     "type": "是非",
     "course": "認識CRPD~CRPD落實於機構服務對象的I.S.P",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-01T02:45:48.466Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15343161065",
+          "title": "認識CRPD~CRPD落實於機構服務對象的I.S.P《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-22T05:21:06.227Z"
+    },
+    "resolved_answer": "正確",
+    "verification_status": "source_supported"
   },
   {
     "id": "45c0c5e81d15fba1357c7f59ccd604a520f40c598111c6a2fac050ac03135ddf",
@@ -186,13 +332,35 @@
     ],
     "type": "單選",
     "course": "認識CRPD~CRPD落實於機構服務對象的I.S.P",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "以上皆是",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-01T02:46:26.396Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "以上皆是",
+      "sources": [
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15343161065",
+          "title": "認識CRPD~CRPD落實於機構服務對象的I.S.P《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        },
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15347803061",
+          "title": "認識CRPD：CRPD落實於機構服務對象的I.S.P-衛生福利部社會及家庭署提供《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        },
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15347803061",
+          "title": "認識CRPD：CRPD落實於機構服務對象的I.S.P-衛生福利部社會及家庭署提供《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-22T05:21:07.000Z"
+    },
+    "resolved_answer": "以上皆是",
+    "verification_status": "source_supported"
   },
   {
     "id": "4f0030775472b35aedc33749d270e7a12bc1ccf0e4b0d1637bd4a7541e2f07a2",
@@ -203,13 +371,27 @@
     ],
     "type": "是非",
     "course": "認識CRPD~CRPD落實於機構服務對象的I.S.P",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-01T02:46:26.398Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15343161065",
+          "title": "認識CRPD~CRPD落實於機構服務對象的I.S.P《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-22T05:21:07.866Z"
+    },
+    "resolved_answer": "正確",
+    "verification_status": "source_supported"
   },
   {
     "id": "ba9dbbea70bd7ca5011965dfaee1c47440bbe85839911328c9e861a89063759f",
@@ -259,12 +441,26 @@
     ],
     "type": "是非",
     "course": "認識CRPD~CRPD落實於機構服務對象的I.S.P",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-01T02:46:26.400Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15343161065",
+          "title": "認識CRPD~CRPD落實於機構服務對象的I.S.P《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-22T05:21:08.609Z"
+    },
+    "resolved_answer": "正確",
+    "verification_status": "source_supported"
   }
 ]
