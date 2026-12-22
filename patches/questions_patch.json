@@ -156050,5 +156050,28 @@
       "model": "gpt-6-luna",
       "checked_at": "2026-12-22T00:21:18.071Z"
     }
+  },
+  {
+    "question": "「陽光是最佳的防腐劑」，政治制度透明化、公開化是政府清明的表徵，藉由立法將政府施政行為進一步的透明化、公開化是防止公務人員貪污瀆職的最佳防腐劑。",
+    "type": "是非",
+    "options": [
+      "正確",
+      "錯誤"
+    ],
+    "course": "陽光法案，行政透明",
+    "answer": "正確",
+    "source": "official_source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://www.judicial.gov.tw/tw/lp-1654-1-xCat-24.html",
+          "quote": "政治制度的透明化、公開化是政府清明的表徵，藉由立法將政府施政行為進一步的透明化、公開化是防止公務人員貪污瀆職的最佳防腐劑。"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-22T03:20:29.512Z"
+    }
   }
 ]
