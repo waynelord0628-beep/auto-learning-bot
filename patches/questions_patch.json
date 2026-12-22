@@ -156073,5 +156073,28 @@
       "model": "gpt-6-luna",
       "checked_at": "2026-12-22T03:20:29.512Z"
     }
+  },
+  {
+    "question": "陽光法案包括一系列的行政程序立法、資訊自由立法、機密檔案立法、政治捐獻立法、遊說行為立法等施政作為。",
+    "type": "是非",
+    "options": [
+      "正確",
+      "錯誤"
+    ],
+    "course": "陽光法案，行政透明",
+    "answer": "正確",
+    "source": "official_source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://www.judicial.gov.tw/tw/cp-1654-2509-3378a-1.html",
+          "quote": "陽光法案包括一系列的行政程序立法、資訊自由立法、機密檔案立法、政治捐獻立法、遊說行為立法等施政作為"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-22T03:20:51.284Z"
+    }
   }
 ]
