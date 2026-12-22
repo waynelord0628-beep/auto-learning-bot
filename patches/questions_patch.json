@@ -156096,5 +156096,28 @@
       "model": "gpt-6-luna",
       "checked_at": "2026-12-22T03:20:51.284Z"
     }
+  },
+  {
+    "question": "為落實陽光法案，貫徹廉能政府，立法院業已三讀通過「公職人員財產申報法第6條、第8條及第20條修正草案」，增列直轄市議員、縣(市)議員及其候選人之財產申報應上網公告。",
+    "type": "是非",
+    "options": [
+      "正確",
+      "錯誤"
+    ],
+    "course": "陽光法案，行政透明",
+    "answer": "正確",
+    "source": "official_source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://www.moj.gov.tw/2204/2795/2796/135234/post",
+          "quote": "立法院三讀通過「公職人員財產申報法第6條、第8條及第20條修正草案」，增列直轄市議員、縣(市)議員及其候選人之財產申報應上網公告，落實陽光法案，貫徹廉能政府！"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-22T04:21:06.268Z"
+    }
   }
 ]

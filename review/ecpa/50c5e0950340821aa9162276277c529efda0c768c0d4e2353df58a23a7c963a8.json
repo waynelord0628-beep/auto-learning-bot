@@ -203,13 +203,31 @@
     ],
     "type": "是非",
     "course": "陽光法案，行政透明",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-27T03:07:29.432Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-29T04:21:10.557Z",
+    "verification_status": "source_supported",
+    "service_failures": 0,
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://www.moj.gov.tw/2204/2795/2796/135234/post",
+          "quote": "立法院三讀通過「公職人員財產申報法第6條、第8條及第20條修正草案」，增列直轄市議員、縣(市)議員及其候選人之財產申報應上網公告，落實陽光法案，貫徹廉能政府！"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-22T04:21:06.268Z"
+    },
+    "resolved_answer": "正確"
   },
   {
     "id": "c3aedbf7576647989e47a17b24853fffe541c4ceddfc28bb01535428e9ae7cf7",
