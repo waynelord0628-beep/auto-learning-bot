@@ -156027,5 +156027,28 @@
       "model": "gpt-6-luna",
       "checked_at": "2026-12-21T06:20:54.516Z"
     }
+  },
+  {
+    "question": "公職人員利益衝突迴避法所稱之「非財產上利益」，指有利公職人員或其關係人在機關（構）團體、學校、法人、事業機構、部隊之任用、聘任、聘用、約僱、臨時人員之進用、勞動派遣、陞遷、調動、考績及其他相類似之人事措施。",
+    "type": "是非",
+    "options": [
+      "正確",
+      "錯誤"
+    ],
+    "course": "陽光法案，行政透明",
+    "answer": "正確",
+    "source": "official_source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=I0070008",
+          "quote": "非財產上利益，指有利公職人員或其關係人在第二條第一項所列之機關（構）團體、學校、法人、事業機構、部隊"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-22T00:21:18.071Z"
+    }
   }
 ]
