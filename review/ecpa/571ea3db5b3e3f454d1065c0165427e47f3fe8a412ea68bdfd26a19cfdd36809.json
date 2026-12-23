@@ -85,7 +85,12 @@
     "candidate_answer": "自動摘要",
     "source": "ai_unverified",
     "created_at": "2026-11-02T13:55:02.540Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-30T14:20:00.674Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   },
   {
     "id": "38172b4e8b4bb64017f8a14a91ebb221ec36bb0523c14bb1a103f8453256a375",
