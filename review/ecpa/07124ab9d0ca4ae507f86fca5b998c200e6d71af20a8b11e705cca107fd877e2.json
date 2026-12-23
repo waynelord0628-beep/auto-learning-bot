@@ -362,5 +362,60 @@
     "source": "ai_unverified",
     "created_at": "2026-12-23T09:25:43.263Z",
     "review_state": "candidate_ready"
+  },
+  {
+    "id": "a0e3fc1001dc225aeec0be6dde970d70c321a22eb0a8f257e9b48555d956addb",
+    "question": "終身學習素養由生活品質、資訊素養與職涯成就等面向支撐，目的在於協助個人適應變化。",
+    "options": [
+      "正確",
+      "錯誤"
+    ],
+    "type": "是非",
+    "course": "終身學習系列課程01 – 終身學習核心素養",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "正確",
+    "source": "ai_unverified",
+    "created_at": "2026-12-23T09:26:32.847Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "8a08771e90e66da7b12fc8dbe1a4065aee08c7741888c8c382affadb9de9bc48",
+    "question": "在 AI 時代下，課程中提到「數位工具協作」的核心精神是什麼？",
+    "options": [
+      "用工具取代個人的判斷與決策",
+      "讓 AI 或數位工具協助整理資料，保留心力做判斷",
+      "優先追求最新工具，較少考量應用情境",
+      "將過去經驗轉為固定流程，減少調整"
+    ],
+    "type": "單選",
+    "course": "終身學習系列課程01 – 終身學習核心素養",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "讓 AI 或數位工具協助整理資料，保留心力做判斷",
+    "source": "ai_unverified",
+    "created_at": "2026-12-23T09:26:32.849Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "a58cdc562e0f02d9abc3fd14c05a6c70f58de19499f6bd6e280f03435f48c1a3",
+    "question": "6W1H 中的「Which」主要協助學習者思考什麼？",
+    "options": [
+      "為什麼這件事重要",
+      "哪一種學習方式較適合自己",
+      "可以向誰學習",
+      "第一個行動如何開始"
+    ],
+    "type": "單選",
+    "course": "終身學習系列課程01 – 終身學習核心素養",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "哪一種學習方式較適合自己",
+    "source": "ai_unverified",
+    "created_at": "2026-12-23T09:26:32.850Z",
+    "review_state": "candidate_ready"
   }
 ]
