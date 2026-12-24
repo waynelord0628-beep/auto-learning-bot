@@ -8,17 +8,31 @@
     ],
     "type": "是非",
     "course": "實驗室通風空調系統與HEPA之規劃、設計與安裝",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-13T11:51:23.198Z",
-    "review_state": "candidate_ready",
-    "verify_attempts": 2,
+    "review_state": "source_reviewed",
+    "verify_attempts": 3,
     "verify_policy": "course_first_v2",
-    "verify_after": "2026-12-01T08:19:58.955Z",
-    "verification_status": "insufficient_sources"
+    "verify_after": "2026-12-31T00:20:35.162Z",
+    "verification_status": "source_supported",
+    "service_failures": 0,
+    "source_review": {
+      "answer": "錯誤",
+      "sources": [
+        {
+          "url": "https://www.rodiyer.idv.tw/2026/04/hepa_26.html",
+          "title": "【解答】實驗室通風空調系統與HEPA之規劃、設計與安裝 - 拉里拉雜"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-24T00:20:28.669Z"
+    },
+    "resolved_answer": "錯誤"
   },
   {
     "id": "b807a9eb6165f378f5c42c0b105112d14bd3b9c80bfdeacb44b870632ef45e69",
@@ -29,17 +43,30 @@
     ],
     "type": "是非",
     "course": "實驗室通風空調系統與HEPA之規劃、設計與安裝",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-13T11:51:23.199Z",
-    "review_state": "candidate_ready",
+    "review_state": "source_reviewed",
     "verify_attempts": 2,
     "verify_policy": "course_first_v2",
     "verify_after": "2026-12-01T08:20:13.757Z",
-    "verification_status": "insufficient_sources"
+    "verification_status": "source_supported",
+    "source_review": {
+      "answer": "錯誤",
+      "sources": [
+        {
+          "url": "https://www.rodiyer.idv.tw/2026/04/hepa_26.html",
+          "title": "【解答】實驗室通風空調系統與HEPA之規劃、設計與安裝 - 拉里拉雜"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-24T00:20:29.208Z"
+    },
+    "resolved_answer": "錯誤"
   },
   {
     "id": "d81ef0f92a7d15d1ddb06f3c2d87437ed9f5e9bcf69f9593c6bf4c9c0ddba036",
@@ -50,17 +77,30 @@
     ],
     "type": "是非",
     "course": "實驗室通風空調系統與HEPA之規劃、設計與安裝",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-13T11:51:23.199Z",
-    "review_state": "candidate_ready",
+    "review_state": "source_reviewed",
     "verify_attempts": 2,
     "verify_policy": "course_first_v2",
     "verify_after": "2026-12-01T08:20:32.845Z",
-    "verification_status": "insufficient_sources"
+    "verification_status": "source_supported",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://www.rodiyer.idv.tw/2026/04/hepa_26.html",
+          "title": "【解答】實驗室通風空調系統與HEPA之規劃、設計與安裝 - 拉里拉雜"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-24T00:20:29.865Z"
+    },
+    "resolved_answer": "正確"
   },
   {
     "id": "1239ed164c8bb984377d0432c772ba65dae8eaa0b26a06c43e4b723d270f8da6",
@@ -71,17 +111,30 @@
     ],
     "type": "是非",
     "course": "實驗室通風空調系統與HEPA之規劃、設計與安裝",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-13T11:51:23.200Z",
-    "review_state": "candidate_ready",
+    "review_state": "source_reviewed",
     "verify_attempts": 1,
     "verify_policy": "course_first_v2",
     "verify_after": "2026-11-22T15:20:06.272Z",
-    "verification_status": "insufficient_sources"
+    "verification_status": "source_supported",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://www.rodiyer.idv.tw/2026/04/hepa_26.html",
+          "title": "【解答】實驗室通風空調系統與HEPA之規劃、設計與安裝 - 拉里拉雜"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-24T00:20:30.439Z"
+    },
+    "resolved_answer": "正確"
   },
   {
     "id": "2e16e88991995b1f28b9d3165252a4b024aea35317d11745941cc29b7138d006",
@@ -92,17 +145,30 @@
     ],
     "type": "是非",
     "course": "實驗室通風空調系統與HEPA之規劃、設計與安裝",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "錯誤",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-13T11:51:23.200Z",
-    "review_state": "candidate_ready",
+    "review_state": "source_reviewed",
     "verify_attempts": 1,
     "verify_policy": "course_first_v2",
     "verify_after": "2026-11-22T15:20:16.866Z",
-    "verification_status": "insufficient_sources"
+    "verification_status": "source_supported",
+    "source_review": {
+      "answer": "錯誤",
+      "sources": [
+        {
+          "url": "https://www.rodiyer.idv.tw/2026/04/hepa_26.html",
+          "title": "【解答】實驗室通風空調系統與HEPA之規劃、設計與安裝 - 拉里拉雜"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-24T00:20:30.973Z"
+    },
+    "resolved_answer": "錯誤"
   },
   {
     "id": "68c259277f72c90a96931577e69bc0d31181a71af12cbaa57e5e7e2a1da8557d",
@@ -113,13 +179,27 @@
     ],
     "type": "是非",
     "course": "實驗室通風空調系統與HEPA之規劃、設計與安裝",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-13T11:51:23.201Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://www.rodiyer.idv.tw/2026/04/hepa_26.html",
+          "title": "【解答】實驗室通風空調系統與HEPA之規劃、設計與安裝 - 拉里拉雜"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-24T00:20:31.553Z"
+    },
+    "resolved_answer": "正確",
+    "verification_status": "source_supported"
   },
   {
     "id": "b131877863309d4d3b0bf8d7d850ce11902d56ec2e4ac3bc6177817b639fd086",
@@ -130,13 +210,27 @@
     ],
     "type": "是非",
     "course": "實驗室通風空調系統與HEPA之規劃、設計與安裝",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-13T11:51:23.201Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://www.rodiyer.idv.tw/2026/04/hepa_26.html",
+          "title": "【解答】實驗室通風空調系統與HEPA之規劃、設計與安裝 - 拉里拉雜"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-24T00:20:32.146Z"
+    },
+    "resolved_answer": "正確",
+    "verification_status": "source_supported"
   },
   {
     "id": "05d6e43f1e60706fd7919c4544ec59154366e853a3be976b1ab2dbf4065b5f92",
@@ -147,13 +241,27 @@
     ],
     "type": "是非",
     "course": "實驗室通風空調系統與HEPA之規劃、設計與安裝",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-13T11:51:23.202Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://www.rodiyer.idv.tw/2026/04/hepa_26.html",
+          "title": "【解答】實驗室通風空調系統與HEPA之規劃、設計與安裝 - 拉里拉雜"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-24T00:20:32.707Z"
+    },
+    "resolved_answer": "正確",
+    "verification_status": "source_supported"
   },
   {
     "id": "e25677e505ccaf41e1264311489960d109eeb64fc3592ef0974257a3d88552f7",
@@ -164,13 +272,27 @@
     ],
     "type": "是非",
     "course": "實驗室通風空調系統與HEPA之規劃、設計與安裝",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-13T11:51:23.202Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://www.rodiyer.idv.tw/2026/04/hepa_26.html",
+          "title": "【解答】實驗室通風空調系統與HEPA之規劃、設計與安裝 - 拉里拉雜"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-24T00:20:32.712Z"
+    },
+    "resolved_answer": "正確",
+    "verification_status": "source_supported"
   },
   {
     "id": "4369682559aa429b1a931db23531fa33fb1ec6dd9304cc31358b8c74aa69ad51",
@@ -181,12 +303,26 @@
     ],
     "type": "是非",
     "course": "實驗室通風空調系統與HEPA之規劃、設計與安裝",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-13T11:51:23.202Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://www.rodiyer.idv.tw/2026/04/hepa_26.html",
+          "title": "【解答】實驗室通風空調系統與HEPA之規劃、設計與安裝 - 拉里拉雜"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-24T00:20:33.280Z"
+    },
+    "resolved_answer": "正確",
+    "verification_status": "source_supported"
   }
 ]
