@@ -88,7 +88,12 @@
     "candidate_answer": "Detailed funding allocation for the research project of the incident laboratory for next year.",
     "source": "ai_unverified",
     "created_at": "2026-12-04T12:15:27.961Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-31T15:20:11.393Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   },
   {
     "id": "16a9e7a72053927ad2de7a389eb993cce6e10a7d72881595292f0381cbff5777",
