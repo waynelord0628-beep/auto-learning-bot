@@ -40,7 +40,12 @@
     "candidate_answer": "To be planned and conducted annually, provided that a \"field exercise\" must be included every three years.",
     "source": "ai_unverified",
     "created_at": "2026-12-04T12:15:27.960Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 0,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-24T13:36:30.820Z",
+    "verification_status": "service_error",
+    "service_failures": 1
   },
   {
     "id": "b36d37e443d114724a9d83a0462235f2505a22ac4394d2c9c8c2e850b6b7f2fc",
