@@ -16,7 +16,12 @@
     "candidate_answer": "The drill plan form must be submitted for approval 1 month prior to the drill; The outcome report form must be submitted for review within 1 month after the drill.",
     "source": "ai_unverified",
     "created_at": "2026-12-04T12:15:27.959Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-31T13:21:01.466Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   },
   {
     "id": "aad6ffde51348dda24c488d7e6ba0f624f8d7be96dd37d7157cf8aedc06dbd1d",
