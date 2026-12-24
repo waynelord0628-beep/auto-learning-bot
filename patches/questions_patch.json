@@ -157819,5 +157819,31 @@
       "model": "gpt-6-luna",
       "checked_at": "2026-12-24T10:20:01.328Z"
     }
+  },
+  {
+    "question": "中壢事件發生的背景是1977年11月的臺灣省各縣市長選舉。桃園縣由於何人脫黨參選該縣縣長，以至於選情緊繃？",
+    "type": "單選",
+    "options": [
+      "高玉樹",
+      "黃信介",
+      "林義雄",
+      "許信良",
+      "姚嘉文"
+    ],
+    "course": "黨國威權統治如何走向終點—從美麗島事件到國民黨十三全會",
+    "answer": "許信良",
+    "source": "official_source_reviewed",
+    "source_review": {
+      "answer": "許信良",
+      "sources": [
+        {
+          "url": "https://art.archives.gov.tw/tw/art/1552.html",
+          "quote": "臺灣省議員許信良未獲國民黨提名而自行參選，結果遭中國國民黨開除黨籍。"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-24T11:20:58.196Z"
+    }
   }
 ]
