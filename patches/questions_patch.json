@@ -157845,5 +157845,30 @@
       "model": "gpt-6-luna",
       "checked_at": "2026-12-24T11:20:58.196Z"
     }
+  },
+  {
+    "question": "承上題，台灣在威權統治時代政府之重大決策，如若涉及跨部門之協調作業，往往由執政黨相關部門邀集各政府機關召開協調會議，此種以黨領政之模式，可以政治學上何種概念稱呼之？",
+    "type": "單選",
+    "options": [
+      "蘇丹主義(Sultanism)",
+      "黨國體制(Party-State regime)",
+      "強人政治(Caudillismo)",
+      "極權主義(Totalitarianism)"
+    ],
+    "course": "黨國威權統治如何走向終點—從美麗島事件到國民黨十三全會",
+    "answer": "黨國體制(Party-State regime)",
+    "source": "official_source_reviewed",
+    "source_review": {
+      "answer": "黨國體制(Party-State regime)",
+      "sources": [
+        {
+          "url": "https://tjb.ey.gov.tw/page/2FFCDE9C2228023C",
+          "quote": "而形塑出以黨領政、黨意取代國民意志的黨國統治形態"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-24T13:20:08.942Z"
+    }
   }
 ]

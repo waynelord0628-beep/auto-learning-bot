@@ -551,16 +551,30 @@
     ],
     "type": "單選",
     "course": "黨國威權統治如何走向終點—從美麗島事件到國民黨十三全會",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "黨國體制(Party-State regime)",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-10-05T00:05:48.835Z",
-    "review_state": "candidate_ready",
-    "verify_attempts": 1,
+    "review_state": "source_reviewed",
+    "verify_attempts": 2,
     "verify_policy": "course_first_v2",
-    "verify_after": "2026-10-27T08:42:01.487Z",
-    "verification_status": "insufficient_sources"
+    "verify_after": "2026-12-31T13:20:19.039Z",
+    "verification_status": "source_supported",
+    "service_failures": 0,
+    "source_review": {
+      "answer": "黨國體制(Party-State regime)",
+      "sources": [
+        {
+          "url": "https://tjb.ey.gov.tw/page/2FFCDE9C2228023C",
+          "quote": "而形塑出以黨領政、黨意取代國民意志的黨國統治形態"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-24T13:20:08.942Z"
+    },
+    "resolved_answer": "黨國體制(Party-State regime)"
   }
 ]
