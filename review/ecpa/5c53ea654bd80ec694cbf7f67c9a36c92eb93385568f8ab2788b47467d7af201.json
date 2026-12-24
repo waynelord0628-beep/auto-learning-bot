@@ -136,7 +136,12 @@
     "candidate_answer": "Items or quantities involving RG2 pathogens or biotoxins that do not match, and the cause is lost, stolen, or unknown.",
     "source": "ai_unverified",
     "created_at": "2026-12-04T12:15:27.963Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-31T15:20:59.675Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   },
   {
     "id": "5b66d530b49e22caee0b0ff454fcec2c18a816d5b7dd3ece8c803c6f3e50700a",
