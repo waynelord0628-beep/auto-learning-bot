@@ -157311,5 +157311,28 @@
       "model": "gpt-6-luna",
       "checked_at": "2026-12-24T02:20:06.751Z"
     }
+  },
+  {
+    "question": "資料只要已經公開在機關網站上，即代表任何人都可以自由修改、使用及分享。",
+    "type": "是非",
+    "options": [
+      "正確",
+      "錯誤"
+    ],
+    "course": "蒐集與理解資料",
+    "answer": "錯誤",
+    "source": "official_source_reviewed",
+    "source_review": {
+      "answer": "錯誤",
+      "sources": [
+        {
+          "url": "https://data.gov.tw/license",
+          "quote": "使用者利用依本條款提供之開放資料，及後續之衍生物，應以符合附件所示「顯名聲明」要求之方式，明確標示原資料提供機關之相關聲明"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-24T05:19:56.491Z"
+    }
   }
 ]

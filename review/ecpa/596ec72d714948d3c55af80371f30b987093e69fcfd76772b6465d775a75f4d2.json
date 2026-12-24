@@ -179,17 +179,31 @@
     ],
     "type": "是非",
     "course": "蒐集與理解資料",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "錯誤",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-09-16T04:16:43.819Z",
-    "review_state": "candidate_ready",
-    "verify_attempts": 2,
+    "review_state": "source_reviewed",
+    "verify_attempts": 3,
     "verify_policy": "course_first_v2",
-    "verify_after": "2026-11-03T08:21:20.217Z",
-    "verification_status": "insufficient_sources"
+    "verify_after": "2026-12-31T05:20:03.052Z",
+    "verification_status": "source_supported",
+    "service_failures": 0,
+    "source_review": {
+      "answer": "錯誤",
+      "sources": [
+        {
+          "url": "https://data.gov.tw/license",
+          "quote": "使用者利用依本條款提供之開放資料，及後續之衍生物，應以符合附件所示「顯名聲明」要求之方式，明確標示原資料提供機關之相關聲明"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-24T05:19:56.491Z"
+    },
+    "resolved_answer": "錯誤"
   },
   {
     "id": "0ab7d8a12d82c631544f33313cb3ca3a33d10ffc94185265692ea07190d49b6a",
