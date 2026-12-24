@@ -304,13 +304,31 @@
     ],
     "type": "是非",
     "course": "臺灣考古遺址與南島文化",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-28T07:39:29.126Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-31T02:20:08.843Z",
+    "verification_status": "source_supported",
+    "service_failures": 0,
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0170001",
+          "quote": "（五）考古遺址：指蘊藏過去人類生活遺物、遺跡，而具有歷史、美學、民族學或人類學價值之場域。"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-24T02:20:06.751Z"
+    },
+    "resolved_answer": "正確"
   },
   {
     "id": "1642f527ecf7a03335b73eedf66b518acf4b905fa71eb1b19075f210e2735659",

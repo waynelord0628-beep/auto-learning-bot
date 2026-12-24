@@ -157288,5 +157288,28 @@
       "model": null,
       "checked_at": "2026-12-24T01:20:50.523Z"
     }
+  },
+  {
+    "question": "從《文化資產保存法》中定義說明考古遺址「指蘊藏過去人類生活遺物、遺跡，而具有歷史、美學、民族學或人類學價值之場域。」",
+    "type": "是非",
+    "options": [
+      "正確",
+      "錯誤"
+    ],
+    "course": "臺灣考古遺址與南島文化",
+    "answer": "正確",
+    "source": "official_source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0170001",
+          "quote": "（五）考古遺址：指蘊藏過去人類生活遺物、遺跡，而具有歷史、美學、民族學或人類學價值之場域。"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-24T02:20:06.751Z"
+    }
   }
 ]
