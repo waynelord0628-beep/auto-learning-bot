@@ -126,13 +126,31 @@
     ],
     "type": "是非",
     "course": "【海洋保育】海洋生態與環境、海洋保育觀念與實務",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "錯誤",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-26T22:58:20.662Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-31T09:20:47.149Z",
+    "verification_status": "source_supported",
+    "service_failures": 0,
+    "source_review": {
+      "answer": "錯誤",
+      "sources": [
+        {
+          "url": "https://climate.cwa.gov.tw/ClimateScience?tab=change",
+          "quote": "氣候變遷(Climate Change)指的是全球氣候長時間尺度上的趨勢變化，由自然及人為因素綜合影響而成，最明顯的現象即為人類工業化和能源使用的增加，大量溫室氣體排放使大氣溫室效應增強，導致全球平均溫度的上升。"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-24T09:20:43.655Z"
+    },
+    "resolved_answer": "錯誤"
   },
   {
     "id": "86a6688b89dd1d1ef1c932be67d08804cbe4f38eaa798bc2242c91b7c2c250bb",

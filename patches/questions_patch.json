@@ -157745,5 +157745,28 @@
       "model": null,
       "checked_at": "2026-12-24T09:20:09.696Z"
     }
+  },
+  {
+    "question": "氣候變遷完全是地球自然現象，與人為影響無任何關聯性。",
+    "type": "是非",
+    "options": [
+      "正確",
+      "錯誤"
+    ],
+    "course": "【海洋保育】海洋生態與環境、海洋保育觀念與實務",
+    "answer": "錯誤",
+    "source": "official_source_reviewed",
+    "source_review": {
+      "answer": "錯誤",
+      "sources": [
+        {
+          "url": "https://climate.cwa.gov.tw/ClimateScience?tab=change",
+          "quote": "氣候變遷(Climate Change)指的是全球氣候長時間尺度上的趨勢變化，由自然及人為因素綜合影響而成，最明顯的現象即為人類工業化和能源使用的增加，大量溫室氣體排放使大氣溫室效應增強，導致全球平均溫度的上升。"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-24T09:20:43.655Z"
+    }
   }
 ]
