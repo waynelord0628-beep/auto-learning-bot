@@ -157334,5 +157334,28 @@
       "model": "gpt-6-luna",
       "checked_at": "2026-12-24T05:19:56.491Z"
     }
+  },
+  {
+    "question": "政府資料開放平臺僅限公務人員使用。",
+    "type": "是非",
+    "options": [
+      "正確",
+      "錯誤"
+    ],
+    "course": "蒐集與理解資料",
+    "answer": "錯誤",
+    "source": "official_source_reviewed",
+    "source_review": {
+      "answer": "錯誤",
+      "sources": [
+        {
+          "url": "https://data.gov.tw/faqs/1463",
+          "quote": "提供個人、學校、團體、企業或政府機關等使用者，依其需求連結下載及利用。"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-24T05:20:39.468Z"
+    }
   }
 ]
