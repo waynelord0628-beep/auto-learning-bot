@@ -112,7 +112,12 @@
     "candidate_answer": "Moderate hazard within 24 hours; high hazard within 12 hours.",
     "source": "ai_unverified",
     "created_at": "2026-12-04T12:15:27.963Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-31T15:20:36.015Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   },
   {
     "id": "5577aef71194e512b0e65f943ca266584d5af6b0dc302ff588a08fc798e1a124",
