@@ -229,6 +229,11 @@
     "candidate_answer": "生成企劃書大綱",
     "source": "ai_unverified",
     "created_at": "2026-11-02T13:55:02.543Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-31T00:20:14.069Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   }
 ]
