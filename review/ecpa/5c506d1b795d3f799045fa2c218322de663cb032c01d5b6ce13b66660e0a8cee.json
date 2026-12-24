@@ -246,17 +246,31 @@
     ],
     "type": "單選",
     "course": "黨國威權統治如何走向終點—從美麗島事件到國民黨十三全會",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "俞國華",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-10-01T03:09:18.042Z",
-    "review_state": "candidate_ready",
-    "verify_attempts": 1,
+    "review_state": "source_reviewed",
+    "verify_attempts": 2,
     "verify_policy": "course_first_v2",
-    "verify_after": "2026-10-27T08:42:01.443Z",
-    "verification_status": "insufficient_sources"
+    "verify_after": "2026-12-31T09:21:39.720Z",
+    "verification_status": "source_supported",
+    "service_failures": 0,
+    "source_review": {
+      "answer": "蔣宋美齡",
+      "sources": [
+        {
+          "url": "https://onlinecourses.drnh.gov.tw/News/Detail?2013%E5%B9%B410%E6%9C%8831%E6%97%A5%E6%BC%94%E8%AC%9B%E6%B4%BB%EF%BC%9A%E3%80%8A%E4%B8%96%E7%B4%80%E5%AE%8B%E7%BE%8E%E9%BD%A1%E7%AC%AC%E4%B8%89%E9%9B%86%EF%BC%9A%E8%80%81%E5%B9%B9%E8%88%87%E6%96%B0%E6%9E%9D%E3%80%8B%E7%B4%80%E9%8C%84%E7%89%87%E8%B3%9E%E6%9E%90%E6%9A%A8%E6%98%A0%E5%BE%8C%E5%BA%A7%E8%AB%87%E6%9C%83=&NewsId=31d1beaa-7251-4f30-ac5c-cefded2452bb",
+          "quote": "1988年蔣經國病逝，宋美齡對於立即推舉李登輝代理國民黨主席曾表達不同意見，但未獲採納"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-24T09:21:24.106Z"
+    },
+    "resolved_answer": "蔣宋美齡"
   },
   {
     "id": "fb0761d1ce3e551e02f85b09f0774c5db51f9979e14dcdf29681eb829ac8577c",

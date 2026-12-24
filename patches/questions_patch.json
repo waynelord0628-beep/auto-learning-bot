@@ -157768,5 +157768,31 @@
       "model": "gpt-6-luna",
       "checked_at": "2026-12-24T09:20:43.655Z"
     }
+  },
+  {
+    "question": "1988年1月13日蔣經國病逝，國民黨黨主席一職懸缺。隔週星期三(1月20日)國民黨召開中常會，原本預擬提案推舉總統李登輝暫代黨主席，然此一計畫遭到誰的反對，差一點被擱置？",
+    "type": "單選",
+    "options": [
+      "蔣孝武",
+      "俞國華",
+      "沈昌煥",
+      "蔣宋美齡",
+      "蔣緯國"
+    ],
+    "course": "黨國威權統治如何走向終點—從美麗島事件到國民黨十三全會",
+    "answer": "蔣宋美齡",
+    "source": "official_source_reviewed",
+    "source_review": {
+      "answer": "蔣宋美齡",
+      "sources": [
+        {
+          "url": "https://onlinecourses.drnh.gov.tw/News/Detail?2013%E5%B9%B410%E6%9C%8831%E6%97%A5%E6%BC%94%E8%AC%9B%E6%B4%BB%EF%BC%9A%E3%80%8A%E4%B8%96%E7%B4%80%E5%AE%8B%E7%BE%8E%E9%BD%A1%E7%AC%AC%E4%B8%89%E9%9B%86%EF%BC%9A%E8%80%81%E5%B9%B9%E8%88%87%E6%96%B0%E6%9E%9D%E3%80%8B%E7%B4%80%E9%8C%84%E7%89%87%E8%B3%9E%E6%9E%90%E6%9A%A8%E6%98%A0%E5%BE%8C%E5%BA%A7%E8%AB%87%E6%9C%83=&NewsId=31d1beaa-7251-4f30-ac5c-cefded2452bb",
+          "quote": "1988年蔣經國病逝，宋美齡對於立即推舉李登輝代理國民黨主席曾表達不同意見，但未獲採納"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-24T09:21:24.106Z"
+    }
   }
 ]
