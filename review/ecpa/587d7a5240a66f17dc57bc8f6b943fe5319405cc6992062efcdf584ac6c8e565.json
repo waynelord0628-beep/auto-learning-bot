@@ -10,13 +10,31 @@
     ],
     "type": "單選",
     "course": "臺灣考古遺址與南島文化",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "臺南",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-28T07:38:49.230Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-31T01:20:55.679Z",
+    "verification_status": "source_supported",
+    "service_failures": 0,
+    "source_review": {
+      "answer": "淡水河口與北海岸",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/04/ee_22.html",
+          "title": "「臺灣考古遺址與南島文化」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-24T01:20:22.539Z"
+    },
+    "resolved_answer": "淡水河口與北海岸"
   },
   {
     "id": "9d546db9f0c3c04b85dfc8efeaf04f2e440f37c11f16d2b0ac4e26ca13da8c4a",
@@ -27,13 +45,27 @@
     ],
     "type": "是非",
     "course": "臺灣考古遺址與南島文化",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-28T07:38:49.232Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/04/ee_22.html",
+          "title": "「臺灣考古遺址與南島文化」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-24T01:20:24.664Z"
+    },
+    "resolved_answer": "正確",
+    "verification_status": "source_supported"
   },
   {
     "id": "725226173f105b1f8e7163c44db3a7131b73979da23abacb048d2ef2c4a9485e",
@@ -84,13 +116,27 @@
     ],
     "type": "單選",
     "course": "臺灣考古遺址與南島文化",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "1621",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-28T07:38:49.234Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "1622",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/04/ee_22.html",
+          "title": "「臺灣考古遺址與南島文化」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-24T01:20:26.651Z"
+    },
+    "resolved_answer": "1622",
+    "verification_status": "source_supported"
   },
   {
     "id": "4f8d7a43b7aec6f02d4a15587b794fe28b8737ee142031ce4d98edb4d1377217",
@@ -101,13 +147,27 @@
     ],
     "type": "是非",
     "course": "臺灣考古遺址與南島文化",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-28T07:38:49.235Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/04/ee_22.html",
+          "title": "「臺灣考古遺址與南島文化」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-24T01:20:29.094Z"
+    },
+    "resolved_answer": "正確",
+    "verification_status": "source_supported"
   },
   {
     "id": "e4937c88cb60e43f3125f6ea1f9c02863834666ebc955db8b807f1e54a75b53f",
@@ -118,13 +178,27 @@
     ],
     "type": "是非",
     "course": "臺灣考古遺址與南島文化",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-28T07:38:49.235Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/04/ee_22.html",
+          "title": "「臺灣考古遺址與南島文化」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-24T01:20:31.203Z"
+    },
+    "resolved_answer": "正確",
+    "verification_status": "source_supported"
   },
   {
     "id": "3c5f3b24873128b7f21213f1945adca8930044c1bf6e0ab98bed2dff1b854013",
@@ -135,13 +209,27 @@
     ],
     "type": "是非",
     "course": "臺灣考古遺址與南島文化",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-28T07:38:49.236Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/04/ee_22.html",
+          "title": "「臺灣考古遺址與南島文化」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-24T01:20:31.314Z"
+    },
+    "resolved_answer": "正確",
+    "verification_status": "source_supported"
   },
   {
     "id": "1a90588045a766d3d0af8e60d4f435f0487419f208dc2542aeb88fcd07708be3",
@@ -154,13 +242,27 @@
     ],
     "type": "單選",
     "course": "臺灣考古遺址與南島文化",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "狗蹄山遺址",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-28T07:38:49.236Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "七家灣遺址",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/04/ee_22.html",
+          "title": "「臺灣考古遺址與南島文化」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-24T01:20:33.271Z"
+    },
+    "resolved_answer": "七家灣遺址",
+    "verification_status": "source_supported"
   },
   {
     "id": "33a0856715532fd532fb0e13c15d7687f006b9b94d7bd259f10151ff43185486",
@@ -171,13 +273,27 @@
     ],
     "type": "是非",
     "course": "臺灣考古遺址與南島文化",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "錯誤",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-28T07:38:49.237Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/04/ee_22.html",
+          "title": "「臺灣考古遺址與南島文化」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-24T01:20:34.673Z"
+    },
+    "resolved_answer": "正確",
+    "verification_status": "source_supported"
   },
   {
     "id": "54774a49fbeac5b86e97da913fe8bce416b0e901e6f378d6cabd1c219cfe9a5f",
@@ -205,13 +321,27 @@
     ],
     "type": "是非",
     "course": "臺灣考古遺址與南島文化",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-28T07:39:29.128Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "錯誤",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/04/ee_22.html",
+          "title": "「臺灣考古遺址與南島文化」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-24T01:20:36.181Z"
+    },
+    "resolved_answer": "錯誤",
+    "verification_status": "source_supported"
   },
   {
     "id": "18dd38d4337bfbbee9872b192853bcffb5a57f7f3b907c3d007d6997c84337c7",
@@ -224,13 +354,27 @@
     ],
     "type": "單選",
     "course": "臺灣考古遺址與南島文化",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "連橫《臺灣通史》",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-28T07:39:29.128Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "王必昌《重修臺灣縣志》",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/04/ee_22.html",
+          "title": "「臺灣考古遺址與南島文化」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-24T01:20:38.010Z"
+    },
+    "resolved_answer": "王必昌《重修臺灣縣志》",
+    "verification_status": "source_supported"
   },
   {
     "id": "da183845a3016229a5fbf7e24804ad8195c16867e57c2f0c5fd1b8f1fe1066d8",
@@ -262,13 +406,27 @@
     ],
     "type": "單選",
     "course": "臺灣考古遺址與南島文化",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "長濱文化",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-28T07:39:29.129Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "大坌坑文化",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/04/ee_22.html",
+          "title": "「臺灣考古遺址與南島文化」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-24T01:20:40.056Z"
+    },
+    "resolved_answer": "大坌坑文化",
+    "verification_status": "source_supported"
   },
   {
     "id": "45525da264d952a2150c9144151b3b18d7c2c77efb16e635ccfca31108d7a24d",
@@ -279,13 +437,27 @@
     ],
     "type": "是非",
     "course": "臺灣考古遺址與南島文化",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-28T07:39:29.130Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/04/ee_22.html",
+          "title": "「臺灣考古遺址與南島文化」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-24T01:20:42.243Z"
+    },
+    "resolved_answer": "正確",
+    "verification_status": "source_supported"
   },
   {
     "id": "4a2cb0926240571c660f5e5a3aa81f66f4df18835bdcd250be8f2ac874edb465",
@@ -298,13 +470,27 @@
     ],
     "type": "單選",
     "course": "臺灣考古遺址與南島文化",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "荷蘭德爾夫特瓷場",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-28T07:40:05.199Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "熱蘭遮城出土白陶煙斗",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/04/ee_22.html",
+          "title": "「臺灣考古遺址與南島文化」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-24T01:20:45.115Z"
+    },
+    "resolved_answer": "熱蘭遮城出土白陶煙斗",
+    "verification_status": "source_supported"
   },
   {
     "id": "4c2ab3ae272058f03fda352109c3c946aa38ba3c14b8549b0df4363767773662",
@@ -334,13 +520,27 @@
     ],
     "type": "是非",
     "course": "臺灣考古遺址與南島文化",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-28T07:40:05.200Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/04/ee_22.html",
+          "title": "「臺灣考古遺址與南島文化」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-24T01:20:47.748Z"
+    },
+    "resolved_answer": "正確",
+    "verification_status": "source_supported"
   },
   {
     "id": "cfc9dc4606804e3cef20ffeabc61ada735608208a3127d0204b082a3c5e99b29",
@@ -351,12 +551,26 @@
     ],
     "type": "是非",
     "course": "臺灣考古遺址與南島文化",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-28T15:00:07.901Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/04/ee_22.html",
+          "title": "「臺灣考古遺址與南島文化」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-24T01:20:50.523Z"
+    },
+    "resolved_answer": "正確",
+    "verification_status": "source_supported"
   }
 ]
