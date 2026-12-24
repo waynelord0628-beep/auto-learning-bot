@@ -10,13 +10,31 @@
     ],
     "type": "單選",
     "course": "臺灣海洋法政之發展",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "戒嚴統治時期，實施山禁海禁",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-26T15:41:29.523Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-31T06:19:58.547Z",
+    "verification_status": "source_supported",
+    "service_failures": 0,
+    "source_review": {
+      "answer": "戒嚴統治時期，實施山禁海禁",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/02/ee_117.html",
+          "title": "「臺灣海洋法政之發展」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-24T06:19:52.106Z"
+    },
+    "resolved_answer": "戒嚴統治時期，實施山禁海禁"
   },
   {
     "id": "2fe31930c8829e1cfd6a96f13b05cf29cbd74a2b676488f627cbff9598e98ab4",
@@ -29,13 +47,27 @@
     ],
     "type": "單選",
     "course": "臺灣海洋法政之發展",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "海洋資料庫",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-26T15:41:29.524Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "海洋資料庫",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/02/ee_117.html",
+          "title": "「臺灣海洋法政之發展」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-24T06:19:52.662Z"
+    },
+    "resolved_answer": "海洋資料庫",
+    "verification_status": "source_supported"
   },
   {
     "id": "7754ab40c94ec541419b63abce74a88a2f541440e4753c29f1eb40d5867ebbcf",
@@ -48,13 +80,27 @@
     ],
     "type": "單選",
     "course": "臺灣海洋法政之發展",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "聯合國海洋法公約",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-26T15:41:29.525Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "聯合國海洋法公約",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/02/ee_117.html",
+          "title": "「臺灣海洋法政之發展」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-24T06:19:53.290Z"
+    },
+    "resolved_answer": "聯合國海洋法公約",
+    "verification_status": "source_supported"
   },
   {
     "id": "aaf1ea0cf5164952af6a7d29c6f334f65b2a23777c6b95cda1a836a06d5e792e",
@@ -86,13 +132,27 @@
     ],
     "type": "單選",
     "course": "臺灣海洋法政之發展",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "不及於憲法，但高於法律",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-26T15:41:29.529Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "與法律相同，但有其重要性和特殊性",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/02/ee_117.html",
+          "title": "「臺灣海洋法政之發展」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-24T06:19:53.794Z"
+    },
+    "resolved_answer": "與法律相同，但有其重要性和特殊性",
+    "verification_status": "source_supported"
   },
   {
     "id": "26b929cc0555799d6f3473f452936142c7ec44dd799899901437fe2e1d1cbaa8",
@@ -105,13 +165,27 @@
     ],
     "type": "單選",
     "course": "臺灣海洋法政之發展",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "重陸輕海->海洋體制制度化->社會海洋意識萌發",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-26T15:41:29.530Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "重陸輕海->社會海洋意識萌發->海洋體制制度化",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/02/ee_117.html",
+          "title": "「臺灣海洋法政之發展」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-24T06:19:54.322Z"
+    },
+    "resolved_answer": "重陸輕海->社會海洋意識萌發->海洋體制制度化",
+    "verification_status": "source_supported"
   },
   {
     "id": "4c7abc4310fd42db6d1460e76da2c3d87890d9a004a74c8d7b099a61bfe33346",
@@ -124,13 +198,27 @@
     ],
     "type": "單選",
     "course": "臺灣海洋法政之發展",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "海洋產業發展條例",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-26T15:41:29.539Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "海洋產業發展條例",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/02/ee_117.html",
+          "title": "「臺灣海洋法政之發展」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-24T06:19:54.877Z"
+    },
+    "resolved_answer": "海洋產業發展條例",
+    "verification_status": "source_supported"
   },
   {
     "id": "86af1f20b6254f21bfd4b7dff5fb0681a371ceaa654829aa5ca2a8ed396aa447",
@@ -143,13 +231,27 @@
     ],
     "type": "單選",
     "course": "臺灣海洋法政之發展",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "6月8日",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-26T15:41:29.540Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "6月8日",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/02/ee_117.html",
+          "title": "「臺灣海洋法政之發展」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-24T06:19:55.506Z"
+    },
+    "resolved_answer": "6月8日",
+    "verification_status": "source_supported"
   },
   {
     "id": "775969c3cc15f634d81ef744cdc55423c115a639534b55ec318b15d3d9eef219",
@@ -162,13 +264,27 @@
     ],
     "type": "單選",
     "course": "臺灣海洋法政之發展",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "鄰接領海外側至距離領海基線二百浬間之海域",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-26T15:41:29.542Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "鄰接領海外側至距離領海基線二百浬間之海域",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/02/ee_117.html",
+          "title": "「臺灣海洋法政之發展」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-24T06:19:56.078Z"
+    },
+    "resolved_answer": "鄰接領海外側至距離領海基線二百浬間之海域",
+    "verification_status": "source_supported"
   },
   {
     "id": "6961bfe1c586f81ef5ad18a3cac812a2ab84705dff812de4914950c5ffcef1ca",
@@ -181,12 +297,26 @@
     ],
     "type": "單選",
     "course": "臺灣海洋法政之發展",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "漁業法",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-26T15:41:29.543Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "對外漁業合作管理辦法",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/02/ee_117.html",
+          "title": "「臺灣海洋法政之發展」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-24T06:19:56.614Z"
+    },
+    "resolved_answer": "對外漁業合作管理辦法",
+    "verification_status": "source_supported"
   }
 ]
