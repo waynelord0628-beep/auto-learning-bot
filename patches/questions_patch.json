@@ -157794,5 +157794,30 @@
       "model": "gpt-6-luna",
       "checked_at": "2026-12-24T09:21:24.106Z"
     }
+  },
+  {
+    "question": "「黨禁」是臺灣威權統治時代的一道政治紅線，雖然沒有任何法律禁止組黨，但情治機關會以鎮壓手段阻止任何組黨之企圖。最著名的事例即是蔣中正執政時期的哪一個政治案件？",
+    "type": "單選",
+    "options": [
+      "孫立人案",
+      "泰源事件",
+      "臺大哲學系事件",
+      "雷震案"
+    ],
+    "course": "黨國威權統治如何走向終點—從美麗島事件到國民黨十三全會",
+    "answer": "雷震案",
+    "source": "official_source_reviewed",
+    "source_review": {
+      "answer": "雷震案",
+      "sources": [
+        {
+          "url": "https://art.archives.gov.tw/tw/art/1547.html",
+          "quote": "民國49年(1960)起，鼓吹成立反對黨參與選舉以制衡執政黨，5月起籌組中國民主黨，然而9月卻被政府以知匪不報、涉嫌叛亂之罪名加以逮捕，並被判處10年有期徒刑"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-24T10:20:01.328Z"
+    }
   }
 ]
