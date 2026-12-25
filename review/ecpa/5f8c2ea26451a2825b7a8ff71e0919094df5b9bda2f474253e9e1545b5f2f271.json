@@ -487,7 +487,12 @@
     "candidate_answer": "集中作業部門負責高重複性與標準化流程，敏捷團隊則專注於創新與快速迭代。",
     "source": "ai_unverified",
     "created_at": "2026-12-04T10:30:20.014Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2027-01-01T09:20:31.892Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   },
   {
     "id": "4d82c2e0ede9599693307a08194c43f2720a42266ad0d6294a013b1ac5841135",
