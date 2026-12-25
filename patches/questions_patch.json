@@ -158123,5 +158123,34 @@
       "model": "gpt-6-luna",
       "checked_at": "2026-12-25T06:20:39.719Z"
     }
+  },
+  {
+    "question": "The Justice Precinct &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;the Hope City Police Department.",
+    "type": "單選",
+    "options": [
+      "is devoted to",
+      "is apart from",
+      "is affiliated with",
+      "is known as"
+    ],
+    "course": "公務實用英語（基礎篇）-機關/職務介紹-薦升簡(含正升監)訓練適用",
+    "answer": "is affiliated with",
+    "source": "course_answer_page",
+    "source_review": {
+      "answer": "is affiliated with",
+      "sources": [
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15332031244",
+          "title": "公務實用英語（基礎篇）-機關/職務介紹-薦升簡(含正升監)訓練適用《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        },
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15332031244",
+          "title": "公務實用英語（基礎篇）-機關/職務介紹-薦升簡(含正升監)訓練適用《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-25T10:20:51.014Z"
+    }
   }
 ]

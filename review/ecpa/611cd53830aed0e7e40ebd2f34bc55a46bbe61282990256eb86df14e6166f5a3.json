@@ -585,12 +585,34 @@
     ],
     "type": "單選",
     "course": "公務實用英語（基礎篇）-機關/職務介紹-薦升簡(含正升監)訓練適用",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "is affiliated with",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-18T23:55:05.719Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2027-01-01T10:20:53.566Z",
+    "verification_status": "source_supported",
+    "service_failures": 0,
+    "source_review": {
+      "answer": "is affiliated with",
+      "sources": [
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15332031244",
+          "title": "公務實用英語（基礎篇）-機關/職務介紹-薦升簡(含正升監)訓練適用《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        },
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15332031244",
+          "title": "公務實用英語（基礎篇）-機關/職務介紹-薦升簡(含正升監)訓練適用《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-25T10:20:51.014Z"
+    },
+    "resolved_answer": "is affiliated with"
   }
 ]
