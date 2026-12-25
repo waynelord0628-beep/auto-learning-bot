@@ -158100,5 +158100,28 @@
       "model": null,
       "checked_at": "2026-12-25T01:20:18.040Z"
     }
+  },
+  {
+    "question": "企業自建地端算力中心（AI Data Center）時，除了購買算力晶片的費用外，電力供應也是影響算力與模型運作的關鍵因素。",
+    "type": "是非",
+    "options": [
+      "正確",
+      "錯誤"
+    ],
+    "course": "打造AI Ready 新組織｜管理虛擬員工Ｘ人機協作創新",
+    "answer": "正確",
+    "source": "official_source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://findit.sme.gov.tw/tw/Res/2513",
+          "quote": "AI模型的訓練與推論需要更強大的運算能力，使得AI運算設備需緊密排列、同步運作，形成巨大的運算系統，在高密度機櫃的設計，伴隨AI資料中心需要大量的製冷系統來降溫，用電需求大幅提高，對於所在地的電力基礎設施形成龐大的壓力。"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-25T06:20:39.719Z"
+    }
   }
 ]
