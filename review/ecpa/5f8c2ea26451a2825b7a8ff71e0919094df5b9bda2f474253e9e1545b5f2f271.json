@@ -463,7 +463,12 @@
     "candidate_answer": "建立風險導向的測試計畫，並善用 AI 工具來擴大測試案例與驗證效率。",
     "source": "ai_unverified",
     "created_at": "2026-12-04T10:30:20.013Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2027-01-01T09:20:14.096Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   },
   {
     "id": "04d89c9ba5c76bc3196424a69724219570f9191e5954221d56e1814428f5984d",
