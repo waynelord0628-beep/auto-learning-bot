@@ -535,7 +535,12 @@
     "candidate_answer": "全面盤點預訓練至前台推論的完整資料流，並特別注意資料跨境離境的合規風險。",
     "source": "ai_unverified",
     "created_at": "2026-12-04T10:30:20.016Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2027-01-01T10:20:11.106Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   },
   {
     "id": "7b1181bb8f03f8247d8aeb5d5387453d5bbcbf057b7224297196bd80ccd664f0",
