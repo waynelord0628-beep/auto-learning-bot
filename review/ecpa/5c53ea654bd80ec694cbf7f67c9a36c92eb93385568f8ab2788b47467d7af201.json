@@ -160,7 +160,12 @@
     "candidate_answer": "The emergency response plan only needs to include biosafety incident scenarios and does not need to cover biosecurity incidents.",
     "source": "ai_unverified",
     "created_at": "2026-12-04T12:15:27.964Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2027-01-01T00:20:07.838Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   },
   {
     "id": "c3fccf15228d0e2fe7afe248d892cb3cc81d41aecbcd55ae152ee979ddbbc9cc",
