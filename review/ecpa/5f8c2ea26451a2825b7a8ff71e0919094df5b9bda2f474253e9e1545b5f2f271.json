@@ -559,6 +559,11 @@
     "candidate_answer": "POC（驗證技術可行性）→ POS（驗證服務效能與品質）→ POB（驗證商業價值與整體成本）。",
     "source": "ai_unverified",
     "created_at": "2026-12-04T10:30:20.017Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2027-01-01T10:20:30.089Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   }
 ]
