@@ -152,7 +152,12 @@
     "candidate_answer": "員工可以在既有工作上延展技能，打破部門邊界並消弭權責灰色地帶。",
     "source": "ai_unverified",
     "created_at": "2026-12-04T10:29:07.878Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2027-01-01T04:20:38.445Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   },
   {
     "id": "8cca097f158aae1a06fdd7c6378b0e83ace5f550d97d9dc8af987640ec963c2b",
