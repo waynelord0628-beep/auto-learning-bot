@@ -157,10 +157,11 @@
     "source": "ai_unverified",
     "created_at": "2026-09-24T03:31:10.673Z",
     "review_state": "candidate_ready",
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "verify_policy": "course_first_v2",
-    "verify_after": "2026-10-27T08:42:01.582Z",
-    "verification_status": "insufficient_sources"
+    "verify_after": "2027-01-01T13:20:20.149Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   },
   {
     "id": "facb34da32068803bda8d6ea20199ac693435dd58a5771b205c8e582c4430288",
