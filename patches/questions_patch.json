@@ -159419,5 +159419,28 @@
       "model": null,
       "checked_at": "2026-12-26T04:21:40.177Z"
     }
+  },
+  {
+    "question": "檔案數位化目的除了可降低檔案原件的受損機率外，還可以提供檔案便捷應用。",
+    "type": "是非",
+    "options": [
+      "正確",
+      "錯誤"
+    ],
+    "course": "B341紙質檔案複製與儲存",
+    "answer": "正確",
+    "source": "official_source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://www.archives.gov.tw/tw/arctw/148.html",
+          "quote": "透過檔案數位化作業，可減少檔案原件使用頻率，延長檔案保存壽命，並可便捷檔案之開放應用。"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-26T08:20:22.294Z"
+    }
   }
 ]

@@ -94,17 +94,31 @@
     ],
     "type": "是非",
     "course": "B341紙質檔案複製與儲存",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-10-02T14:36:43.147Z",
-    "review_state": "candidate_ready",
-    "verify_attempts": 1,
+    "review_state": "source_reviewed",
+    "verify_attempts": 2,
     "verify_policy": "course_first_v2",
-    "verify_after": "2026-10-27T08:42:05.178Z",
-    "verification_status": "insufficient_sources"
+    "verify_after": "2027-01-02T08:20:28.117Z",
+    "verification_status": "source_supported",
+    "service_failures": 0,
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://www.archives.gov.tw/tw/arctw/148.html",
+          "quote": "透過檔案數位化作業，可減少檔案原件使用頻率，延長檔案保存壽命，並可便捷檔案之開放應用。"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-26T08:20:22.294Z"
+    },
+    "resolved_answer": "正確"
   },
   {
     "id": "43c119b662864e2ddaed9d5c81fcc415ba8f4604920980d1cdf967498e531663",
