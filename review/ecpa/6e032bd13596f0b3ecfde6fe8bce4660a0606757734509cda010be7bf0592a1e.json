@@ -8,13 +8,31 @@
     ],
     "type": "是非",
     "course": "國際外交發展趨勢",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-08T05:48:56.983Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2027-01-02T04:21:44.712Z",
+    "verification_status": "source_supported",
+    "service_failures": 0,
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2025/05/ee_01223184308.html",
+          "title": "「國際外交發展趨勢」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-26T04:21:21.848Z"
+    },
+    "resolved_answer": "正確"
   },
   {
     "id": "9ee2395211cc3670562081798d94b4cccc1a90d8196c5aa94053de78f0000db4",
@@ -25,13 +43,27 @@
     ],
     "type": "是非",
     "course": "國際外交發展趨勢",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-08T05:48:56.988Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2025/05/ee_01223184308.html",
+          "title": "「國際外交發展趨勢」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-26T04:21:22.172Z"
+    },
+    "resolved_answer": "正確",
+    "verification_status": "source_supported"
   },
   {
     "id": "807e4b09031c5fc764d46a7911f5d27613fb21aae8d79330a1f7f2139179554e",
@@ -44,13 +76,27 @@
     ],
     "type": "單選",
     "course": "國際外交發展趨勢",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "太平洋地區",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-08T05:48:56.990Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "拉丁美洲及加勒比海地區",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2025/05/ee_01223184308.html",
+          "title": "「國際外交發展趨勢」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-26T04:21:24.510Z"
+    },
+    "resolved_answer": "拉丁美洲及加勒比海地區",
+    "verification_status": "source_supported"
   },
   {
     "id": "be42bef41c589a8ea1df32ca1aecaf0a8bd855bd5e2231eb2eaec87a42520b55",
@@ -63,13 +109,27 @@
     ],
     "type": "單選",
     "course": "國際外交發展趨勢",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "總合外交",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-08T05:48:56.993Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "總合外交",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2025/05/ee_01223184308.html",
+          "title": "「國際外交發展趨勢」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-26T04:21:27.050Z"
+    },
+    "resolved_answer": "總合外交",
+    "verification_status": "source_supported"
   },
   {
     "id": "a22bb45c83c1a4071cfdf0ecf6164d958b19c3c5d9402419e091b130c1966d34",
@@ -82,13 +142,27 @@
     ],
     "type": "單選",
     "course": "國際外交發展趨勢",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "10億人",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-08T05:48:57.003Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "7億人",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2025/05/ee_01223184308.html",
+          "title": "「國際外交發展趨勢」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-26T04:21:27.165Z"
+    },
+    "resolved_answer": "7億人",
+    "verification_status": "source_supported"
   },
   {
     "id": "83fcb15ae9fa07bff5cbba6747d93bc2c6985d0830c122a7dcd4b8502452498c",
@@ -99,13 +173,27 @@
     ],
     "type": "是非",
     "course": "國際外交發展趨勢",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-08T05:48:57.005Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2025/05/ee_01223184308.html",
+          "title": "「國際外交發展趨勢」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-26T04:21:27.294Z"
+    },
+    "resolved_answer": "正確",
+    "verification_status": "source_supported"
   },
   {
     "id": "3e586467f92b31a4f61bcffec116383346cf43df3e64a83fd0a796b4577eb0fc",
@@ -118,13 +206,27 @@
     ],
     "type": "單選",
     "course": "國際外交發展趨勢",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "同盟外交",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-08T05:48:57.016Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "人權外交",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2025/05/ee_01223184308.html",
+          "title": "「國際外交發展趨勢」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-26T04:21:28.983Z"
+    },
+    "resolved_answer": "人權外交",
+    "verification_status": "source_supported"
   },
   {
     "id": "6b78a515479bc1bdf43fe5489cbd5e6f8e71e01b09251936d5c715c8deca0664",
@@ -137,13 +239,27 @@
     ],
     "type": "單選",
     "course": "國際外交發展趨勢",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "2022年",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-08T05:48:57.021Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "2022年",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2025/05/ee_01223184308.html",
+          "title": "「國際外交發展趨勢」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-26T04:21:30.712Z"
+    },
+    "resolved_answer": "2022年",
+    "verification_status": "source_supported"
   },
   {
     "id": "10fd4162c0ae777d52ff2588f1f32b4e5393416aaf32dc6b29ad309a5b6e5972",
@@ -156,13 +272,27 @@
     ],
     "type": "單選",
     "course": "國際外交發展趨勢",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "2018年",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-08T05:48:57.022Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "2018年",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2025/05/ee_01223184308.html",
+          "title": "「國際外交發展趨勢」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-26T04:21:32.265Z"
+    },
+    "resolved_answer": "2018年",
+    "verification_status": "source_supported"
   },
   {
     "id": "cc2bf15a4d3d011742a2301129b28a0c4caff2201010d67ac81aeb6642870e59",
@@ -175,13 +305,27 @@
     ],
     "type": "單選",
     "course": "國際外交發展趨勢",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "8項",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-08T05:48:57.024Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "8項",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2025/05/ee_01223184308.html",
+          "title": "「國際外交發展趨勢」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-26T04:21:34.006Z"
+    },
+    "resolved_answer": "8項",
+    "verification_status": "source_supported"
   },
   {
     "id": "6b54b89e0129e3a47c4758573bed2569dc97df34a4cfb9c903650ec96bf60917",
@@ -192,13 +336,27 @@
     ],
     "type": "是非",
     "course": "國際外交發展趨勢",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "錯誤",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-08T05:49:30.153Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "錯誤",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2025/05/ee_01223184308.html",
+          "title": "「國際外交發展趨勢」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-26T04:21:35.706Z"
+    },
+    "resolved_answer": "錯誤",
+    "verification_status": "source_supported"
   },
   {
     "id": "21387f0954cb008a79a9650ed8f8e9e757b8d19a7cf438a204992cc83ec479b6",
@@ -211,13 +369,27 @@
     ],
     "type": "單選",
     "course": "國際外交發展趨勢",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "CPTPP",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-08T05:49:30.154Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "CPTPP",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2025/05/ee_01223184308.html",
+          "title": "「國際外交發展趨勢」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-26T04:21:37.432Z"
+    },
+    "resolved_answer": "CPTPP",
+    "verification_status": "source_supported"
   },
   {
     "id": "dd4d0c7f264d3f45f3940f1dbb16eea48a822630e99a538f6c240d07f9c15bfd",
@@ -228,13 +400,27 @@
     ],
     "type": "是非",
     "course": "國際外交發展趨勢",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "錯誤",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-08T05:56:00.756Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "錯誤",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2025/05/ee_01223184308.html",
+          "title": "「國際外交發展趨勢」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-26T04:21:39.164Z"
+    },
+    "resolved_answer": "錯誤",
+    "verification_status": "source_supported"
   },
   {
     "id": "367094ecdad286c2e785642488966b469702ba1a11bb25427f56dab8ef2a1711",
@@ -247,12 +433,26 @@
     ],
     "type": "單選",
     "course": "國際外交發展趨勢",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "從「固邦」到「榮邦」",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-08T05:56:00.757Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "從「固邦」到「榮邦」",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2025/05/ee_01223184308.html",
+          "title": "「國際外交發展趨勢」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-26T04:21:40.177Z"
+    },
+    "resolved_answer": "從「固邦」到「榮邦」",
+    "verification_status": "source_supported"
   }
 ]
