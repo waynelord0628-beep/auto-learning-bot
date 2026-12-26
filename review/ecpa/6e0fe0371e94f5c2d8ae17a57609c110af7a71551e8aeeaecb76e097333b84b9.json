@@ -16,7 +16,12 @@
     "candidate_answer": "把未滿18歲的選手視為獨立個體，在排定訓練或比賽時願意傾聽他們的想法",
     "source": "ai_unverified",
     "created_at": "2026-12-03T09:04:41.074Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2027-01-02T05:20:01.764Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   },
   {
     "id": "4dc5f0a5332708c451d7f2b62c1927a09e54cb4a8405f3c42adcc3cd3c7b0780",
