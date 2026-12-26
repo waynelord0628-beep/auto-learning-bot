@@ -218,7 +218,12 @@
     "candidate_answer": "暴力是不可或缺的",
     "source": "ai_unverified",
     "created_at": "2026-11-01T06:18:26.797Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2027-01-02T02:20:16.087Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   },
   {
     "id": "aea047567c3fab3778b86d6e51ca0b3f7c5cecd22756edace108d343e74a4d68",
