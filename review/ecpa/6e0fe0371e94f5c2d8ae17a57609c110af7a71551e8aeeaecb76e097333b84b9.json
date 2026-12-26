@@ -222,6 +222,11 @@
     "candidate_answer": "因為過早專項化、盲目追求短期成績導致過度訓練與心理倦怠",
     "source": "ai_unverified",
     "created_at": "2026-12-03T09:04:41.082Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2027-01-02T08:20:00.517Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   }
 ]
