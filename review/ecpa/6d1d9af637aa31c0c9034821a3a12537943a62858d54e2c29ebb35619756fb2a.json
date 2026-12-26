@@ -10,13 +10,31 @@
     ],
     "type": "單選",
     "course": "海洋保育向下扎根種子教師培訓線上課程",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "國家海洋研究院",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-25T16:22:14.345Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2027-01-02T03:22:14.490Z",
+    "verification_status": "source_supported",
+    "service_failures": 0,
+    "source_review": {
+      "answer": "漁業署",
+      "sources": [
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15347797649",
+          "title": "海洋保育向下扎根種子教師培訓線上課程《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-26T03:22:00.857Z"
+    },
+    "resolved_answer": "漁業署"
   },
   {
     "id": "510fc59c8fddc003c2aa9604d9c967803b0ae628eee18a9245be641097f65908",
@@ -29,13 +47,27 @@
     ],
     "type": "單選",
     "course": "海洋保育向下扎根種子教師培訓線上課程",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "小燕鷗",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-25T16:22:14.346Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "小燕鷗",
+      "sources": [
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15347797649",
+          "title": "海洋保育向下扎根種子教師培訓線上課程《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-26T03:22:02.162Z"
+    },
+    "resolved_answer": "小燕鷗",
+    "verification_status": "source_supported"
   },
   {
     "id": "daf12d8bbbaf443300d4367abb50b0c3ed7643b389b1ece7e81ba423e405ed66",
@@ -48,13 +80,27 @@
     ],
     "type": "單選",
     "course": "海洋保育向下扎根種子教師培訓線上課程",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "9種",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-25T16:22:14.347Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "7種",
+      "sources": [
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15347797649",
+          "title": "海洋保育向下扎根種子教師培訓線上課程《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-26T03:22:03.746Z"
+    },
+    "resolved_answer": "7種",
+    "verification_status": "source_supported"
   },
   {
     "id": "97345f5dc2c65fb4ab1bcafdced48c1bd67c5b4793908a2c887205f625e730a2",
@@ -67,13 +113,27 @@
     ],
     "type": "單選",
     "course": "海洋保育向下扎根種子教師培訓線上課程",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "宜蘭蘭陽溪口",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-25T16:22:14.347Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "澎湖青螺",
+      "sources": [
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15347797649",
+          "title": "海洋保育向下扎根種子教師培訓線上課程《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-26T03:22:04.850Z"
+    },
+    "resolved_answer": "澎湖青螺",
+    "verification_status": "source_supported"
   },
   {
     "id": "c169a4596fcb7cbae1a0a9ca536d0b8e9904588abe17247380f6b6b2c795197f",
@@ -86,13 +146,27 @@
     ],
     "type": "單選",
     "course": "海洋保育向下扎根種子教師培訓線上課程",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "4-7月",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-25T16:22:14.348Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "4-7月",
+      "sources": [
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15347797649",
+          "title": "海洋保育向下扎根種子教師培訓線上課程《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-26T03:22:05.861Z"
+    },
+    "resolved_answer": "4-7月",
+    "verification_status": "source_supported"
   },
   {
     "id": "8e9edec565d0d66b629fd7b3ed2abd6e3e38b6464ac10494357460df25fa37b2",
@@ -105,13 +179,27 @@
     ],
     "type": "單選",
     "course": "海洋保育向下扎根種子教師培訓線上課程",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "10-14天",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-25T16:22:14.348Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "20-24天",
+      "sources": [
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15347797649",
+          "title": "海洋保育向下扎根種子教師培訓線上課程《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-26T03:22:06.959Z"
+    },
+    "resolved_answer": "20-24天",
+    "verification_status": "source_supported"
   },
   {
     "id": "eaad7b347c7444f7994f4feaab54fe9f878fd67806778544b9643427ada7040f",
@@ -124,13 +212,27 @@
     ],
     "type": "單選",
     "course": "海洋保育向下扎根種子教師培訓線上課程",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "遊憩不需注意足下",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-25T16:22:14.349Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "遊憩不需注意足下",
+      "sources": [
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15347797649",
+          "title": "海洋保育向下扎根種子教師培訓線上課程《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-26T03:22:08.162Z"
+    },
+    "resolved_answer": "遊憩不需注意足下",
+    "verification_status": "source_supported"
   },
   {
     "id": "cecdf146dde9f178209cb9d76abaef38041cec4c9190848bccfea0770b48155a",
@@ -143,13 +245,27 @@
     ],
     "type": "單選",
     "course": "海洋保育向下扎根種子教師培訓線上課程",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "國小",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-25T16:22:14.349Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "國小",
+      "sources": [
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15347797649",
+          "title": "海洋保育向下扎根種子教師培訓線上課程《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-26T03:22:09.066Z"
+    },
+    "resolved_answer": "國小",
+    "verification_status": "source_supported"
   },
   {
     "id": "1498f7015354ac1e64d8417f1a8d00e43f269519ebe10a10f95f7a0dc37841e7",
@@ -162,13 +278,27 @@
     ],
     "type": "單選",
     "course": "海洋保育向下扎根種子教師培訓線上課程",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "118",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-25T16:22:14.350Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "118",
+      "sources": [
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15347797649",
+          "title": "海洋保育向下扎根種子教師培訓線上課程《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-26T03:22:10.580Z"
+    },
+    "resolved_answer": "118",
+    "verification_status": "source_supported"
   },
   {
     "id": "fdf8212ca60b40536470e9c4a87dc36e5e463dae4a5b494f644aae47c3bab5b2",
@@ -181,12 +311,26 @@
     ],
     "type": "單選",
     "course": "海洋保育向下扎根種子教師培訓線上課程",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "海洋委員會",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-25T16:22:14.350Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "財團法人自強工業科學基金會",
+      "sources": [
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15347797649",
+          "title": "海洋保育向下扎根種子教師培訓線上課程《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-26T03:22:11.866Z"
+    },
+    "resolved_answer": "財團法人自強工業科學基金會",
+    "verification_status": "source_supported"
   }
 ]
