@@ -8,13 +8,35 @@
     ],
     "type": "是非",
     "course": "海洋文教：淺談臺灣海洋文化",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "錯誤",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-25T16:42:37.672Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2027-01-02T03:21:28.541Z",
+    "verification_status": "source_supported",
+    "service_failures": 0,
+    "source_review": {
+      "answer": "錯誤",
+      "sources": [
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15347161781",
+          "title": "海洋文教：淺談臺灣海洋文化《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        },
+        {
+          "url": "https://www.peigogo.com/2025/05/ee_091813035.html",
+          "title": "「海洋文教：淺談臺灣海洋文化」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-26T03:21:12.730Z"
+    },
+    "resolved_answer": "錯誤"
   },
   {
     "id": "85c678d720902b46dad92452f5547d81d154a9ee42e2c5256f2604f16cf84cbb",
@@ -44,13 +66,31 @@
     ],
     "type": "是非",
     "course": "海洋文教：淺談臺灣海洋文化",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-25T16:42:37.674Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "錯誤",
+      "sources": [
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15347161781",
+          "title": "海洋文教：淺談臺灣海洋文化《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        },
+        {
+          "url": "https://www.peigogo.com/2025/05/ee_091813035.html",
+          "title": "「海洋文教：淺談臺灣海洋文化」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-26T03:21:13.862Z"
+    },
+    "resolved_answer": "錯誤",
+    "verification_status": "source_supported"
   },
   {
     "id": "c7cdbf878e3e81b26b37c9b6e62b1c650190db331c1ad3dede968a6995545fae",
@@ -61,13 +101,31 @@
     ],
     "type": "是非",
     "course": "海洋文教：淺談臺灣海洋文化",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-25T16:42:37.674Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15347161781",
+          "title": "海洋文教：淺談臺灣海洋文化《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        },
+        {
+          "url": "https://www.peigogo.com/2025/05/ee_091813035.html",
+          "title": "「海洋文教：淺談臺灣海洋文化」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-26T03:21:14.764Z"
+    },
+    "resolved_answer": "正確",
+    "verification_status": "source_supported"
   },
   {
     "id": "213068f7259b49f5c90b9a94bd7f3b2fef566f2b81a2c591cb2868fe04025205",
@@ -78,13 +136,27 @@
     ],
     "type": "是非",
     "course": "海洋文教：淺談臺灣海洋文化",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-25T16:42:37.675Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15347161781",
+          "title": "海洋文教：淺談臺灣海洋文化《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-26T03:21:15.918Z"
+    },
+    "resolved_answer": "正確",
+    "verification_status": "source_supported"
   },
   {
     "id": "0331187469984d1a2d43d240c565a6c216a294faaf4438fe5c3318d4b24a3e8a",
@@ -95,13 +167,31 @@
     ],
     "type": "是非",
     "course": "海洋文教：淺談臺灣海洋文化",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "錯誤",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-25T16:42:37.676Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "錯誤",
+      "sources": [
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15347161781",
+          "title": "海洋文教：淺談臺灣海洋文化《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        },
+        {
+          "url": "https://www.peigogo.com/2025/05/ee_091813035.html",
+          "title": "「海洋文教：淺談臺灣海洋文化」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-26T03:21:17.071Z"
+    },
+    "resolved_answer": "錯誤",
+    "verification_status": "source_supported"
   },
   {
     "id": "91702a0c7409ad47f351a1b42476014cfb6cd08255fd8932436e5791cd6e8d21",
@@ -131,13 +221,31 @@
     ],
     "type": "是非",
     "course": "海洋文教：淺談臺灣海洋文化",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "錯誤",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-25T16:42:37.677Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "錯誤",
+      "sources": [
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15347161781",
+          "title": "海洋文教：淺談臺灣海洋文化《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        },
+        {
+          "url": "https://www.peigogo.com/2025/05/ee_091813035.html",
+          "title": "「海洋文教：淺談臺灣海洋文化」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-26T03:21:17.133Z"
+    },
+    "resolved_answer": "錯誤",
+    "verification_status": "source_supported"
   },
   {
     "id": "5b69c2f6b8736baecb1ba3e35d710422f47f63e9b87b81ff1685acb07448d6d3",
@@ -150,13 +258,31 @@
     ],
     "type": "單選",
     "course": "海洋文教：淺談臺灣海洋文化",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "陸域發展飽和競爭激烈",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-25T16:42:37.678Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "陸域發展飽和競爭激烈",
+      "sources": [
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15347161781",
+          "title": "海洋文教：淺談臺灣海洋文化《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        },
+        {
+          "url": "https://www.peigogo.com/2025/05/ee_091813035.html",
+          "title": "「海洋文教：淺談臺灣海洋文化」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-26T03:21:17.363Z"
+    },
+    "resolved_answer": "陸域發展飽和競爭激烈",
+    "verification_status": "source_supported"
   },
   {
     "id": "8ed539323a490cb7cffee436a303e7dde79f9086ae393105b281c81b9b5c029e",
@@ -186,13 +312,31 @@
     ],
     "type": "是非",
     "course": "海洋文教：淺談臺灣海洋文化",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-25T16:43:19.776Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15347161781",
+          "title": "海洋文教：淺談臺灣海洋文化《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        },
+        {
+          "url": "https://www.peigogo.com/2025/05/ee_091813035.html",
+          "title": "「海洋文教：淺談臺灣海洋文化」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-26T03:21:18.476Z"
+    },
+    "resolved_answer": "正確",
+    "verification_status": "source_supported"
   },
   {
     "id": "91e7aed94fcdd28b3488e5e82f489683e34a3546c6b64180fd948678affa1dcd",
@@ -203,13 +347,31 @@
     ],
     "type": "是非",
     "course": "海洋文教：淺談臺灣海洋文化",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-25T16:43:19.777Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15347161781",
+          "title": "海洋文教：淺談臺灣海洋文化《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        },
+        {
+          "url": "https://www.peigogo.com/2025/05/ee_091813035.html",
+          "title": "「海洋文教：淺談臺灣海洋文化」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-26T03:21:20.222Z"
+    },
+    "resolved_answer": "正確",
+    "verification_status": "source_supported"
   },
   {
     "id": "3b77cbb4ace1226926eb1e58772c1f3fbbaba5be8ee370fc0a322785729a6d5e",
@@ -296,13 +458,31 @@
     ],
     "type": "是非",
     "course": "海洋文教：淺談臺灣海洋文化",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "錯誤",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-25T16:43:48.706Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "錯誤",
+      "sources": [
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15347161781",
+          "title": "海洋文教：淺談臺灣海洋文化《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        },
+        {
+          "url": "https://www.peigogo.com/2025/05/ee_091813035.html",
+          "title": "「海洋文教：淺談臺灣海洋文化」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-26T03:21:21.672Z"
+    },
+    "resolved_answer": "錯誤",
+    "verification_status": "source_supported"
   },
   {
     "id": "67c465246b953f35fcff938a538bb444828baa44539ee12dd7cad65df83a3018",
@@ -313,13 +493,31 @@
     ],
     "type": "是非",
     "course": "海洋文教：淺談臺灣海洋文化",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-25T16:43:48.708Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15347161781",
+          "title": "海洋文教：淺談臺灣海洋文化《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        },
+        {
+          "url": "https://www.peigogo.com/2025/05/ee_091813035.html",
+          "title": "「海洋文教：淺談臺灣海洋文化」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-26T03:21:23.463Z"
+    },
+    "resolved_answer": "正確",
+    "verification_status": "source_supported"
   },
   {
     "id": "380db1b0fe1c606a372c22ae46c2618e1a319c8f8b586ab9893012cd39c13a41",
@@ -332,12 +530,30 @@
     ],
     "type": "單選",
     "course": "海洋文教：淺談臺灣海洋文化",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "邊陲",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-26T15:34:36.085Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "門面",
+      "sources": [
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15347161781",
+          "title": "海洋文教：淺談臺灣海洋文化《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        },
+        {
+          "url": "https://www.peigogo.com/2025/05/ee_091813035.html",
+          "title": "「海洋文教：淺談臺灣海洋文化」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-26T03:21:24.985Z"
+    },
+    "resolved_answer": "門面",
+    "verification_status": "source_supported"
   }
 ]
