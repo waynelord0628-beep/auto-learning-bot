@@ -223,8 +223,9 @@
     "review_state": "candidate_ready",
     "verify_attempts": 1,
     "verify_policy": "course_first_v2",
-    "verify_after": "2026-10-27T08:41:59.039Z",
-    "verification_status": "insufficient_sources"
+    "verify_after": "2026-12-26T14:36:24.948Z",
+    "verification_status": "service_error",
+    "service_failures": 1
   },
   {
     "id": "92d0c829d0af68a7da7b2ee59fe106ea199b6288d1fc7f19491f1e8079d74cc8",
