@@ -10,13 +10,31 @@
     ],
     "type": "單選",
     "course": "海洋事務之內涵與範疇",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "1973",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-28T16:50:18.696Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2027-01-02T04:20:48.041Z",
+    "verification_status": "source_supported",
+    "service_failures": 0,
+    "source_review": {
+      "answer": "1973",
+      "sources": [
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15329263929",
+          "title": "海洋事務之內涵與範疇《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-26T04:20:19.222Z"
+    },
+    "resolved_answer": "1973"
   },
   {
     "id": "11f9215b943c15e37396c602c68769d82e94673b433a638ae95b2347e4edca1a",
@@ -29,13 +47,27 @@
     ],
     "type": "單選",
     "course": "海洋事務之內涵與範疇",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "海洋與海洋法年度報告書",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-28T16:50:18.709Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "海洋法相關發展年度報告",
+      "sources": [
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15329263929",
+          "title": "海洋事務之內涵與範疇《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-26T04:20:21.212Z"
+    },
+    "resolved_answer": "海洋法相關發展年度報告",
+    "verification_status": "source_supported"
   },
   {
     "id": "05da4b7d28cce2d61f06977f274f6e96a9c52ba3e66073e8629b400615964a83",
@@ -65,13 +97,27 @@
     ],
     "type": "是非",
     "course": "海洋事務之內涵與範疇",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-28T16:50:18.722Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "錯誤",
+      "sources": [
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15329263929",
+          "title": "海洋事務之內涵與範疇《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-26T04:20:23.160Z"
+    },
+    "resolved_answer": "錯誤",
+    "verification_status": "source_supported"
   },
   {
     "id": "451b232e27517b47d9f3bb868a7ca9b9469f2db5de77936972a3c6c9fc647d68",
@@ -82,13 +128,27 @@
     ],
     "type": "是非",
     "course": "海洋事務之內涵與範疇",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-28T16:50:18.735Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15329263929",
+          "title": "海洋事務之內涵與範疇《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-26T04:20:24.895Z"
+    },
+    "resolved_answer": "正確",
+    "verification_status": "source_supported"
   },
   {
     "id": "32f95dc2ec12bc780158a0459611418bbb3967917b38c4bd007adc95ba084312",
@@ -101,13 +161,27 @@
     ],
     "type": "單選",
     "course": "海洋事務之內涵與範疇",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "1982",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-28T16:50:18.736Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "1982",
+      "sources": [
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15329263929",
+          "title": "海洋事務之內涵與範疇《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-26T04:20:26.526Z"
+    },
+    "resolved_answer": "1982",
+    "verification_status": "source_supported"
   },
   {
     "id": "a7c0abb5e39dd9f886572cd29784d2cda4359a324388c665df8a2213ffaf6e50",
@@ -118,13 +192,27 @@
     ],
     "type": "是非",
     "course": "海洋事務之內涵與範疇",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-28T16:50:18.737Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15329263929",
+          "title": "海洋事務之內涵與範疇《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-26T04:20:28.123Z"
+    },
+    "resolved_answer": "正確",
+    "verification_status": "source_supported"
   },
   {
     "id": "3ecc68d45e940629abd04db59fbec6c3605291e1d1fc4e6dcd4ed61d2c221870",
@@ -135,13 +223,27 @@
     ],
     "type": "是非",
     "course": "海洋事務之內涵與範疇",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-28T16:50:18.738Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15329263929",
+          "title": "海洋事務之內涵與範疇《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-26T04:20:30.257Z"
+    },
+    "resolved_answer": "正確",
+    "verification_status": "source_supported"
   },
   {
     "id": "6b1344e4781b300e117ed85d97b10d447f3effdc458a07f48802d7340d6afea1",
@@ -152,13 +254,27 @@
     ],
     "type": "是非",
     "course": "海洋事務之內涵與範疇",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-28T16:50:18.772Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "錯誤",
+      "sources": [
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15329263929",
+          "title": "海洋事務之內涵與範疇《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-26T04:20:32.229Z"
+    },
+    "resolved_answer": "錯誤",
+    "verification_status": "source_supported"
   },
   {
     "id": "a6c7518b67abaa6baec0d1312a5d0c5de217449b9d1330ebf00c9e838245cd89",
@@ -188,13 +304,27 @@
     ],
     "type": "是非",
     "course": "海洋事務之內涵與範疇",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-28T16:51:03.192Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15329263929",
+          "title": "海洋事務之內涵與範疇《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-26T04:20:33.522Z"
+    },
+    "resolved_answer": "正確",
+    "verification_status": "source_supported"
   },
   {
     "id": "9945b18037f68b9ceaefa9bc799585e90e83cb76bed83e754bf641b616a798d7",
@@ -224,13 +354,27 @@
     ],
     "type": "是非",
     "course": "海洋事務之內涵與範疇",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-28T16:51:03.195Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15329263929",
+          "title": "海洋事務之內涵與範疇《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-26T04:20:34.820Z"
+    },
+    "resolved_answer": "正確",
+    "verification_status": "source_supported"
   },
   {
     "id": "a085ace7186d8499a88842d986b3577f87be911bb4a7d7debe8e1f69e0da4aaf",
@@ -241,13 +385,27 @@
     ],
     "type": "是非",
     "course": "海洋事務之內涵與範疇",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-28T16:51:03.197Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15329263929",
+          "title": "海洋事務之內涵與範疇《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-26T04:20:36.722Z"
+    },
+    "resolved_answer": "正確",
+    "verification_status": "source_supported"
   },
   {
     "id": "30d524980a5e5d6a924b70182c889cb9ec7be04fa7ca680580bcf13dcfd2bcbc",
@@ -258,13 +416,27 @@
     ],
     "type": "是非",
     "course": "海洋事務之內涵與範疇",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-28T16:51:34.470Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15329263929",
+          "title": "海洋事務之內涵與範疇《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-26T04:20:38.518Z"
+    },
+    "resolved_answer": "正確",
+    "verification_status": "source_supported"
   },
   {
     "id": "35adc94f46289f30fb819d3413ff676f685ad370f012c3f7473e3110580642b1",
@@ -275,13 +447,27 @@
     ],
     "type": "是非",
     "course": "海洋事務之內涵與範疇",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-28T16:51:34.471Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15329263929",
+          "title": "海洋事務之內涵與範疇《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-26T04:20:40.019Z"
+    },
+    "resolved_answer": "正確",
+    "verification_status": "source_supported"
   },
   {
     "id": "f5a2d715888b7dcc2218121286804743a623820e6848f52aac7c5cb3c6d1bb6e",
@@ -294,13 +480,27 @@
     ],
     "type": "單選",
     "course": "海洋事務之內涵與範疇",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "保護水下文化遺產",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-28T16:51:34.472Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "保護水下文化遺產",
+      "sources": [
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15329263929",
+          "title": "海洋事務之內涵與範疇《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-26T04:20:41.824Z"
+    },
+    "resolved_answer": "保護水下文化遺產",
+    "verification_status": "source_supported"
   },
   {
     "id": "180f5329fb7d9a4c0bcf61b4cde7efc540cb2b5a8073c4c42a220088069f3ffd",
@@ -311,12 +511,26 @@
     ],
     "type": "是非",
     "course": "海洋事務之內涵與範疇",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-28T16:51:34.472Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "錯誤",
+      "sources": [
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15329263929",
+          "title": "海洋事務之內涵與範疇《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-26T04:20:43.521Z"
+    },
+    "resolved_answer": "錯誤",
+    "verification_status": "source_supported"
   }
 ]
