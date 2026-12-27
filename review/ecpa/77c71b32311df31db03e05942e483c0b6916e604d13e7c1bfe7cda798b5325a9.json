@@ -136,7 +136,12 @@
     "candidate_answer": "公平與不歧視",
     "source": "ai_unverified",
     "created_at": "2026-12-03T09:29:13.746Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2027-01-03T08:20:20.416Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   },
   {
     "id": "b8548e0c4c8e9d5d8b8b1aa4a87e6da9589a693996a763027afb05b646fa0c80",
