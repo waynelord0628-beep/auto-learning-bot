@@ -334,17 +334,31 @@
     ],
     "type": "單選",
     "course": "解碼高雄AI醫療",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "手機視訊通話畫面",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-09-23T16:01:38.587Z",
-    "review_state": "candidate_ready",
-    "verify_attempts": 1,
+    "review_state": "source_reviewed",
+    "verify_attempts": 2,
     "verify_policy": "course_first_v2",
-    "verify_after": "2026-10-27T08:41:57.791Z",
-    "verification_status": "insufficient_sources"
+    "verify_after": "2027-01-03T02:20:36.751Z",
+    "verification_status": "source_supported",
+    "service_failures": 0,
+    "source_review": {
+      "answer": "數位五官鏡影像",
+      "sources": [
+        {
+          "url": "https://nw3.kmu.edu.tw/news/%E5%8D%83%E8%90%AC%E9%86%AB%E7%99%82%E8%BB%8A%E5%8A%A9%E6%94%BB%E5%81%8F%E9%84%89%E6%9C%8D%E5%8B%99%2B%E9%AB%98%E9%86%AB%E5%A4%A7%E6%B7%B1%E5%8C%96%E9%86%AB%E7%99%82%E5%B9%B3%E6%AC%8A%E8%88%87%E4%BA%BA%E6%89%8D%E5%9F%B9%E8%82%B2/",
+          "quote": "此外，五官鏡涵蓋數位耳鏡、皮膚鏡、口腔觀察鏡、眼底鏡及裂隙燈，可將檢查結果轉換為數位影像，供遠端專科醫師判讀。"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-27T02:20:33.995Z"
+    },
+    "resolved_answer": "數位五官鏡影像"
   },
   {
     "id": "46a24a1ce1c3591c8c7a8975c23305705280e521f2538ebd379250396961f8b1",
