@@ -208,7 +208,12 @@
     "candidate_answer": "連結風險處理結果，並在適用性聲明記錄採用或排除理由",
     "source": "ai_unverified",
     "created_at": "2026-12-03T09:29:13.750Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2027-01-03T09:20:22.851Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   },
   {
     "id": "0d0c6492303654e8eea76d2a77d937b0ba5581ca3da66e8695904c2c9000e749",
