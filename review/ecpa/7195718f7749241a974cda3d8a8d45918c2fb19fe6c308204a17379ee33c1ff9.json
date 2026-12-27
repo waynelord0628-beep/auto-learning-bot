@@ -30,13 +30,31 @@
     ],
     "type": "單選",
     "course": "114年新聞及影音技能課程_平面新聞採訪及寫作實務",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "以誠相待",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-03T16:14:07.091Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2027-01-03T00:21:05.562Z",
+    "verification_status": "source_supported",
+    "service_failures": 0,
+    "source_review": {
+      "answer": "以誠相待",
+      "sources": [
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15347816553",
+          "title": "114年新聞及影音技能課程_平面新聞採訪及寫作實務《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-27T00:20:41.387Z"
+    },
+    "resolved_answer": "以誠相待"
   },
   {
     "id": "94fdf3367e57e204bb0c6c99a66a6a2d9cf9882decc00f68b2e3ba5d3bd713e9",
@@ -68,13 +86,27 @@
     ],
     "type": "單選",
     "course": "114年新聞及影音技能課程_平面新聞採訪及寫作實務",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "新聞必須有選擇與切點",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-03T16:14:07.092Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "新聞必須有選擇與切點",
+      "sources": [
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15347816553",
+          "title": "114年新聞及影音技能課程_平面新聞採訪及寫作實務《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-27T00:20:45.925Z"
+    },
+    "resolved_answer": "新聞必須有選擇與切點",
+    "verification_status": "source_supported"
   },
   {
     "id": "de418e03f66b6cbcf4114599e625ac89c3c1f67847006a5f0d569ae77f59da4c",
@@ -87,13 +119,27 @@
     ],
     "type": "單選",
     "course": "114年新聞及影音技能課程_平面新聞採訪及寫作實務",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "有錯就改",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-03T16:14:07.093Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "有錯就改",
+      "sources": [
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15347816553",
+          "title": "114年新聞及影音技能課程_平面新聞採訪及寫作實務《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-27T00:20:48.405Z"
+    },
+    "resolved_answer": "有錯就改",
+    "verification_status": "source_supported"
   },
   {
     "id": "6411224021791cf4859f4e7abb8ea1c9a066dc94c59f745ab96f2911c19cffb0",
@@ -106,13 +152,27 @@
     ],
     "type": "單選",
     "course": "114年新聞及影音技能課程_平面新聞採訪及寫作實務",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "Which",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-03T16:14:07.094Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "Which",
+      "sources": [
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15347816553",
+          "title": "114年新聞及影音技能課程_平面新聞採訪及寫作實務《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-27T00:20:50.992Z"
+    },
+    "resolved_answer": "Which",
+    "verification_status": "source_supported"
   },
   {
     "id": "4316034ad17b725d4667da614c1fd49d252b893f0467aebcae971737eb3e38e0",
@@ -125,13 +185,27 @@
     ],
     "type": "單選",
     "course": "114年新聞及影音技能課程_平面新聞採訪及寫作實務",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "地方性的報導同時具有全球意義",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-03T16:14:07.095Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "地方性的報導同時具有全球意義",
+      "sources": [
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15347816553",
+          "title": "114年新聞及影音技能課程_平面新聞採訪及寫作實務《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-27T00:20:53.553Z"
+    },
+    "resolved_answer": "地方性的報導同時具有全球意義",
+    "verification_status": "source_supported"
   },
   {
     "id": "2c74ecd09ae1bc7f7ad390124130aa159f35be29ff02dbf7418dbaba434883b2",
@@ -144,13 +218,27 @@
     ],
     "type": "單選",
     "course": "114年新聞及影音技能課程_平面新聞採訪及寫作實務",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "新聞著重事實，宣傳著重影響讀者思考",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-03T16:14:07.095Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "新聞著重事實，宣傳著重影響讀者思考",
+      "sources": [
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15347816553",
+          "title": "114年新聞及影音技能課程_平面新聞採訪及寫作實務《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-27T00:20:55.541Z"
+    },
+    "resolved_answer": "新聞著重事實，宣傳著重影響讀者思考",
+    "verification_status": "source_supported"
   },
   {
     "id": "b2f9dd1582d3dcbf4e9e5ea3da7d1254ac40e8e0ce9b71630eefe29bb68602b8",
@@ -163,13 +251,27 @@
     ],
     "type": "單選",
     "course": "114年新聞及影音技能課程_平面新聞採訪及寫作實務",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "回應讀者善意批評",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-03T16:14:07.096Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "回應讀者善意批評",
+      "sources": [
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15347816553",
+          "title": "114年新聞及影音技能課程_平面新聞採訪及寫作實務《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-27T00:20:57.608Z"
+    },
+    "resolved_answer": "回應讀者善意批評",
+    "verification_status": "source_supported"
   },
   {
     "id": "fb4a97e42f1e70ff58d563391e25c069598fee8344f728c8efd66f2a920db206",
@@ -182,12 +284,26 @@
     ],
     "type": "單選",
     "course": "114年新聞及影音技能課程_平面新聞採訪及寫作實務",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "報導當地僑務及僑社活動",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-03T16:14:07.096Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "報導當地僑務及僑社活動",
+      "sources": [
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15347816553",
+          "title": "114年新聞及影音技能課程_平面新聞採訪及寫作實務《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-27T00:20:59.194Z"
+    },
+    "resolved_answer": "報導當地僑務及僑社活動",
+    "verification_status": "source_supported"
   }
 ]
