@@ -77,7 +77,12 @@
     "candidate_answer": "天公",
     "source": "ai_unverified",
     "created_at": "2026-12-04T15:40:19.735Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2027-01-03T13:20:06.135Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   },
   {
     "id": "72954637b5bcd2297cedd8ccec854589beafa4f0b2c4695af3e558d4357d1059",
