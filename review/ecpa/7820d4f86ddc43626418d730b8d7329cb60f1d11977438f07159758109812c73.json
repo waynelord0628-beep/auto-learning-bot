@@ -53,7 +53,12 @@
     "candidate_answer": "龍門",
     "source": "ai_unverified",
     "created_at": "2026-12-04T15:40:19.734Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2027-01-03T12:21:39.134Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   },
   {
     "id": "ede55700c1bb6ae937b03803f1c8f5961f18d896aa616c6e5ac430ff5bbf9239",
