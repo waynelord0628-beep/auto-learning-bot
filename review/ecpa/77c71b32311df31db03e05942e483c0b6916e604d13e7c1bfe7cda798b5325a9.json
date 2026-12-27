@@ -160,7 +160,12 @@
     "candidate_answer": "開發、測試、部署、停用",
     "source": "ai_unverified",
     "created_at": "2026-12-03T09:29:13.748Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2027-01-03T08:20:35.701Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   },
   {
     "id": "de8e42ea529cdd2e4e197b3fda65377fefa883b9aeba221555d8042cabd18194",
