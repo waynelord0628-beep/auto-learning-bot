@@ -159692,5 +159692,30 @@
       "model": "gpt-6-luna",
       "checked_at": "2026-12-27T02:20:33.995Z"
     }
+  },
+  {
+    "question": "ISO/IEC 42001:2023 的主要定位為何？",
+    "type": "單選",
+    "options": [
+      "規範組織建立、實施、維持並持續改善人工智慧管理系統",
+      "只規定單一模型的準確率測試方法",
+      "只適用於自行開發大型語言模型的企業",
+      "提供 AI 晶片效能與能耗的測試標準"
+    ],
+    "course": "AI資安合規標準實踐與防護趨勢",
+    "answer": "規範組織建立、實施、維持並持續改善人工智慧管理系統",
+    "source": "official_source_reviewed",
+    "source_review": {
+      "answer": "規範組織建立、實施、維持並持續改善人工智慧管理系統",
+      "sources": [
+        {
+          "url": "https://www.anws.gov.tw/Epaper/EpaperDetailC004560.aspx?Cond=05b60dca-b6d2-4889-b193-20a5903b6930&KeyID=5f70487d-005a-456c-bac0-af35fec48416",
+          "quote": "前開ISO/IEC 42001:2023標準為建立、實施、維護和持續改進AI管理系統的全面要求，這個標準旨在幫助組織負責任地開發、提供或使用AI系統"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-27T10:20:23.110Z"
+    }
   }
 ]

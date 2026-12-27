@@ -274,13 +274,31 @@
     ],
     "type": "單選",
     "course": "AI資安合規標準實踐與防護趨勢",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "規範組織建立、實施、維持並持續改善人工智慧管理系統",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-03T09:29:50.032Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2027-01-03T10:20:25.931Z",
+    "verification_status": "source_supported",
+    "service_failures": 0,
+    "source_review": {
+      "answer": "規範組織建立、實施、維持並持續改善人工智慧管理系統",
+      "sources": [
+        {
+          "url": "https://www.anws.gov.tw/Epaper/EpaperDetailC004560.aspx?Cond=05b60dca-b6d2-4889-b193-20a5903b6930&KeyID=5f70487d-005a-456c-bac0-af35fec48416",
+          "quote": "前開ISO/IEC 42001:2023標準為建立、實施、維護和持續改進AI管理系統的全面要求，這個標準旨在幫助組織負責任地開發、提供或使用AI系統"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-27T10:20:23.110Z"
+    },
+    "resolved_answer": "規範組織建立、實施、維持並持續改善人工智慧管理系統"
   },
   {
     "id": "89eb2c8ae7b702bb3c425fba82c3926cf5835d08f665c527269f0ff552b1eecc",
