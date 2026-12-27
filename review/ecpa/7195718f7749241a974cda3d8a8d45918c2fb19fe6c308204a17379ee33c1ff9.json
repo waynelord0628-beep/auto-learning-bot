@@ -73,7 +73,12 @@
     "candidate_answer": "查證資料的正確定",
     "source": "ai_unverified",
     "created_at": "2026-12-03T16:14:07.092Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2027-01-03T01:20:01.991Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   },
   {
     "id": "ad3fa6cb2831a354720ce5abc9fa5d8709edd82920bca122cada1951a3324870",
