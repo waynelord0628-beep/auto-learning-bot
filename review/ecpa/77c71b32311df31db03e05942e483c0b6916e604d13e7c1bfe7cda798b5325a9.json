@@ -232,7 +232,12 @@
     "candidate_answer": "標記生成內容，以降低遭濫用的風險",
     "source": "ai_unverified",
     "created_at": "2026-12-03T09:29:13.751Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2027-01-03T09:20:40.221Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   },
   {
     "id": "a3f9aa035cf230cc06dd8574b8b82e8236530317af9084004ebfff1ef94cb9e3",
