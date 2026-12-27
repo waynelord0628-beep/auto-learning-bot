@@ -143,13 +143,31 @@
     ],
     "type": "單選",
     "course": "【老靈魂新生命：文化資產大翻轉(文史+老屋篇)】地方的心靈與權力中心-地方宗教與廟宇的基礎課",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "木雕",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-04T15:40:19.737Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2027-01-03T14:20:21.993Z",
+    "verification_status": "source_supported",
+    "service_failures": 0,
+    "source_review": {
+      "answer": "木雕",
+      "sources": [
+        {
+          "url": "https://taiwangods.moi.gov.tw/html/Cultural/3_0011.aspx?i=52",
+          "quote": "保安宮建築除了具有歷史價值外，其精緻的木雕、石刻、彩繪、泥塑、剪黏等更是精彩的建築藝術"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-27T14:20:20.054Z"
+    },
+    "resolved_answer": "木雕"
   },
   {
     "id": "b5935eb45b200ae9612fda1a2a9e16bf959de1e885491f5054200a11ed20d9fd",

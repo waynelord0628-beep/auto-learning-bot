@@ -159742,5 +159742,30 @@
       "model": "gpt-6-luna",
       "checked_at": "2026-12-27T12:20:33.312Z"
     }
+  },
+  {
+    "question": "下列哪一項屬於臺灣傳統廟宇建築工藝？",
+    "type": "單選",
+    "options": [
+      "油畫",
+      "水泥雕塑",
+      "木雕",
+      "鋼構藝術"
+    ],
+    "course": "【老靈魂新生命：文化資產大翻轉(文史+老屋篇)】地方的心靈與權力中心-地方宗教與廟宇的基礎課",
+    "answer": "木雕",
+    "source": "official_source_reviewed",
+    "source_review": {
+      "answer": "木雕",
+      "sources": [
+        {
+          "url": "https://taiwangods.moi.gov.tw/html/Cultural/3_0011.aspx?i=52",
+          "quote": "保安宮建築除了具有歷史價值外，其精緻的木雕、石刻、彩繪、泥塑、剪黏等更是精彩的建築藝術"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-27T14:20:20.054Z"
+    }
   }
 ]
