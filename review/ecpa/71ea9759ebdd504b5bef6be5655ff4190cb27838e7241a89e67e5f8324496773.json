@@ -275,17 +275,31 @@
     ],
     "type": "單選",
     "course": "解碼高雄AI醫療",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "跨平台數據與智能註記",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-09-23T16:00:31.251Z",
-    "review_state": "candidate_ready",
-    "verify_attempts": 1,
+    "review_state": "source_reviewed",
+    "verify_attempts": 2,
     "verify_policy": "course_first_v2",
-    "verify_after": "2026-10-27T08:41:57.777Z",
-    "verification_status": "insufficient_sources"
+    "verify_after": "2027-01-03T01:21:21.818Z",
+    "verification_status": "source_supported",
+    "service_failures": 0,
+    "source_review": {
+      "answer": "跨平台數據與智能註記",
+      "sources": [
+        {
+          "url": "https://smartcity.kcg.gov.tw/cp.aspx?n=A2FBFAD8865A7F12&s=20F9E76FD512B50D",
+          "quote": "透過跨平台數據介接與智能註記，大幅縮短病患等候時間。"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-27T01:21:19.615Z"
+    },
+    "resolved_answer": "跨平台數據與智能註記"
   },
   {
     "id": "21046e95217e4c7f0a81fb33e3f021828b9f7bbb2d8465710c6dc07de885fa04",

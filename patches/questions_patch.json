@@ -159642,5 +159642,30 @@
       "model": null,
       "checked_at": "2026-12-27T00:20:59.194Z"
     }
+  },
+  {
+    "question": "小港醫院為了縮短病患候診時間、優化就醫流程，針對復康巴士採取了什麼核心技術整合？",
+    "type": "單選",
+    "options": [
+      "自動駕駛導航與車牌辨識系統",
+      "跨平台數據與智能註記",
+      "全國交通卡(悠遊卡)金流介接",
+      "醫院大門口無障礙坡道語音提示"
+    ],
+    "course": "解碼高雄AI醫療",
+    "answer": "跨平台數據與智能註記",
+    "source": "official_source_reviewed",
+    "source_review": {
+      "answer": "跨平台數據與智能註記",
+      "sources": [
+        {
+          "url": "https://smartcity.kcg.gov.tw/cp.aspx?n=A2FBFAD8865A7F12&s=20F9E76FD512B50D",
+          "quote": "透過跨平台數據介接與智能註記，大幅縮短病患等候時間。"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-27T01:21:19.615Z"
+    }
   }
 ]
