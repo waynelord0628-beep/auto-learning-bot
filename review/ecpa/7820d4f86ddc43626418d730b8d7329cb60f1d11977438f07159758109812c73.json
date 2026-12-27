@@ -10,13 +10,31 @@
     ],
     "type": "單選",
     "course": "【老靈魂新生命：文化資產大翻轉(文史+老屋篇)】地方的心靈與權力中心-地方宗教與廟宇的基礎課",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "地方居民的精神寄託與信仰中心",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-04T15:40:19.733Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2027-01-03T12:20:55.705Z",
+    "verification_status": "source_supported",
+    "service_failures": 0,
+    "source_review": {
+      "answer": "地方居民的精神寄託與信仰中心",
+      "sources": [
+        {
+          "url": "https://culture.tycg.gov.tw/News_Content.aspx?n=11230&s=1367755",
+          "quote": "自古以來，廟宇不僅是民眾心靈的寄託之所，亦是地方凝聚力與文化傳承的核心"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-27T12:20:33.312Z"
+    },
+    "resolved_answer": "地方居民的精神寄託與信仰中心"
   },
   {
     "id": "84e0c26c6b54ebb5c494bc6eceb6f4620dadeccc0d94979037309c62425440fa",

@@ -159717,5 +159717,30 @@
       "model": "gpt-6-luna",
       "checked_at": "2026-12-27T10:20:23.110Z"
     }
+  },
+  {
+    "question": "臺灣廟宇最重要的核心功能之一為何？",
+    "type": "單選",
+    "options": [
+      "信眾商品販售中心",
+      "地方居民的精神寄託與信仰中心",
+      "政府宣講行政中心",
+      "民眾休閒娛樂中心"
+    ],
+    "course": "【老靈魂新生命：文化資產大翻轉(文史+老屋篇)】地方的心靈與權力中心-地方宗教與廟宇的基礎課",
+    "answer": "地方居民的精神寄託與信仰中心",
+    "source": "official_source_reviewed",
+    "source_review": {
+      "answer": "地方居民的精神寄託與信仰中心",
+      "sources": [
+        {
+          "url": "https://culture.tycg.gov.tw/News_Content.aspx?n=11230&s=1367755",
+          "quote": "自古以來，廟宇不僅是民眾心靈的寄託之所，亦是地方凝聚力與文化傳承的核心"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-27T12:20:33.312Z"
+    }
   }
 ]
