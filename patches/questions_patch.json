@@ -159956,5 +159956,30 @@
       "model": null,
       "checked_at": "2026-12-28T00:21:39.335Z"
     }
+  },
+  {
+    "question": "公務人員應盡之義務，大致包括基本應盡之義務，保持品德廉潔之義務，不為一定行為之義務，以及應行迴避之義務，有關基本義務之敘述，下列何者屬「忠實職務」之內涵？",
+    "type": "單選",
+    "options": [
+      "謹慎勤勉不得有損名譽之行為",
+      "無雙重國籍遵守誓言忠心執行職務",
+      "絕對保守政府機關之機密",
+      "不收受餽贈不參加與職務有利害關係之飲宴"
+    ],
+    "course": "公務人員行政責任與權利義務",
+    "answer": "無雙重國籍遵守誓言忠心執行職務",
+    "source": "official_source_reviewed",
+    "source_review": {
+      "answer": "無雙重國籍遵守誓言忠心執行職務",
+      "sources": [
+        {
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?kw=&pcode=S0020038",
+          "quote": "公務員應恪守誓言，忠心努力，依法律、命令所定執行其職務。"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-28T03:20:07.479Z"
+    }
   }
 ]

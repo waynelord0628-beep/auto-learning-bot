@@ -85,15 +85,33 @@
     ],
     "type": "單選",
     "course": "公務人員行政責任與權利義務",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
     "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-01T22:45:28.321Z",
-    "review_state": "awaiting_evidence",
+    "review_state": "source_reviewed",
     "retry_count": 3,
-    "retry_after": "2026-11-09T05:19:42.508Z"
+    "retry_after": "2026-11-09T05:19:42.508Z",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2027-01-04T03:20:17.567Z",
+    "verification_status": "source_supported",
+    "service_failures": 0,
+    "source_review": {
+      "answer": "無雙重國籍遵守誓言忠心執行職務",
+      "sources": [
+        {
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?kw=&pcode=S0020038",
+          "quote": "公務員應恪守誓言，忠心努力，依法律、命令所定執行其職務。"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-28T03:20:07.479Z"
+    },
+    "resolved_answer": "無雙重國籍遵守誓言忠心執行職務"
   },
   {
     "id": "fec6a4f296bb60130566ed71edc5f500f352cc405ada5fde3c2e8af92556d45e",
