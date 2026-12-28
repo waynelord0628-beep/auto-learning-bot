@@ -262,7 +262,12 @@
     "created_at": "2026-11-01T22:45:28.326Z",
     "review_state": "awaiting_evidence",
     "retry_count": 3,
-    "retry_after": "2026-11-09T05:19:42.508Z"
+    "retry_after": "2026-11-09T05:19:42.508Z",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2027-01-04T05:20:18.800Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   },
   {
     "id": "03cd6b5b22298b8d7bd690ff72456eba2e012193d5f8e1ed6b03d79f450f5a1e",
