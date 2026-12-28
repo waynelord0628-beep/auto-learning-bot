@@ -65,13 +65,31 @@
     ],
     "type": "是非",
     "course": "都會型社區營造案例分享-南機場社區",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-29T22:17:03.326Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2027-01-04T10:21:59.434Z",
+    "verification_status": "source_supported",
+    "service_failures": 0,
+    "source_review": {
+      "answer": "錯誤",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2026/02/ee_094266476.html",
+          "title": "「都會型社區營造案例分享-南機場社區」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-28T10:21:55.468Z"
+    },
+    "resolved_answer": "錯誤"
   },
   {
     "id": "385ae4245f0d1ff18298e69a88f4177e81bcb29df4cf7f25d29661c2bb265951",
@@ -82,13 +100,27 @@
     ],
     "type": "是非",
     "course": "都會型社區營造案例分享-南機場社區",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-29T22:17:03.326Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2026/02/ee_094266476.html",
+          "title": "「都會型社區營造案例分享-南機場社區」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-28T10:21:55.949Z"
+    },
+    "resolved_answer": "正確",
+    "verification_status": "source_supported"
   },
   {
     "id": "e5eb760e7a3f85fc10aceb5a95f38fcebb69e4d920cb4ca25321cf2f85d12c2a",
@@ -156,13 +188,27 @@
     ],
     "type": "是非",
     "course": "都會型社區營造案例分享-南機場社區",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-29T22:17:03.331Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2026/02/ee_094266476.html",
+          "title": "「都會型社區營造案例分享-南機場社區」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-28T10:21:56.410Z"
+    },
+    "resolved_answer": "正確",
+    "verification_status": "source_supported"
   },
   {
     "id": "e525b884db4398ea8810dd28a945b95290eb946ebfc881d582c57f837ea974b5",
@@ -270,13 +316,27 @@
     ],
     "type": "單選",
     "course": "都會型社區營造案例分享-南機場社區",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
     "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-29T22:17:46.983Z",
-    "review_state": "awaiting_candidate"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "賣場將物資直送到各里。",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2026/02/ee_094266476.html",
+          "title": "「都會型社區營造案例分享-南機場社區」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-28T10:21:56.892Z"
+    },
+    "resolved_answer": "賣場將物資直送到各里。",
+    "verification_status": "source_supported"
   },
   {
     "id": "8d5ff6fd6c6ff967d893f69ceab4f057952cf3e3590a9bae6fadd75741e3c0cd",
@@ -287,13 +347,27 @@
     ],
     "type": "是非",
     "course": "都會型社區營造案例分享-南機場社區",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-29T22:18:22.859Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2026/02/ee_094266476.html",
+          "title": "「都會型社區營造案例分享-南機場社區」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-28T10:21:57.391Z"
+    },
+    "resolved_answer": "正確",
+    "verification_status": "source_supported"
   },
   {
     "id": "7deedca14dac0712fcb492d665b899a9bb19549c84a869e2c1b95dc74975a34b",
