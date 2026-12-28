@@ -286,7 +286,12 @@
     "candidate_answer": "保險年金",
     "source": "ai_unverified",
     "created_at": "2026-11-01T22:45:54.597Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2027-01-04T05:20:39.730Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   },
   {
     "id": "b366ad7cb345fa7015d4e7acd0d9876f813741d159efcdeb766b3f627e0b5dab",
