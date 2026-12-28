@@ -310,7 +310,12 @@
     "candidate_answer": "職位分類制",
     "source": "ai_unverified",
     "created_at": "2026-11-01T22:45:54.598Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2027-01-04T05:21:02.022Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   },
   {
     "id": "701b7a791bc93def6b44cc17e5a1b9eee69bb064b76124f06af55b2e94d06300",
