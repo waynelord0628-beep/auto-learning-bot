@@ -382,6 +382,11 @@
     "candidate_answer": "112年7月1日以後初次銓敘審定且無原制度可採計年資人員",
     "source": "ai_unverified",
     "created_at": "2026-11-01T22:46:26.033Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2027-01-04T10:21:43.615Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   }
 ]
