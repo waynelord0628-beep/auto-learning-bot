@@ -603,10 +603,10 @@
     "source": "ai_unverified",
     "created_at": "2026-10-18T04:30:14.235Z",
     "review_state": "candidate_ready",
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "verify_policy": "course_first_v2",
-    "verify_after": "2026-10-27T08:41:27.952Z",
-    "verification_status": "existing_answer_confirmed",
+    "verify_after": "2027-01-04T15:20:57.261Z",
+    "verification_status": "insufficient_sources",
     "resolved_answer": "六親等的表姐弟",
     "source_review": {
       "answer": "六親等的表姐弟",
@@ -636,7 +636,8 @@
       "identity_check": "exact_question_and_options_ignoring_terminal_chinese_period_v1"
     },
     "retry_count": 1,
-    "retry_after": "2026-10-24T21:19:43.311Z"
+    "retry_after": "2026-10-24T21:19:43.311Z",
+    "service_failures": 0
   },
   {
     "id": "82acbe89fea836c071995f957a556f75bf3c73a511dea812be202b0ad1a8841a",
