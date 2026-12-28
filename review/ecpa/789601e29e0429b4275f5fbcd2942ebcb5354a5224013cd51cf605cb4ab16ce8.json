@@ -14,7 +14,12 @@
     "candidate_answer": "正確",
     "source": "ai_unverified",
     "created_at": "2026-12-04T01:34:34.636Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2027-01-04T00:21:42.804Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   },
   {
     "id": "d7d0fce12aef98070ce479781b733a0ea8092a62330e2a10e8f4ad6d6d84783c",
@@ -25,13 +30,31 @@
     ],
     "type": "是非",
     "course": "《兩公約人權故事集Ⅲ》案例分析：細心聆聽，誠心關懷，用心協助",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-04T01:34:34.638Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15347359629",
+          "title": "《兩公約人權故事集Ⅲ》案例分析：細心聆聽，誠心關懷，用心協助《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        },
+        {
+          "url": "https://www.peigogo.com/2025/05/ee_0412160126.html",
+          "title": "「《兩公約人權故事集Ⅲ》案例分析：細心聆聽，誠心關懷，用心協助」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-28T00:21:34.219Z"
+    },
+    "resolved_answer": "正確",
+    "verification_status": "source_supported"
   },
   {
     "id": "20417f962ae0609a2d209b1c31dbfd7587e39c100edf4b5ff63f07ad53db81ac",
@@ -42,13 +65,31 @@
     ],
     "type": "是非",
     "course": "《兩公約人權故事集Ⅲ》案例分析：細心聆聽，誠心關懷，用心協助",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-04T01:34:34.640Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15347359629",
+          "title": "《兩公約人權故事集Ⅲ》案例分析：細心聆聽，誠心關懷，用心協助《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        },
+        {
+          "url": "https://www.peigogo.com/2025/05/ee_0412160126.html",
+          "title": "「《兩公約人權故事集Ⅲ》案例分析：細心聆聽，誠心關懷，用心協助」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-28T00:21:35.236Z"
+    },
+    "resolved_answer": "正確",
+    "verification_status": "source_supported"
   },
   {
     "id": "4422ebcfed0f3ea1b4b908459444515adb4b87c7e1abdddec17c5245f390c3a7",
@@ -59,13 +100,31 @@
     ],
     "type": "是非",
     "course": "《兩公約人權故事集Ⅲ》案例分析：細心聆聽，誠心關懷，用心協助",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-04T01:34:34.641Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15347359629",
+          "title": "《兩公約人權故事集Ⅲ》案例分析：細心聆聽，誠心關懷，用心協助《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        },
+        {
+          "url": "https://www.peigogo.com/2025/05/ee_0412160126.html",
+          "title": "「《兩公約人權故事集Ⅲ》案例分析：細心聆聽，誠心關懷，用心協助」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-28T00:21:35.910Z"
+    },
+    "resolved_answer": "正確",
+    "verification_status": "source_supported"
   },
   {
     "id": "66a2638ec64a9a5a6ecc5970fe439b3013a368f37fe75cf916c717621cc1204a",
@@ -76,13 +135,31 @@
     ],
     "type": "是非",
     "course": "《兩公約人權故事集Ⅲ》案例分析：細心聆聽，誠心關懷，用心協助",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-04T01:34:34.642Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15347359629",
+          "title": "《兩公約人權故事集Ⅲ》案例分析：細心聆聽，誠心關懷，用心協助《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        },
+        {
+          "url": "https://www.peigogo.com/2025/05/ee_0412160126.html",
+          "title": "「《兩公約人權故事集Ⅲ》案例分析：細心聆聽，誠心關懷，用心協助」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-28T00:21:36.892Z"
+    },
+    "resolved_answer": "正確",
+    "verification_status": "source_supported"
   },
   {
     "id": "129cbef2c2a8c428b4118c4ab962b3b4725952f92a09da0cdbde222a17e8b9a3",
@@ -93,13 +170,31 @@
     ],
     "type": "是非",
     "course": "《兩公約人權故事集Ⅲ》案例分析：細心聆聽，誠心關懷，用心協助",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-04T01:34:34.643Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15347359629",
+          "title": "《兩公約人權故事集Ⅲ》案例分析：細心聆聽，誠心關懷，用心協助《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        },
+        {
+          "url": "https://www.peigogo.com/2025/05/ee_0412160126.html",
+          "title": "「《兩公約人權故事集Ⅲ》案例分析：細心聆聽，誠心關懷，用心協助」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-28T00:21:37.718Z"
+    },
+    "resolved_answer": "正確",
+    "verification_status": "source_supported"
   },
   {
     "id": "a7ce6f1e810e2cf3d086329c655de02e76e3b3fe63ad6336105cc783e25fb33d",
@@ -110,13 +205,31 @@
     ],
     "type": "是非",
     "course": "《兩公約人權故事集Ⅲ》案例分析：細心聆聽，誠心關懷，用心協助",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-04T01:34:34.644Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15347359629",
+          "title": "《兩公約人權故事集Ⅲ》案例分析：細心聆聽，誠心關懷，用心協助《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        },
+        {
+          "url": "https://www.peigogo.com/2025/05/ee_0412160126.html",
+          "title": "「《兩公約人權故事集Ⅲ》案例分析：細心聆聽，誠心關懷，用心協助」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-28T00:21:38.580Z"
+    },
+    "resolved_answer": "正確",
+    "verification_status": "source_supported"
   },
   {
     "id": "087a25f155e1575807a358d167bfc573f9d1099f72b90299653c73a74c8f4690",
@@ -127,13 +240,31 @@
     ],
     "type": "是非",
     "course": "《兩公約人權故事集Ⅲ》案例分析：細心聆聽，誠心關懷，用心協助",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "錯誤",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-04T01:34:34.644Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "錯誤",
+      "sources": [
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15347359629",
+          "title": "《兩公約人權故事集Ⅲ》案例分析：細心聆聽，誠心關懷，用心協助《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        },
+        {
+          "url": "https://www.peigogo.com/2025/05/ee_0412160126.html",
+          "title": "「《兩公約人權故事集Ⅲ》案例分析：細心聆聽，誠心關懷，用心協助」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-28T00:21:39.335Z"
+    },
+    "resolved_answer": "錯誤",
+    "verification_status": "source_supported"
   },
   {
     "id": "d242fb941ac5ebf5a86679fca2cfe265f21afb77ed3f58b6fb222bd68779beb4",
