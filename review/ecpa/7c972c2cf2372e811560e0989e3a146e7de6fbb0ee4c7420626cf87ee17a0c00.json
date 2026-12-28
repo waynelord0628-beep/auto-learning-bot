@@ -479,19 +479,33 @@
     ],
     "type": "單選",
     "course": "行政程序法與案例解析",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "乙君不服行政機關之決定者，得於10日內提請上級機關覆決。",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-10-17T13:02:34.832Z",
-    "review_state": "candidate_ready",
-    "verify_attempts": 1,
+    "review_state": "source_reviewed_existing",
+    "verify_attempts": 2,
     "verify_policy": "course_first_v2",
-    "verify_after": "2026-10-27T08:41:55.333Z",
-    "verification_status": "insufficient_sources",
+    "verify_after": "2027-01-04T14:20:39.935Z",
+    "verification_status": "existing_answer_confirmed",
     "retry_count": 1,
-    "retry_after": "2026-10-24T21:19:43.311Z"
+    "retry_after": "2026-10-24T21:19:43.311Z",
+    "service_failures": 0,
+    "source_review": {
+      "answer": "乙君不服行政機關之決定者，得於10日內提請上級機關覆決。",
+      "sources": [
+        {
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=A0030055",
+          "quote": "不服行政機關之駁回決定者，得於五日內提請上級機關覆決，受理機關除有正當理由外，應於十日內為適當之處置。"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-28T14:20:37.323Z"
+    },
+    "resolved_answer": "乙君不服行政機關之決定者，得於10日內提請上級機關覆決。"
   },
   {
     "id": "23550fa2ac8b26e19b5f11f434c42ae86e606d50402ea92673192d702de785bc",
