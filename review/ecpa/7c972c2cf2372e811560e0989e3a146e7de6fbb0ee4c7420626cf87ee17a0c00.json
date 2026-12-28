@@ -389,12 +389,13 @@
     "source": "ai_unverified",
     "created_at": "2026-10-17T13:02:03.653Z",
     "review_state": "candidate_ready",
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "verify_policy": "course_first_v2",
-    "verify_after": "2026-10-27T08:41:55.318Z",
+    "verify_after": "2027-01-04T13:21:26.879Z",
     "verification_status": "insufficient_sources",
     "retry_count": 1,
-    "retry_after": "2026-10-24T21:19:43.311Z"
+    "retry_after": "2026-10-24T21:19:43.311Z",
+    "service_failures": 0
   },
   {
     "id": "c845138763899c9fbab1b8531eef204e8e49df1e41618e1c82318434f00c0386",
