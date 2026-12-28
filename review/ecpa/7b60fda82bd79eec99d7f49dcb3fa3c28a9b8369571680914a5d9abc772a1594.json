@@ -358,7 +358,12 @@
     "candidate_answer": "公務員不得經營商業之規定",
     "source": "ai_unverified",
     "created_at": "2026-11-01T22:46:26.032Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2027-01-04T10:21:21.708Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   },
   {
     "id": "024478afd9d4b06c054ffb5bc3e7eaf9a44a189ef957ab6ed60e07bc501ae307",
