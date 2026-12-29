@@ -657,12 +657,13 @@
     "source": "ai_unverified",
     "created_at": "2026-10-18T04:30:14.239Z",
     "review_state": "candidate_ready",
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "verify_policy": "course_first_v2",
-    "verify_after": "2026-10-27T08:41:55.362Z",
+    "verify_after": "2027-01-05T00:20:30.746Z",
     "verification_status": "insufficient_sources",
     "retry_count": 1,
-    "retry_after": "2026-10-24T21:19:43.311Z"
+    "retry_after": "2026-10-24T21:19:43.311Z",
+    "service_failures": 0
   },
   {
     "id": "16d375c5ba404b59671a89055959d3ff69699e3f91d8ba604b78e6073fb36624",
