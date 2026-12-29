@@ -120,13 +120,31 @@
     ],
     "type": "單選",
     "course": "【週日閱讀科學大師】毋恃敵之不來，恃吾有以待之－耐震防災技術面面觀",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "板塊受力擠壓累積能量達到極限後斷裂釋放，會引發地表震動",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-26T07:47:09.562Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2027-01-05T14:21:21.613Z",
+    "verification_status": "source_supported",
+    "service_failures": 0,
+    "source_review": {
+      "answer": "板塊受力擠壓累積能量達到極限後斷裂釋放，會引發地表震動",
+      "sources": [
+        {
+          "url": "https://pweb.cwa.gov.tw/PopularScience/ec/ec_12.html",
+          "quote": "當變形能量累積超過岩石本身的彈性限度時，就會從最脆弱的一個點開始，產生斷裂、滑動，形成斷層。而這股長期累積下來的能量，在斷裂瞬間會以地震波的方式向四面八方傳遞出去，造成地表的晃動，即為我們所感受到的地震。"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-29T14:20:48.314Z"
+    },
+    "resolved_answer": "板塊受力擠壓累積能量達到極限後斷裂釋放，會引發地表震動"
   },
   {
     "id": "4ea183ce835c075a2afa8b56b6d1fa4a63cc5ffb802b7a4266f2d81193eeee50",
