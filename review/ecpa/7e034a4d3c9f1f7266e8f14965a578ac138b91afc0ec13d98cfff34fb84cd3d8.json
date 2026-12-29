@@ -116,12 +116,30 @@
     ],
     "type": "單選",
     "course": "政策力-原住民族轉型正義",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "強化部落主體性，讓部落能參與國有森林自然資源永續利用的決策。",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-03T07:21:13.156Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2027-01-05T01:20:24.341Z",
+    "verification_status": "source_supported",
+    "service_failures": 0,
+    "source_review": {
+      "answer": "強化部落主體性，讓部落能參與國有森林自然資源永續利用的決策。",
+      "sources": [
+        {
+          "url": "https://www.forest.gov.tw/news/0066153",
+          "quote": "將原住民對自然資源利用的決策權納入共管會，由原住民族部落或團體依照傳統文化及需求，凝聚族人自然資源管理利用的想法來發起，與林管處籌組共管會"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-29T01:20:15.704Z"
+    },
+    "resolved_answer": "強化部落主體性，讓部落能參與國有森林自然資源永續利用的決策。"
   }
 ]
