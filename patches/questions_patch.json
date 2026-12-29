@@ -160123,5 +160123,53 @@
       "model": "gpt-6-luna",
       "checked_at": "2026-12-29T01:20:15.704Z"
     }
+  },
+  {
+    "question": "托育人員執行業務時，若發現有孩子被不當對待，應如何處理？",
+    "type": "單選",
+    "options": [
+      "知悉後24小時內向各縣市社政單位通報",
+      "對兒童是否受虐有疑慮，可直接洽詢各縣市社會局或家庭暴力暨性侵害防治中心",
+      "應配合社工調查，並提供相關資料",
+      "以上皆是"
+    ],
+    "course": "兒童權利公約及福利政策法規",
+    "answer": "以上皆是",
+    "source": "course_answer_page",
+    "source_review": {
+      "answer": "以上皆是",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/03/ee_160.html",
+          "title": "「兒童權利公約及福利政策法規」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-29T05:19:54.094Z"
+    }
+  },
+  {
+    "question": "家庭是兒童最重要的生長環境，最能提供兒童愛與瞭解，所以兒童有權在家庭中成長，且兒童有不與父母分離的權利，這是家庭成長權。",
+    "type": "是非",
+    "options": [
+      "正確",
+      "錯誤"
+    ],
+    "course": "兒童權利公約及福利政策法規",
+    "answer": "正確",
+    "source": "course_answer_page",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/03/ee_160.html",
+          "title": "「兒童權利公約及福利政策法規」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-29T05:19:54.850Z"
+    }
   }
 ]
