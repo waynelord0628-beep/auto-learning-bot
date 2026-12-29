@@ -56,13 +56,31 @@
     ],
     "type": "單選",
     "course": "中華民國體育運動總會_115年度數位課程_運動場域反霸凌",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "24 小時內",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-11T08:31:09.827Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2027-01-05T09:21:08.673Z",
+    "verification_status": "source_supported",
+    "service_failures": 0,
+    "source_review": {
+      "answer": "24 小時內",
+      "sources": [
+        {
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=H0020081",
+          "quote": "前項通報至遲不得超過二十四小時，並應視事件情節，另依兒童及少年福利與權益保障法等相關規定，向直轄市、縣（市）社政主管機關進行通報。"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-29T09:21:05.811Z"
+    },
+    "resolved_answer": "24 小時內"
   },
   {
     "id": "c09c926660dbd7b6d20becce4cdc0f0309bd86600a2904910dc7180112704841",

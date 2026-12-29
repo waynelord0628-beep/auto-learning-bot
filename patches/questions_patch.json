@@ -160937,5 +160937,30 @@
       "model": null,
       "checked_at": "2026-12-29T08:21:46.089Z"
     }
+  },
+  {
+    "question": "依據《校園霸凌防制準則》規定，教練在發現或知悉疑似霸凌事件時，最遲應在多少時間內向學校進行通報？",
+    "type": "單選",
+    "options": [
+      "12 小時內",
+      "48 小時內",
+      "24 小時內",
+      "72 小時內"
+    ],
+    "course": "中華民國體育運動總會_115年度數位課程_運動場域反霸凌",
+    "answer": "24 小時內",
+    "source": "official_source_reviewed",
+    "source_review": {
+      "answer": "24 小時內",
+      "sources": [
+        {
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=H0020081",
+          "quote": "前項通報至遲不得超過二十四小時，並應視事件情節，另依兒童及少年福利與權益保障法等相關規定，向直轄市、縣（市）社政主管機關進行通報。"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-29T09:21:05.811Z"
+    }
   }
 ]
