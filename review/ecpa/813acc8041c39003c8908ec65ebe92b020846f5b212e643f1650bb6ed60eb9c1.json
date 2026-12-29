@@ -8,13 +8,31 @@
     ],
     "type": "是非",
     "course": "海洋法政",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-25T20:11:37.886Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2027-01-05T08:21:50.919Z",
+    "verification_status": "source_supported",
+    "service_failures": 0,
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15347161757",
+          "title": "海洋法政《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-29T08:21:22.303Z"
+    },
+    "resolved_answer": "正確"
   },
   {
     "id": "a111c9622971e1e4dbfb93f92383c500624ebc142d8bb4a3cde0ba6b4d77c60e",
@@ -25,13 +43,27 @@
     ],
     "type": "是非",
     "course": "海洋法政",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-25T20:11:37.888Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15347161757",
+          "title": "海洋法政《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-29T08:21:23.547Z"
+    },
+    "resolved_answer": "正確",
+    "verification_status": "source_supported"
   },
   {
     "id": "7358d70ec26d9a988d89bf39bfad2c887aaa18715b6c7cd65b192a8b654fad57",
@@ -42,13 +74,27 @@
     ],
     "type": "是非",
     "course": "海洋法政",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-25T20:11:37.889Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15347161757",
+          "title": "海洋法政《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-29T08:21:24.839Z"
+    },
+    "resolved_answer": "正確",
+    "verification_status": "source_supported"
   },
   {
     "id": "a913a9693564d50e924b9c6793103d4681240dba05cc98c807fd491d39ca857d",
@@ -61,13 +107,27 @@
     ],
     "type": "單選",
     "course": "海洋法政",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "500公尺",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-25T20:11:37.891Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "500公尺",
+      "sources": [
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15347161757",
+          "title": "海洋法政《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-29T08:21:26.096Z"
+    },
+    "resolved_answer": "500公尺",
+    "verification_status": "source_supported"
   },
   {
     "id": "c42781286d53e204122ab770e9148997501d4e424175884f50bd8734c0c9a751",
@@ -80,13 +140,27 @@
     ],
     "type": "單選",
     "course": "海洋法政",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "24浬",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-25T20:11:37.892Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "24浬",
+      "sources": [
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15347161757",
+          "title": "海洋法政《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-29T08:21:27.308Z"
+    },
+    "resolved_answer": "24浬",
+    "verification_status": "source_supported"
   },
   {
     "id": "859377ab90399515486ae2c0c281c3347bd265404b75077926efe9751f34ad2e",
@@ -97,13 +171,27 @@
     ],
     "type": "是非",
     "course": "海洋法政",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-25T20:11:37.893Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15347161757",
+          "title": "海洋法政《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-29T08:21:29.523Z"
+    },
+    "resolved_answer": "正確",
+    "verification_status": "source_supported"
   },
   {
     "id": "742cf70e8284dbef9e0eaebb5265d60d9034f8ac961d6eaae9f1fe689a210418",
@@ -114,13 +202,27 @@
     ],
     "type": "是非",
     "course": "海洋法政",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-25T20:11:37.894Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15347161757",
+          "title": "海洋法政《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-29T08:21:31.789Z"
+    },
+    "resolved_answer": "正確",
+    "verification_status": "source_supported"
   },
   {
     "id": "d6593a8b4ff839c9ea2c2b0f90ed423afe5e3c0816f4e4ddc3fa65c244ee355b",
@@ -131,13 +233,27 @@
     ],
     "type": "是非",
     "course": "海洋法政",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-25T20:11:37.895Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15347161757",
+          "title": "海洋法政《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-29T08:21:34.110Z"
+    },
+    "resolved_answer": "正確",
+    "verification_status": "source_supported"
   },
   {
     "id": "e4058b66ba07dfdd8188dcefabe8e478439cbfc2e7d2e2301c1b0aa52f08d8d6",
@@ -150,13 +266,27 @@
     ],
     "type": "單選",
     "course": "海洋法政",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "200浬",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-25T20:11:37.895Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "200浬",
+      "sources": [
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15347161757",
+          "title": "海洋法政《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-29T08:21:36.414Z"
+    },
+    "resolved_answer": "200浬",
+    "verification_status": "source_supported"
   },
   {
     "id": "d7c21af403215ea6772a3d786d28f25ba738b1ee6a49f47604409f0a216f3d78",
@@ -187,13 +317,27 @@
     ],
     "type": "是非",
     "course": "海洋法政",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-25T20:12:16.410Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15347161757",
+          "title": "海洋法政《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-29T08:21:37.705Z"
+    },
+    "resolved_answer": "正確",
+    "verification_status": "source_supported"
   },
   {
     "id": "6fd969e9294c8546aafd2840418218b48e5430f872e68c11d2d594006da0eb49",
@@ -204,13 +348,27 @@
     ],
     "type": "是非",
     "course": "海洋法政",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "錯誤",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-25T20:12:16.411Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "錯誤",
+      "sources": [
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15347161757",
+          "title": "海洋法政《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-29T08:21:39.543Z"
+    },
+    "resolved_answer": "錯誤",
+    "verification_status": "source_supported"
   },
   {
     "id": "a2be09bed26492ff02de9fcd0467d27e0c577bf9058844c7cc7a639c483daa6e",
@@ -221,13 +379,27 @@
     ],
     "type": "是非",
     "course": "海洋法政",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-25T20:12:16.413Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15347161757",
+          "title": "海洋法政《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-29T08:21:41.385Z"
+    },
+    "resolved_answer": "正確",
+    "verification_status": "source_supported"
   },
   {
     "id": "ad0c495099a44d92a263524e1c6ed62d7a836d614eb15cda5d1f087d79c00200",
@@ -240,13 +412,27 @@
     ],
     "type": "單選",
     "course": "海洋法政",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "安平級巡防艦",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-25T20:12:47.945Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "安平級巡防艦",
+      "sources": [
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15347161757",
+          "title": "海洋法政《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-29T08:21:42.636Z"
+    },
+    "resolved_answer": "安平級巡防艦",
+    "verification_status": "source_supported"
   },
   {
     "id": "b9ac06a37cfed668cc1630f8776277619706fe0c053d571a38bd584bef364862",
@@ -257,13 +443,27 @@
     ],
     "type": "是非",
     "course": "海洋法政",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-25T20:12:47.945Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15347161757",
+          "title": "海洋法政《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-29T08:21:44.226Z"
+    },
+    "resolved_answer": "正確",
+    "verification_status": "source_supported"
   },
   {
     "id": "925ff7f3da8bf0782593120d2946148b58babcd948ab1139e8cbb8e95c3317ed",
@@ -276,13 +476,27 @@
     ],
     "type": "單選",
     "course": "海洋法政",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "12浬",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-25T20:12:47.946Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "12浬",
+      "sources": [
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15347161757",
+          "title": "海洋法政《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-29T08:21:44.564Z"
+    },
+    "resolved_answer": "12浬",
+    "verification_status": "source_supported"
   },
   {
     "id": "ce75b65fcdcb946937886ff5c4835cfba43827753210a4d4faa220c531acd909",
@@ -293,12 +507,26 @@
     ],
     "type": "是非",
     "course": "海洋法政",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-25T20:12:47.946Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://roddayeye.pixnet.net/blog/posts/15347161757",
+          "title": "海洋法政《解答》 | 永無止盡的學習路 | 生活綜合分享 | 痞客邦 | PIXNET"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2026-12-29T08:21:46.089Z"
+    },
+    "resolved_answer": "正確",
+    "verification_status": "source_supported"
   }
 ]
