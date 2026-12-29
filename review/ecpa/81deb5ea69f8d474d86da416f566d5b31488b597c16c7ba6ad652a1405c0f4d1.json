@@ -235,6 +235,11 @@
     "candidate_answer": "依照事前規劃的書面課表，全隊一視同仁進行符合運動科學的體能訓練",
     "source": "ai_unverified",
     "created_at": "2026-12-11T08:31:09.838Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2027-01-05T12:20:02.134Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   }
 ]
