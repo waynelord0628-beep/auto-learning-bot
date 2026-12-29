@@ -160987,5 +160987,30 @@
       "model": "gpt-6-luna",
       "checked_at": "2026-12-29T14:20:48.314Z"
     }
+  },
+  {
+    "question": "地震發生時，民眾通常會先感受到上下晃動，隨後才出現左右搖晃，這是因為哪一種地震波傳播速度最快、最先抵達？",
+    "type": "單選",
+    "options": [
+      "S波（剪力波/橫波）",
+      "表面波",
+      "P波（壓力波/縱波）",
+      "聲波"
+    ],
+    "course": "【週日閱讀科學大師】毋恃敵之不來，恃吾有以待之－耐震防災技術面面觀",
+    "answer": "P波（壓力波/縱波）",
+    "source": "official_source_reviewed",
+    "source_review": {
+      "answer": "P波（壓力波/縱波）",
+      "sources": [
+        {
+          "url": "https://edu.cwa.gov.tw/PopularScience/ec/ec_19.html",
+          "quote": "地表所感受到的振動應該是先由 P 波引起的短週期上下振動，隨後為由 S 波引起的短週期水平振動"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-29T15:20:30.417Z"
+    }
   }
 ]

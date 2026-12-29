@@ -205,13 +205,31 @@
     ],
     "type": "單選",
     "course": "【週日閱讀科學大師】毋恃敵之不來，恃吾有以待之－耐震防災技術面面觀",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "P波（壓力波/縱波）",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-26T07:47:09.564Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2027-01-05T15:20:32.440Z",
+    "verification_status": "source_supported",
+    "service_failures": 0,
+    "source_review": {
+      "answer": "P波（壓力波/縱波）",
+      "sources": [
+        {
+          "url": "https://edu.cwa.gov.tw/PopularScience/ec/ec_19.html",
+          "quote": "地表所感受到的振動應該是先由 P 波引起的短週期上下振動，隨後為由 S 波引起的短週期水平振動"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-29T15:20:30.417Z"
+    },
+    "resolved_answer": "P波（壓力波/縱波）"
   },
   {
     "id": "3bbdb7e6936f766f4cae4fff5273f299d2aa76ffc19014d0bee9a920292ff0ce",
