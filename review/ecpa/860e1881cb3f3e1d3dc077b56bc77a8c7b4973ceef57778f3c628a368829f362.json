@@ -187,7 +187,12 @@
     "candidate_answer": "芮氏規模為無單位的數值，且一次地震只有一個規模",
     "source": "ai_unverified",
     "created_at": "2026-11-26T07:47:09.563Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2027-01-05T15:20:14.502Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   },
   {
     "id": "aa0813a62a8e20d2554fb2e26b1ad68c17f2962f144b1a9be42b9631c0c85868",
