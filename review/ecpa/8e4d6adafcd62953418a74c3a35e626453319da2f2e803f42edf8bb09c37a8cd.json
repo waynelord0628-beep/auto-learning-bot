@@ -88,7 +88,12 @@
     "candidate_answer": "拔除實體網路線與關閉 Wi-Fi，防止惡意程式在內網橫向擴散",
     "source": "ai_unverified",
     "created_at": "2026-12-03T09:08:52.376Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2027-01-06T14:21:27.061Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   },
   {
     "id": "679bbf2af23c392c858466a6e3fcc117d03874b3efa5f44dc93ace62f2869784",
