@@ -219,10 +219,11 @@
     "review_state": "candidate_ready",
     "retry_count": 2,
     "retry_after": "2026-10-22T22:19:41.666Z",
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "verify_policy": "course_first_v2",
-    "verify_after": "2026-10-27T08:41:56.494Z",
-    "verification_status": "insufficient_sources"
+    "verify_after": "2027-01-06T02:20:12.923Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   },
   {
     "id": "d6b017f40c5f82e21368b74b1c175dc2ac2843d8e1b2e9f943336078a1b818f8",
