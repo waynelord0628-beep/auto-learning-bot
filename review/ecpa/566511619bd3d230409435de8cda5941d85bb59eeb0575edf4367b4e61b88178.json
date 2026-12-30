@@ -163,5 +163,60 @@
     "source": "ai_unverified",
     "created_at": "2026-12-30T03:42:46.774Z",
     "review_state": "candidate_ready"
+  },
+  {
+    "id": "929cd3cc711a30b6cd85f2796ae907e1c51703974a208f931c7195addb796573",
+    "question": "彈性工時制之敘述，何者錯誤？",
+    "options": [
+      "實施於主管機關公告之行業",
+      "二週彈性工時制與八週彈性工時制，勞工每週之工作時間可達四十八小時",
+      "彈性工時制，勞工每日之工作時間可達十小時",
+      "彈性工時制，勞工每七日中至少應有一日之例假"
+    ],
+    "type": "多選",
+    "course": "公部門職場勞動法令-勞動條件",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": null,
+    "source": "ai_unverified",
+    "created_at": "2026-12-30T03:43:27.793Z",
+    "review_state": "awaiting_multiselect_support"
+  },
+  {
+    "id": "3589b8d1be5361a59f6a0cf8e1d83eacf0309b944fc6b1b932e10cc728883511",
+    "question": "產假期間雇主須給付全薪。",
+    "options": [
+      "正確",
+      "錯誤"
+    ],
+    "type": "是非",
+    "course": "公部門職場勞動法令-勞動條件",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "錯誤",
+    "source": "ai_unverified",
+    "created_at": "2026-12-30T03:43:27.793Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "49e9462cdd30df3b0931726a7f6ef93ad3b6213e719743ccf02ecedd358af789",
+    "question": "雇主下列有關工資給付之敘述，那些有誤？",
+    "options": [
+      "工資必須依勞資雙方約定金額給付，不可於工資中扣減勞工保險等勞工負擔之金額",
+      "除勞資雙方有約定外，工資不可給付第三人再為轉交勞工",
+      "無論如何，雇主應將每月之工資分成二次定期給付勞工",
+      "雇主不可事先由每月之工資中扣減一定金額作為賠償之用"
+    ],
+    "type": "多選",
+    "course": "公部門職場勞動法令-勞動條件",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": null,
+    "source": "ai_unverified",
+    "created_at": "2026-12-30T03:43:27.794Z",
+    "review_state": "awaiting_multiselect_support"
   }
 ]
