@@ -80,13 +80,31 @@
     ],
     "type": "是非",
     "course": "認識性侵害加害人",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "錯誤",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-21T13:06:57.632Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2027-01-06T04:20:37.955Z",
+    "verification_status": "source_supported",
+    "service_failures": 0,
+    "source_review": {
+      "answer": "錯誤",
+      "sources": [
+        {
+          "url": "https://dep.mohw.gov.tw/dops/cp-1193-6556-105.html",
+          "quote": "任何沒有經過您的同意，以強暴、脅迫、恐嚇、催眠術或其他違反您意願的方法而發生性行為者，都算是性侵害。"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-30T04:20:34.566Z"
+    },
+    "resolved_answer": "錯誤"
   },
   {
     "id": "7c4d642aa1a651f6a1c332862633200d703e9c02fb093aaa2151886fc31a4612",

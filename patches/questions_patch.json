@@ -161062,5 +161062,28 @@
       "model": "gpt-6-luna",
       "checked_at": "2026-12-30T01:20:06.777Z"
     }
+  },
+  {
+    "question": "性侵害僅是法律的問題，其實生物演化就是弱肉強食，所以人類性活動根本沒有取得意願的過程。",
+    "type": "是非",
+    "options": [
+      "正確",
+      "錯誤"
+    ],
+    "course": "認識性侵害加害人",
+    "answer": "錯誤",
+    "source": "official_source_reviewed",
+    "source_review": {
+      "answer": "錯誤",
+      "sources": [
+        {
+          "url": "https://dep.mohw.gov.tw/dops/cp-1193-6556-105.html",
+          "quote": "任何沒有經過您的同意，以強暴、脅迫、恐嚇、催眠術或其他違反您意願的方法而發生性行為者，都算是性侵害。"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-30T04:20:34.566Z"
+    }
   }
 ]
