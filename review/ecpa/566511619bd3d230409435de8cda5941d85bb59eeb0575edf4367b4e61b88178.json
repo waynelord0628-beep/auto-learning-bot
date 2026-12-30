@@ -218,5 +218,41 @@
     "source": "ai_unverified",
     "created_at": "2026-12-30T03:43:27.794Z",
     "review_state": "awaiting_multiselect_support"
+  },
+  {
+    "id": "6d69eebfdf2fbc1fc24ed8783c3bc341fc102fe125687a55d4c2595d2d144f5a",
+    "question": "休息日雖是放假日，但休息日工作之時數，要算入每月延長工時總數之內。",
+    "options": [
+      "正確",
+      "錯誤"
+    ],
+    "type": "是非",
+    "course": "公部門職場勞動法令-勞動條件",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "正確",
+    "source": "ai_unverified",
+    "created_at": "2026-12-30T03:44:07.445Z",
+    "review_state": "candidate_ready"
+  },
+  {
+    "id": "0469cb140c6a48fcf38ad9bf0d7e596b50a5872db23fab888c49f6b955926455",
+    "question": "下列有關延長工作之工資的敘述，何者正確？",
+    "options": [
+      "延長工作，不論時數，一律加倍給付",
+      "延長工作，不論時數，一律加給二分之一",
+      "天災事變延長工作，不論時數，一律加倍給付",
+      "天災事變延長工作，不論時數，一律加給兩倍"
+    ],
+    "type": "單選",
+    "course": "公部門職場勞動法令-勞動條件",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "天災事變延長工作，不論時數，一律加倍給付",
+    "source": "ai_unverified",
+    "created_at": "2026-12-30T03:44:07.446Z",
+    "review_state": "candidate_ready"
   }
 ]
