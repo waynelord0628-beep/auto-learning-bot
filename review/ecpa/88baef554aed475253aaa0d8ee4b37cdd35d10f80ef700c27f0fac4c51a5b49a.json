@@ -231,18 +231,35 @@
     ],
     "type": "是非",
     "course": "認識性侵害加害人",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "錯誤",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-21T13:06:57.641Z",
-    "review_state": "candidate_ready",
-    "verify_attempts": 0,
+    "review_state": "source_reviewed",
+    "verify_attempts": 1,
     "verify_policy": "course_first_v2",
-    "verify_after": "2026-12-30T07:36:37.504Z",
-    "verification_status": "service_error",
-    "service_failures": 1
+    "verify_after": "2027-01-06T08:20:21.434Z",
+    "verification_status": "source_supported",
+    "service_failures": 0,
+    "source_review": {
+      "answer": "錯誤",
+      "sources": [
+        {
+          "url": "https://www.moj.gov.tw/2204/2795/2796/56559/post",
+          "quote": "法務部所屬矯正機關已責成專業心理師、社工師長期專責辦理，並委請外聘專業治療人力入監協助，提升性侵害收容人處遇品質及治療成效評估。"
+        },
+        {
+          "url": "https://www.moj.gov.tw/2204/2795/2796/249438/post",
+          "quote": "須針對個人特質、認知模式、犯罪成因與家庭支持狀況等，擬定個別化觀護處遇模式，運用科技設備監控、測謊及相關觀護處遇等"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-30T08:20:07.485Z"
+    },
+    "resolved_answer": "錯誤"
   },
   {
     "id": "2a96a70bfba020d2a134b41df3227585585e27a95b88dccaf1c0f13cdac4ba26",

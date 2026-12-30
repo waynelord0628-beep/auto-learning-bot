@@ -161085,5 +161085,32 @@
       "model": "gpt-6-luna",
       "checked_at": "2026-12-30T04:20:34.566Z"
     }
+  },
+  {
+    "question": "因為都是處理性侵害加害人的改善，所以社區處遇與監獄處遇只是處理的環境不同，處遇的內容跟要求都是一樣的。",
+    "type": "是非",
+    "options": [
+      "正確",
+      "錯誤"
+    ],
+    "course": "認識性侵害加害人",
+    "answer": "錯誤",
+    "source": "official_source_reviewed",
+    "source_review": {
+      "answer": "錯誤",
+      "sources": [
+        {
+          "url": "https://www.moj.gov.tw/2204/2795/2796/56559/post",
+          "quote": "法務部所屬矯正機關已責成專業心理師、社工師長期專責辦理，並委請外聘專業治療人力入監協助，提升性侵害收容人處遇品質及治療成效評估。"
+        },
+        {
+          "url": "https://www.moj.gov.tw/2204/2795/2796/249438/post",
+          "quote": "須針對個人特質、認知模式、犯罪成因與家庭支持狀況等，擬定個別化觀護處遇模式，運用科技設備監控、測謊及相關觀護處遇等"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-30T08:20:07.485Z"
+    }
   }
 ]
