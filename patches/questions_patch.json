@@ -161012,5 +161012,30 @@
       "model": "gpt-6-luna",
       "checked_at": "2026-12-29T15:20:30.417Z"
     }
+  },
+  {
+    "question": "土壤液化現象主要容易發生在具備哪兩種環境條件的區域？",
+    "type": "單選",
+    "options": [
+      "堅硬岩盤且地下水匱乏",
+      "沙土層且地下水位高",
+      "黏土層且山區高海拔",
+      "礫石層且地表乾燥"
+    ],
+    "course": "【週日閱讀科學大師】毋恃敵之不來，恃吾有以待之－耐震防災技術面面觀",
+    "answer": "沙土層且地下水位高",
+    "source": "official_source_reviewed",
+    "source_review": {
+      "answer": "沙土層且地下水位高",
+      "sources": [
+        {
+          "url": "https://liquefaction.gsmma.gov.tw/gsmma/public/QA.html",
+          "quote": "高地下水位且土壤以疏鬆細砂為主的地區，如港灣、近代河口三角洲、沿海平原、河床、舊河道、自然堤周圍、沖積扇的扇緣、人工填土區及抽砂回填的海埔新生地等，具有較高的液化潛勢。"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-30T00:20:05.030Z"
+    }
   }
 ]

@@ -242,12 +242,30 @@
     ],
     "type": "單選",
     "course": "【週日閱讀科學大師】毋恃敵之不來，恃吾有以待之－耐震防災技術面面觀",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "沙土層且地下水位高",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-26T07:47:09.564Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2027-01-06T00:20:12.615Z",
+    "verification_status": "source_supported",
+    "service_failures": 0,
+    "source_review": {
+      "answer": "沙土層且地下水位高",
+      "sources": [
+        {
+          "url": "https://liquefaction.gsmma.gov.tw/gsmma/public/QA.html",
+          "quote": "高地下水位且土壤以疏鬆細砂為主的地區，如港灣、近代河口三角洲、沿海平原、河床、舊河道、自然堤周圍、沖積扇的扇緣、人工填土區及抽砂回填的海埔新生地等，具有較高的液化潛勢。"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-30T00:20:05.030Z"
+    },
+    "resolved_answer": "沙土層且地下水位高"
   }
 ]
