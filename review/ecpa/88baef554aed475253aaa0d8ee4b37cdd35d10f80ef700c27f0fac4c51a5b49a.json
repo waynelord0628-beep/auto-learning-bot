@@ -167,7 +167,12 @@
     "candidate_answer": "性侵害處遇雖分不同的階段，但內容一致，為讓加害人能夠牢牢記住",
     "source": "ai_unverified",
     "created_at": "2026-12-21T13:06:57.638Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2027-01-06T05:20:49.261Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   },
   {
     "id": "5831c55c5ad7666e93979ca832a8e15d12baa5223dbfe46d392d8da6c0d4e01f",
