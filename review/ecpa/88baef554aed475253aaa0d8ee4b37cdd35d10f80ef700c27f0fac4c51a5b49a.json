@@ -368,7 +368,12 @@
     "candidate_answer": "犯罪地點多在特種營業場所",
     "source": "ai_unverified",
     "created_at": "2026-12-21T13:07:35.837Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2027-01-06T10:20:10.672Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   },
   {
     "id": "e14db0bae9e32e67984919d819479532aa575ad908a54e2ba181722aa1de29cb",
