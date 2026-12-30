@@ -581,5 +581,24 @@
     },
     "resolved_answer": "西拉雅族",
     "verification_status": "source_supported"
+  },
+  {
+    "id": "42dc8f0ce5a0858071be8fefbc751f89cc7b095c2d515f3260a720d43d6750d8",
+    "question": "住在日月潭，曾經是水沙連地區最有勢力的民族，是臺灣原住民族的那一族？",
+    "options": [
+      "邵族",
+      "鄒族",
+      "布農族",
+      "泰雅族"
+    ],
+    "type": "單選",
+    "course": "臺灣原住民族文化介紹、差異與互動",
+    "status": "pending",
+    "reason": "missing",
+    "previous_answer": null,
+    "candidate_answer": "鄒族",
+    "source": "ai_unverified",
+    "created_at": "2026-12-30T04:50:05.203Z",
+    "review_state": "candidate_ready"
   }
 ]
