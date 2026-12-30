@@ -113,17 +113,31 @@
     ],
     "type": "單選",
     "course": "行政院與所屬中央及地方各機關（構）公務員勤休制度宣導課程-115年",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "機關（構）人力臨時調度有困難",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-10-09T11:27:00.130Z",
-    "review_state": "candidate_ready",
-    "verify_attempts": 2,
+    "review_state": "source_reviewed",
+    "verify_attempts": 3,
     "verify_policy": "course_first_v2",
-    "verify_after": "2026-12-03T00:19:58.547Z",
-    "verification_status": "insufficient_sources"
+    "verify_after": "2027-01-06T01:20:11.438Z",
+    "verification_status": "source_supported",
+    "service_failures": 0,
+    "source_review": {
+      "answer": "辦理季節性工作",
+      "sources": [
+        {
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=S0110046",
+          "quote": "一、因有急迫必要性，且機關（構）人力臨時調度有困難，不受每日辦公時數上限十四小時之限制，惟不得連續超過三日。"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-30T01:20:06.777Z"
+    },
+    "resolved_answer": "辦理季節性工作"
   },
   {
     "id": "e9ba6ef628b96a748fe6a0d8eeab62f9d8d899684c325c734beba88adcc5aa99",

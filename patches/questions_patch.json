@@ -161037,5 +161037,30 @@
       "model": "gpt-6-luna",
       "checked_at": "2026-12-30T00:20:05.030Z"
     }
+  },
+  {
+    "question": "下列何者非服勤辦法第4條規範「不受每日辦公時數上限14小時之限制，惟不得連續超過3日」之要件？",
+    "type": "單選",
+    "options": [
+      "辦理季節性工作",
+      "有急迫必要性",
+      "機關（構）人力臨時調度有困難",
+      "搶救重大災害"
+    ],
+    "course": "行政院與所屬中央及地方各機關（構）公務員勤休制度宣導課程-115年",
+    "answer": "辦理季節性工作",
+    "source": "official_source_reviewed",
+    "source_review": {
+      "answer": "辦理季節性工作",
+      "sources": [
+        {
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=S0110046",
+          "quote": "一、因有急迫必要性，且機關（構）人力臨時調度有困難，不受每日辦公時數上限十四小時之限制，惟不得連續超過三日。"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-30T01:20:06.777Z"
+    }
   }
 ]
