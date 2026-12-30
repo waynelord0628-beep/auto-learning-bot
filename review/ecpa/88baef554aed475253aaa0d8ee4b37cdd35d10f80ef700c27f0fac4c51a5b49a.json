@@ -64,7 +64,12 @@
     "candidate_answer": "人格特質及犯罪史",
     "source": "ai_unverified",
     "created_at": "2026-12-21T13:06:57.631Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2027-01-06T04:20:13.005Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   },
   {
     "id": "e676b88938875735f1a36ff64ab0f73e4144a7f92e87bae47dac4ae04294deed",
