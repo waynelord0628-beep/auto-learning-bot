@@ -215,7 +215,12 @@
     "candidate_answer": "彰顯評估人員的專業",
     "source": "ai_unverified",
     "created_at": "2026-12-21T13:06:57.640Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 0,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2026-12-30T06:37:35.702Z",
+    "verification_status": "service_error",
+    "service_failures": 1
   },
   {
     "id": "7a57652589092155a763a21071411594d4265494d2f2aa0dd8491ac4d4d6bd63",
