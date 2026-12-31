@@ -396,13 +396,31 @@
     ],
     "type": "單選",
     "course": "資安事件通報與應變概要",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "24小時內",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-03T09:10:05.437Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2027-01-07T03:20:39.672Z",
+    "verification_status": "source_supported",
+    "service_failures": 0,
+    "source_review": {
+      "answer": "72小時內",
+      "sources": [
+        {
+          "url": "https://law.moda.gov.tw/LawContent.aspx?id=FL089967",
+          "quote": "第一級或第二級資通安全事件，於知悉該事件後七十二小時內。"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-31T03:20:08.175Z"
+    },
+    "resolved_answer": "72小時內"
   },
   {
     "id": "2607b9a0f516cef4f56b49cff03075ca4ef2e2deb59ec5d65522d931de8714e5",

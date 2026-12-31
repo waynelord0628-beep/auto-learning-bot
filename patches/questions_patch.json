@@ -161162,5 +161162,30 @@
       "model": "gpt-6-luna",
       "checked_at": "2026-12-31T01:21:22.275Z"
     }
+  },
+  {
+    "question": "機關發生「第一級或第二級」資通安全事件時，應於知悉後多久時間內完成損害控制或復原作業？",
+    "type": "單選",
+    "options": [
+      "12小時內",
+      "24小時內",
+      "36小時內",
+      "72小時內"
+    ],
+    "course": "資安事件通報與應變概要",
+    "answer": "72小時內",
+    "source": "official_source_reviewed",
+    "source_review": {
+      "answer": "72小時內",
+      "sources": [
+        {
+          "url": "https://law.moda.gov.tw/LawContent.aspx?id=FL089967",
+          "quote": "第一級或第二級資通安全事件，於知悉該事件後七十二小時內。"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-31T03:20:08.175Z"
+    }
   }
 ]
