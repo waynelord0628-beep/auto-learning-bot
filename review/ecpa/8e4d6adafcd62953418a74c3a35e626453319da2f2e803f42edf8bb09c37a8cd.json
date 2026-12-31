@@ -184,7 +184,12 @@
     "candidate_answer": "機密性受影響的資安事件",
     "source": "ai_unverified",
     "created_at": "2026-12-03T09:08:52.379Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2027-01-07T00:20:44.087Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   },
   {
     "id": "0e1fb05c656de7d17712db5b782d53e47fbe1bcdad1ce2a464fd57e8bf7e76fa",
