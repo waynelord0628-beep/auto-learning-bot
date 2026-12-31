@@ -202,13 +202,31 @@
     ],
     "type": "單選",
     "course": "資安事件通報與應變概要",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "106年1月1日",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-03T09:08:52.379Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2027-01-07T00:21:06.682Z",
+    "verification_status": "source_supported",
+    "service_failures": 0,
+    "source_review": {
+      "answer": "108年1月1日",
+      "sources": [
+        {
+          "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91/18f581d0-19a2-4583-b8ad-f7fc38701856",
+          "quote": "行政院已對外公告於明（108）年1月1日正式施行"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-31T00:21:04.580Z"
+    },
+    "resolved_answer": "108年1月1日"
   },
   {
     "id": "29cb68847228c96c259f5c4dbb32d456f3ea47f4e3328b055edaa41399a04695",

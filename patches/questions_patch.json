@@ -161112,5 +161112,30 @@
       "model": "gpt-6-luna",
       "checked_at": "2026-12-30T08:20:07.485Z"
     }
+  },
+  {
+    "question": "資通安全管理法及相關子法於何時首次施行，納管機關應開始落實各項法遵義務？",
+    "type": "單選",
+    "options": [
+      "106年1月1日",
+      "107年1月1日",
+      "108年1月1日",
+      "109年1月1日"
+    ],
+    "course": "資安事件通報與應變概要",
+    "answer": "108年1月1日",
+    "source": "official_source_reviewed",
+    "source_review": {
+      "answer": "108年1月1日",
+      "sources": [
+        {
+          "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91/18f581d0-19a2-4583-b8ad-f7fc38701856",
+          "quote": "行政院已對外公告於明（108）年1月1日正式施行"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-31T00:21:04.580Z"
+    }
   }
 ]
