@@ -439,7 +439,12 @@
     "candidate_answer": "4個等級（1-4級）",
     "source": "ai_unverified",
     "created_at": "2026-12-03T09:10:05.438Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2027-01-07T03:21:14.442Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   },
   {
     "id": "24a2902db2ac70c83562bcfb4c1ea773da17b8a6f024a071c3fb845562b3ea4a",
