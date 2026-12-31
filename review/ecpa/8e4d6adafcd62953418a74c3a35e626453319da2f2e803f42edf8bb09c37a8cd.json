@@ -631,7 +631,12 @@
     "candidate_answer": "將官網改為靜態網頁「網站維修中」，阻斷負面形象",
     "source": "ai_unverified",
     "created_at": "2026-12-03T09:21:27.844Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2027-01-07T06:21:38.953Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   },
   {
     "id": "742098510511928470a2de1a3e3376968db1cb0e80f9a78e53c7b77d4ca82ce7",
