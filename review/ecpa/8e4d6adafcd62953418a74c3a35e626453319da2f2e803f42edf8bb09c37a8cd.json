@@ -673,13 +673,31 @@
     ],
     "type": "單選",
     "course": "資安事件通報與應變概要",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "30分鐘內",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-03T09:22:01.769Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2027-01-07T07:20:24.389Z",
+    "verification_status": "source_supported",
+    "service_failures": 0,
+    "source_review": {
+      "answer": "1小時內",
+      "sources": [
+        {
+          "url": "https://law.moda.gov.tw/LawContent.aspx?id=FL089967&media=print",
+          "quote": "公務機關知悉資通安全事件後，應於一小時內至主管機關指定之系統平臺"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-31T07:20:22.299Z"
+    },
+    "resolved_answer": "1小時內"
   },
   {
     "id": "7894ac39b7cf63286c214ed4899557d80cbba011677f4533fed76fa86d4a8a27",
