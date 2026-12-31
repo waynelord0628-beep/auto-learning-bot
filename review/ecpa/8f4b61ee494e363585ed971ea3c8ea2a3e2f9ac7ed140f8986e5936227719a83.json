@@ -40,7 +40,12 @@
     "candidate_answer": "設定話術中的細節，例如：需具備同理心並避免強迫推銷。",
     "source": "ai_unverified",
     "created_at": "2026-12-04T08:15:20.754Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2027-01-07T13:20:12.622Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   },
   {
     "id": "1c2c523e87db3b3f2b264e5a91c2fdd3e0e6ade43ea61847549ee038ad734daa",
