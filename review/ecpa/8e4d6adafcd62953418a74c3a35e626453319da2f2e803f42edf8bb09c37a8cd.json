@@ -655,7 +655,12 @@
     "candidate_answer": "尋找特定員工進行行政扣薪與懲處",
     "source": "ai_unverified",
     "created_at": "2026-12-03T09:21:27.845Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2027-01-07T07:20:07.539Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   },
   {
     "id": "1c312e221f0d977bfa98ab316d0953338528cb1f5543394cc0fba4009b9743e9",
