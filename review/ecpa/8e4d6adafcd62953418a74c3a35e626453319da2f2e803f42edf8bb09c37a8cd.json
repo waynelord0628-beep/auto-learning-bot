@@ -559,7 +559,12 @@
     "candidate_answer": "第一級及第二級",
     "source": "ai_unverified",
     "created_at": "2026-12-03T09:21:27.808Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2027-01-07T05:20:17.485Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   },
   {
     "id": "60f5db25c46bca46d5790c448eb28b8c315a223b84f3bea2d332785434b386c7",
