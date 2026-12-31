@@ -788,7 +788,12 @@
     "candidate_answer": "國家資安通報應變中心",
     "source": "ai_unverified",
     "created_at": "2026-12-03T09:23:37.849Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2027-01-07T08:21:42.134Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   },
   {
     "id": "50b37c2f57d256818e667c6a553a8f467ff13547b0035675a08175648f1627d4",
