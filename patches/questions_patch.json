@@ -161137,5 +161137,30 @@
       "model": "gpt-6-luna",
       "checked_at": "2026-12-31T00:21:04.580Z"
     }
+  },
+  {
+    "question": "資安責任等級A、B級之機關，須於何時前完成端點偵測應變機制（EDR）建置作業？",
+    "type": "單選",
+    "options": [
+      "108年1月1日",
+      "115年1月5日",
+      "114年12月1日",
+      "112年8月23日"
+    ],
+    "course": "資安事件通報與應變概要",
+    "answer": "112年8月23日",
+    "source": "official_source_reviewed",
+    "source_review": {
+      "answer": "112年8月23日",
+      "sources": [
+        {
+          "url": "https://moda.gov.tw/ACS/press/report/6199",
+          "quote": "資通安全責任等級A、B級公務機關應於本(112)年8月23日導入端點偵測及應變機制(EDR)"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-31T01:21:22.275Z"
+    }
   }
 ]

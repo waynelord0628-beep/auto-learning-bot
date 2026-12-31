@@ -287,13 +287,31 @@
     ],
     "type": "單選",
     "course": "資安事件通報與應變概要",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "114年12月1日",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-03T09:09:30.841Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2027-01-07T01:21:25.959Z",
+    "verification_status": "source_supported",
+    "service_failures": 0,
+    "source_review": {
+      "answer": "112年8月23日",
+      "sources": [
+        {
+          "url": "https://moda.gov.tw/ACS/press/report/6199",
+          "quote": "資通安全責任等級A、B級公務機關應於本(112)年8月23日導入端點偵測及應變機制(EDR)"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-31T01:21:22.275Z"
+    },
+    "resolved_answer": "112年8月23日"
   },
   {
     "id": "a9165477a49f90886380579fad636897795a22765cca40eca66a74f78187f14a",
