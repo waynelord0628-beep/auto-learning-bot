@@ -806,12 +806,30 @@
     ],
     "type": "單選",
     "course": "資安事件通報與應變概要",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "公法人",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-11T05:15:41.371Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2027-01-07T10:21:52.717Z",
+    "verification_status": "source_supported",
+    "service_failures": 0,
+    "source_review": {
+      "answer": "軍事及情報機關",
+      "sources": [
+        {
+          "url": "https://moda.gov.tw/ACS/laws/faq/01/632",
+          "quote": "一、公務機關：指依法行使公權力之中央、地方機關（構）或公法人，但不含軍事及情報機關。"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2026-12-31T10:20:45.197Z"
+    },
+    "resolved_answer": "軍事及情報機關"
   }
 ]
