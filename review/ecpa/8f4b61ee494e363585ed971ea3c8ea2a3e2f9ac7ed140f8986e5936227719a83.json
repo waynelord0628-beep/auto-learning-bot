@@ -272,7 +272,12 @@
     "candidate_answer": "哪一些事情占掉你最多的時間。",
     "source": "ai_unverified",
     "created_at": "2026-12-04T08:16:08.570Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2027-01-08T01:20:02.177Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   },
   {
     "id": "1810167afa4337ee67d701033e10a9044ec260a96f537d4b84751b69eafad645",
