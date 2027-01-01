@@ -132,7 +132,12 @@
     "candidate_answer": "技術人員",
     "source": "ai_unverified",
     "created_at": "2026-12-03T16:03:22.261Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2027-01-08T15:20:40.775Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   },
   {
     "id": "409157719b70591023bde8acdb1b44cbc23b51e7d8ae5596d6feea299993852d",
