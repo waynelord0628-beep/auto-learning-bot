@@ -149,18 +149,31 @@
     ],
     "type": "是非",
     "course": "五、嬰兒按摩、親子共讀、親子共遊",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "正確",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-09-29T18:09:51.865Z",
-    "review_state": "candidate_ready",
-    "verify_attempts": 2,
+    "review_state": "source_reviewed",
+    "verify_attempts": 3,
     "verify_policy": "course_first_v2",
-    "verify_after": "2026-12-03T04:17:17.789Z",
-    "verification_status": "insufficient_sources",
-    "service_failures": 0
+    "verify_after": "2027-01-08T04:20:28.022Z",
+    "verification_status": "source_supported",
+    "service_failures": 0,
+    "source_review": {
+      "answer": "正確",
+      "sources": [
+        {
+          "url": "https://pedia.cloud.edu.tw/Entry/Detail?title=%E7%B7%B4%E7%BF%92%E9%81%8A%E6%88%B2",
+          "quote": "從出生到兩週歲的兒童，其遊戲方式也反映智慧功能的發展；因為只做些簡單和重複的肌肉動作，故稱為感覺動作遊戲，又名功能性遊戲或練習遊戲。"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2027-01-01T04:20:06.871Z"
+    },
+    "resolved_answer": "正確"
   },
   {
     "id": "6d1ffab1b8d57cb7d6b2a6d2eca2e46ea57414574ce2a0d6e9dd10d32999c1cd",
