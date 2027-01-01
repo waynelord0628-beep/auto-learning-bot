@@ -161467,5 +161467,30 @@
       "model": "gpt-6-luna",
       "checked_at": "2027-01-01T04:20:06.871Z"
     }
+  },
+  {
+    "question": "下列哪一句最符合鼓勵孩子努力的原則？",
+    "type": "單選",
+    "options": [
+      "你是全班最厲害的",
+      "你怎麼現在才做好",
+      "你很努力完成這件事",
+      "這很簡單吧"
+    ],
+    "course": "五、嬰兒按摩、親子共讀、親子共遊",
+    "answer": "你很努力完成這件事",
+    "source": "official_source_reviewed",
+    "source_review": {
+      "answer": "你很努力完成這件事",
+      "sources": [
+        {
+          "url": "https://news.immigration.gov.tw/NewsSection/Detail/264b71d9-5ceb-4b4a-a472-0ffa862ff01b?category=9&lang=TW",
+          "quote": "最後，要「聚焦於孩子的努力與進步」，即便結果不如預期，也應肯定孩子在過程中的付出"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2027-01-01T12:19:58.622Z"
+    }
   }
 ]
