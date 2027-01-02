@@ -197,7 +197,12 @@
     "candidate_answer": "I hope this email finds you well.",
     "source": "ai_unverified",
     "created_at": "2026-12-08T06:32:59.342Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2027-01-09T03:20:56.415Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   },
   {
     "id": "8d3c636fc7ede5ac9978ae5ae91d01cf1eb161d9eebdb05b7175871b3edbe8e7",
