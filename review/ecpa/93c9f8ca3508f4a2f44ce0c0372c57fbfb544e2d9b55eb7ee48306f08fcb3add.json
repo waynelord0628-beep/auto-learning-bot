@@ -224,6 +224,11 @@
     "candidate_answer": "精準篩選高上鉤機率目標並投放客製話術",
     "source": "ai_unverified",
     "created_at": "2026-12-03T16:03:22.263Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2027-01-09T01:19:58.197Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   }
 ]
