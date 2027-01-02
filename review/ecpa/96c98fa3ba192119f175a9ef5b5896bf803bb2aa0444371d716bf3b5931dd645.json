@@ -29,13 +29,31 @@
     ],
     "type": "單選",
     "course": "傳統性別暴力迷思與正確防暴觀念",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
     "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-21T11:54:34.916Z",
-    "review_state": "awaiting_candidate"
+    "review_state": "source_reviewed",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2027-01-09T08:20:28.306Z",
+    "verification_status": "source_supported",
+    "service_failures": 0,
+    "source_review": {
+      "answer": "心理虐待",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/03/ee_714.html",
+          "title": "「傳統性別暴力迷思與正確防暴觀念」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2027-01-02T08:20:13.275Z"
+    },
+    "resolved_answer": "心理虐待"
   },
   {
     "id": "73028b487793c8e63898be944524064d95c72d38666450d1823be81e136061a0",
@@ -46,13 +64,27 @@
     ],
     "type": "是非",
     "course": "傳統性別暴力迷思與正確防暴觀念",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "錯誤",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-21T11:54:34.918Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "錯誤",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/03/ee_714.html",
+          "title": "「傳統性別暴力迷思與正確防暴觀念」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2027-01-02T08:20:14.571Z"
+    },
+    "resolved_answer": "錯誤",
+    "verification_status": "source_supported"
   },
   {
     "id": "ecf6ae63d70d4ed3d4f7ee24d71583c9e1e4a47d727b6037123df962880beb33",
@@ -84,13 +116,27 @@
     ],
     "type": "單選",
     "course": "傳統性別暴力迷思與正確防暴觀念",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
     "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-21T11:54:34.921Z",
-    "review_state": "awaiting_candidate"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "五等親以內之旁系血親",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/03/ee_714.html",
+          "title": "「傳統性別暴力迷思與正確防暴觀念」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2027-01-02T08:20:15.812Z"
+    },
+    "resolved_answer": "五等親以內之旁系血親",
+    "verification_status": "source_supported"
   },
   {
     "id": "c8564ece56a58e498432964d8a4f2f83af0f6bfbf5eb213537181e960a771c87",
@@ -103,13 +149,27 @@
     ],
     "type": "單選",
     "course": "傳統性別暴力迷思與正確防暴觀念",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "1922",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-21T11:54:34.922Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "113",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/03/ee_714.html",
+          "title": "「傳統性別暴力迷思與正確防暴觀念」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2027-01-02T08:20:17.124Z"
+    },
+    "resolved_answer": "113",
+    "verification_status": "source_supported"
   },
   {
     "id": "ad0e768b5c25f56f691fe9a698c4dfc0b92277f470458f1f6d748ffc0696210e",
@@ -120,13 +180,27 @@
     ],
     "type": "是非",
     "course": "傳統性別暴力迷思與正確防暴觀念",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "錯誤",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-21T11:54:34.923Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "錯誤",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/03/ee_714.html",
+          "title": "「傳統性別暴力迷思與正確防暴觀念」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2027-01-02T08:20:18.672Z"
+    },
+    "resolved_answer": "錯誤",
+    "verification_status": "source_supported"
   },
   {
     "id": "1fea24884a3df65be3bb4ae5a745bd9fd4feaaf662f288429035407b93b1b8d5",
@@ -137,13 +211,27 @@
     ],
     "type": "是非",
     "course": "傳統性別暴力迷思與正確防暴觀念",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "錯誤",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-21T11:54:34.927Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "錯誤",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/03/ee_714.html",
+          "title": "「傳統性別暴力迷思與正確防暴觀念」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2027-01-02T08:20:19.888Z"
+    },
+    "resolved_answer": "錯誤",
+    "verification_status": "source_supported"
   },
   {
     "id": "8ad5e5fbddf38d88d61d490d043b13735cafc138ecd493aa73ebc300200dadc2",
@@ -175,13 +263,27 @@
     ],
     "type": "單選",
     "course": "傳統性別暴力迷思與正確防暴觀念",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
     "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-21T11:55:06.928Z",
-    "review_state": "awaiting_candidate"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "展示或傳閱色情圖片或文字並不屬於性騷擾",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/03/ee_714.html",
+          "title": "「傳統性別暴力迷思與正確防暴觀念」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2027-01-02T08:20:21.004Z"
+    },
+    "resolved_answer": "展示或傳閱色情圖片或文字並不屬於性騷擾",
+    "verification_status": "source_supported"
   },
   {
     "id": "9ba426dca705e0746a2bc7409b57bb7f07747640ca5da00d9c06559870363252",
@@ -194,13 +296,27 @@
     ],
     "type": "單選",
     "course": "傳統性別暴力迷思與正確防暴觀念",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
     "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-21T11:55:06.929Z",
-    "review_state": "awaiting_candidate"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "以上皆是",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/03/ee_714.html",
+          "title": "「傳統性別暴力迷思與正確防暴觀念」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2027-01-02T08:20:22.137Z"
+    },
+    "resolved_answer": "以上皆是",
+    "verification_status": "source_supported"
   },
   {
     "id": "5073fcc68939261c56d75c22afe8a928ee3b2b3dfa3e9c421396ebaebbd019d4",
@@ -249,13 +365,27 @@
     ],
     "type": "是非",
     "course": "傳統性別暴力迷思與正確防暴觀念",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "錯誤",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-21T11:55:40.696Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "錯誤",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/03/ee_714.html",
+          "title": "「傳統性別暴力迷思與正確防暴觀念」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2027-01-02T08:20:23.426Z"
+    },
+    "resolved_answer": "錯誤",
+    "verification_status": "source_supported"
   },
   {
     "id": "f82ea54119975b7e7b5e0bfe5ecd170adf2b36ceec96c253411c335a39292dfd",
@@ -266,12 +396,26 @@
     ],
     "type": "是非",
     "course": "傳統性別暴力迷思與正確防暴觀念",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "錯誤",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-21T11:55:40.697Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "source_review": {
+      "answer": "錯誤",
+      "sources": [
+        {
+          "url": "https://www.peigogo.com/2024/03/ee_714.html",
+          "title": "「傳統性別暴力迷思與正確防暴觀念」[解答]@e等公務園+e學中心 | PeiGoGo"
+        }
+      ],
+      "method": "course_answer_exact_v1",
+      "model": null,
+      "checked_at": "2027-01-02T08:20:24.691Z"
+    },
+    "resolved_answer": "錯誤",
+    "verification_status": "source_supported"
   }
 ]
