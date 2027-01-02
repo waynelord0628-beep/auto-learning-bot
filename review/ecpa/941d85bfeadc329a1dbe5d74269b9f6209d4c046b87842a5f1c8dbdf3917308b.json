@@ -293,7 +293,12 @@
     "candidate_answer": "I would be grateful if……",
     "source": "ai_unverified",
     "created_at": "2026-12-08T06:33:45.321Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2027-01-09T05:20:18.420Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   },
   {
     "id": "1e8f73de0e036e6d65939276fe01c31770aedab86bd5d8b997d280c8bec12608",
