@@ -112,7 +112,12 @@
     "candidate_answer": "為避免計畫頻繁變動，經副首長核定後就不應該再修正",
     "source": "ai_unverified",
     "created_at": "2026-12-03T09:06:42.157Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2027-01-09T13:20:11.984Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   },
   {
     "id": "7fb0db246abb660159cea11e3049128010f149fc49d6f5064fe03503e4c62236",
