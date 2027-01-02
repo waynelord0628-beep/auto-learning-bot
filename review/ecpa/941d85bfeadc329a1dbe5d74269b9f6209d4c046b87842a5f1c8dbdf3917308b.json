@@ -106,13 +106,31 @@
     ],
     "type": "單選",
     "course": "公務實用英語（職務篇）-公務書信",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "Miss",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-08T06:32:59.340Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2027-01-09T02:20:55.974Z",
+    "verification_status": "source_supported",
+    "service_failures": 0,
+    "source_review": {
+      "answer": "Miss",
+      "sources": [
+        {
+          "url": "https://ws.csptc.gov.tw/001/Upload/ebook/%E5%85%AC%E5%8B%99%E5%AF%A6%E7%94%A8%E8%8B%B1%E8%AA%9E/practical_english_ebook1/files/basic-html/page14.html",
+          "quote": "Dear Miss Obama：兩人認識，確認對方未婚。"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2027-01-02T02:20:53.937Z"
+    },
+    "resolved_answer": "Miss"
   },
   {
     "id": "313658268a964ac0b35101cb46ebacf4a17d700805a0db0301d30d5a8a5059e4",
