@@ -162039,5 +162039,28 @@
       "model": null,
       "checked_at": "2027-01-02T08:21:23.526Z"
     }
+  },
+  {
+    "question": "學校性別平等教育委員會係任務性編組，有發生校園性別事件時才需開會。",
+    "type": "是非",
+    "options": [
+      "正確",
+      "錯誤"
+    ],
+    "course": "性別平等教育法法規及概念介紹",
+    "answer": "錯誤",
+    "source": "official_source_reviewed",
+    "source_review": {
+      "answer": "錯誤",
+      "sources": [
+        {
+          "url": "https://edu.law.moe.gov.tw/LawContent.aspx?id=GL002254&kw=",
+          "quote": "學校之性別平等教育委員會，每學期應至少開會一次。"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2027-01-02T11:19:58.850Z"
+    }
   }
 ]

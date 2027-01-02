@@ -209,18 +209,31 @@
     ],
     "type": "是非",
     "course": "性別平等教育法法規及概念介紹",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "錯誤",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-15T06:06:35.640Z",
-    "review_state": "candidate_ready",
-    "verify_attempts": 1,
+    "review_state": "source_reviewed",
+    "verify_attempts": 2,
     "verify_policy": "course_first_v2",
-    "verify_after": "2026-12-04T07:20:17.396Z",
-    "verification_status": "insufficient_sources",
-    "service_failures": 0
+    "verify_after": "2027-01-09T11:20:03.696Z",
+    "verification_status": "source_supported",
+    "service_failures": 0,
+    "source_review": {
+      "answer": "錯誤",
+      "sources": [
+        {
+          "url": "https://edu.law.moe.gov.tw/LawContent.aspx?id=GL002254&kw=",
+          "quote": "學校之性別平等教育委員會，每學期應至少開會一次。"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2027-01-02T11:19:58.850Z"
+    },
+    "resolved_answer": "錯誤"
   },
   {
     "id": "d9a7e280e11881b203415e695f7555763f49814c60c7b9f35767b89337523a6e",
