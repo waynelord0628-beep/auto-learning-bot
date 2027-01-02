@@ -149,7 +149,12 @@
     "candidate_answer": "Thank you for your assistance.",
     "source": "ai_unverified",
     "created_at": "2026-12-08T06:32:59.341Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2027-01-09T03:20:09.590Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   },
   {
     "id": "b7e62f5c7f651525616234deeb526f1a6ad127f9d2807c54311f0d859df92e98",
