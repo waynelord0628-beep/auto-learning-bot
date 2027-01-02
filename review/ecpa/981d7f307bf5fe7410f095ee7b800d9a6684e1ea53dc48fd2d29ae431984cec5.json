@@ -136,7 +136,12 @@
     "candidate_answer": "一般性公共關係與政策宣導管理",
     "source": "ai_unverified",
     "created_at": "2026-12-03T09:06:42.158Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2027-01-09T13:20:30.240Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   },
   {
     "id": "ee160da6ff40425947d1bf3ce1878560350862438b1264033e2d39965247385f",
