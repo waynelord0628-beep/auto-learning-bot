@@ -246,18 +246,31 @@
     ],
     "type": "單選",
     "course": "性別平等教育法法規及概念介紹",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "以上皆是",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-11-15T06:06:35.641Z",
-    "review_state": "candidate_ready",
-    "verify_attempts": 1,
+    "review_state": "source_reviewed",
+    "verify_attempts": 2,
     "verify_policy": "course_first_v2",
-    "verify_after": "2026-12-04T07:20:41.218Z",
-    "verification_status": "insufficient_sources",
-    "service_failures": 0
+    "verify_after": "2027-01-09T11:20:28.378Z",
+    "verification_status": "source_supported",
+    "service_failures": 0,
+    "source_review": {
+      "answer": "以上皆是",
+      "sources": [
+        {
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=H0080068",
+          "quote": "本法第一條第一項及第三條第一款所稱性別地位之實質平等，指任何人不因其生理性別、性傾向、性別特質或性別認同等不同，而受到差別之待遇。"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2027-01-02T11:20:26.280Z"
+    },
+    "resolved_answer": "以上皆是"
   },
   {
     "id": "56bba40f4c39bb6ef259840459e2aee77b23bbef037c59e5601bb8a6265bb1b5",

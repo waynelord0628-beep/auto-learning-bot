@@ -162062,5 +162062,30 @@
       "model": "gpt-6-luna",
       "checked_at": "2027-01-02T11:19:58.850Z"
     }
+  },
+  {
+    "question": "有關《性別平等教育法》所稱性別地位的實質平等，是指任何人不因以下何種差異，而受到差別待遇？",
+    "type": "單選",
+    "options": [
+      "性傾向",
+      "性別特質",
+      "性別認同",
+      "以上皆是"
+    ],
+    "course": "性別平等教育法法規及概念介紹",
+    "answer": "以上皆是",
+    "source": "official_source_reviewed",
+    "source_review": {
+      "answer": "以上皆是",
+      "sources": [
+        {
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=H0080068",
+          "quote": "本法第一條第一項及第三條第一款所稱性別地位之實質平等，指任何人不因其生理性別、性傾向、性別特質或性別認同等不同，而受到差別之待遇。"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2027-01-02T11:20:26.280Z"
+    }
   }
 ]
