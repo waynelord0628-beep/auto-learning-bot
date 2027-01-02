@@ -311,13 +311,31 @@
     ],
     "type": "單選",
     "course": "公務實用英語（職務篇）-公務書信",
-    "status": "pending",
+    "status": "resolved",
     "reason": "missing",
     "previous_answer": null,
-    "candidate_answer": "Ms.",
+    "candidate_answer": null,
     "source": "ai_unverified",
     "created_at": "2026-12-08T06:33:45.322Z",
-    "review_state": "candidate_ready"
+    "review_state": "source_reviewed",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2027-01-09T05:20:42.485Z",
+    "verification_status": "source_supported",
+    "service_failures": 0,
+    "source_review": {
+      "answer": "Ms.",
+      "sources": [
+        {
+          "url": "https://ws.csptc.gov.tw/001/Upload/ebook/%E5%85%AC%E5%8B%99%E5%AF%A6%E7%94%A8%E8%8B%B1%E8%AA%9E/practical_english_ebook1/files/basic-html/page14.html",
+          "quote": "如果對方是同事或上司，男同事可加「Mr.」，女同事則加「Ms.」。"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2027-01-02T05:20:40.456Z"
+    },
+    "resolved_answer": "Ms."
   },
   {
     "id": "211ffe707bea098d62e3f9d072a1e3bbb21b1bca328125110cfc78c29dcc5d77",

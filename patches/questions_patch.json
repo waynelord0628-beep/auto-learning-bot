@@ -161517,5 +161517,30 @@
       "model": "gpt-6-luna",
       "checked_at": "2027-01-02T02:20:53.937Z"
     }
+  },
+  {
+    "question": "關於信件招呼語的使用，如果不知道女性收信人的婚姻狀況，要用?",
+    "type": "單選",
+    "options": [
+      "Miss",
+      "Mrs.",
+      "Ms.",
+      "Mr."
+    ],
+    "course": "公務實用英語（職務篇）-公務書信",
+    "answer": "Ms.",
+    "source": "official_source_reviewed",
+    "source_review": {
+      "answer": "Ms.",
+      "sources": [
+        {
+          "url": "https://ws.csptc.gov.tw/001/Upload/ebook/%E5%85%AC%E5%8B%99%E5%AF%A6%E7%94%A8%E8%8B%B1%E8%AA%9E/practical_english_ebook1/files/basic-html/page14.html",
+          "quote": "如果對方是同事或上司，男同事可加「Mr.」，女同事則加「Ms.」。"
+        }
+      ],
+      "method": "official_source_two_pass_v1",
+      "model": "gpt-6-luna",
+      "checked_at": "2027-01-02T05:20:40.456Z"
+    }
   }
 ]
