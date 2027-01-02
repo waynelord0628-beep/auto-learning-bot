@@ -88,7 +88,12 @@
     "candidate_answer": "業務持續運作計畫(Business Continuity Plan，BCP)定期更新完成率",
     "source": "ai_unverified",
     "created_at": "2026-12-03T09:06:42.157Z",
-    "review_state": "candidate_ready"
+    "review_state": "candidate_ready",
+    "verify_attempts": 1,
+    "verify_policy": "course_first_v2",
+    "verify_after": "2027-01-09T12:20:53.391Z",
+    "verification_status": "insufficient_sources",
+    "service_failures": 0
   },
   {
     "id": "8ded103108886e36c2543b55b1b2720ec93d89a170a8ee82a9394f2e19cf4cfa",
